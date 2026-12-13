@@ -3644,6 +3644,27 @@ Author: MoWang
 
 Package: ellekit
 Architecture: iphoneos-arm64e
+Version: 1.2-1
+Priority: optional
+Section: Tweak Injection
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Breaks: com.opa334.libsandy (<= 1.1.6-3)
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Filename: debs/ellekit_1.2-1_iphoneos-arm64e.deb
+Size: 414038
+MD5sum: 25c5433ba1644dc006978f1148648012
+SHA1: 500ca3f537aa0e4c238046944096a88348251da3
+SHA256: a7fa59f862b7070c6b0d4199a81fe5ca2ed90cfc41aa4bd5e4fa64e996ca4d00
+SHA512: cf314b24f7c08cc90c94c167fe77dc9e0c38b13dbac50ece84391671f5ffbe78557d4f5f0e3e3bdd5475d3733bc0dbf3a95924694739a1c563e45b9eebfbb810
+Description: ElleKit tweak injection libraries and loader
+Name: ElleKit
+Author: Evelyn
+Icon: https://ellekit.space/logos/logo.png
+
+Package: ellekit
+Architecture: iphoneos-arm64e
 Version: 1.2-3
 Priority: optional
 Section: Tweak Injection
@@ -3662,6 +3683,26 @@ Description: ElleKit tweak injection libraries and loader
 Name: ElleKit
 Author: Evelyn
 Icon: https://ellekit.space/logos/logo.png
+
+Package: file
+Architecture: iphoneos-arm64e
+Version: 5.43
+Priority: important
+Section: Utilities
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 100
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libmagic1 (= 5.43), liblzma5 (>= 5.2.5)
+Filename: debs/file_5.43_iphoneos-arm64e.deb
+Size: 23328
+MD5sum: ea3e6ba94413f5df977ab4265fcf2511
+SHA1: 9a46fc36a73ae60f6453228df2c6656976df8cac
+SHA256: c9bb6c2e1f7d64c7a41944456d59febe0812b2d804924348671650baf5462776
+SHA512: cd99bc715a2de66c41885bf90a98102f0ff893de42a8f9d3a0841c513c94365efc2950d4fd894bbf6624292bed435afe808c8dfa307c220baaa881df2558fbc2
+Description: Recognize the type of data in a file using "magic" numbers
+ The file command is "a file type guesser", a command-line tool that
+ tells you in words what kind of data a file contains.
+ .
+ This package contains the file program itself.
 
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
