@@ -246,6 +246,26 @@ Description: Unlock dynamic refresh rate from 80Hz to 120Hz.
 Name: Hello 120Hz（免授权）
 Author: zqbb
 
+Package: cn.zqbb.hello.keyboard.ai
+Architecture: iphoneos-arm64e
+Version: 6.6.6-3
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 11100
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.zqbb.hello.keyboard.ai
+Filename: debs/cn.zqbb.hello.keyboard.ai_6.6.6-3_iphoneos-arm64e.deb
+Size: 2811520
+MD5sum: cc726eded2c84cf5d0ef7809d2b9a926
+SHA1: 50a4cb6801dbd77c832c89750fa454c4d74829a7
+SHA256: 10b2e31d3ac910d763d09015d0aafce8fd08d6ce9e0bf18a0fdd5ddb98576507
+SHA512: 5cdfb93106425b0c27ea195af8083fae18acdf8993efdfa1a648ece1299875f2ab4815761a37ef6b841f73fca9727fcb534a367116e174d64e26c83db0a822ab
+Description: Quickly activate AI mode.
+Name: Hello 键盘侠（免授权）
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.keyboard.ai.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.keyboard.ai
+
 Package: cn.zqbb.hello.qactions
 Architecture: iphoneos-arm64e
 Version: 1.3.0-1
