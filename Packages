@@ -2154,6 +2154,27 @@ Name: AltList
 Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
 Author: opa334
 
+Package: com.opa334.ccsupport
+Architecture: iphoneos-arm64e
+Version: 1.3.13-2-15+debug
+Section: Tweaks
+Maintainer: opa334
+Installed-Size: 716
+Provides: com.ioscreatix.silo
+Depends: mobilesubstrate, firmware (>= 11.0)
+Conflicts: com.ioscreatix.silo
+Replaces: com.ioscreatix.silo
+Filename: debs/com.opa334.ccsupport_1.3.13-2-15_debug_iphoneos-arm64e.deb
+Size: 176844
+MD5sum: 453647fc04cc27f56251e7b8962abda8
+SHA1: ae857159b68127829a4d2ac1fe6e7d74a8c8f6f3
+SHA256: abadc0d65d058b07ec56450b449dfcdba83c82ebe8c8007df974d2b50f63765d
+SHA512: 0b976465d4813ae9727ea3be1f58939486c25013bd81e38161b08cfc7baca9262a7f8268be5cd0c59d539864c0d2c7a37710df960fa2bbb55aabfeaeb529cfce
+Description: Support tweak for CC modules!
+Name: CCSupport
+Author: opa334
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
+
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64
 Version: 2.1-5beta1
