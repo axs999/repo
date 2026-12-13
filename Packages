@@ -501,6 +501,25 @@ Author: 冰蓝
 Icon: https://axs66.github.io/pro/icon/screenshellpro.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
+Package: com.Axs.snapper3
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: Jonathan Winger-lang
+Installed-Size: 4148
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Filename: debs/com.Axs.snapper3_1.2.1_iphoneos-arm64e.deb
+Size: 1273734
+MD5sum: 89a03ecc73f5f60700b7c9fdd7fe37d4
+SHA1: 8894d787688d29e65fc07f0bdf0144796c64fa9e
+SHA256: 1fa090a837b2c4d059e4e8136275bbfeaafd66d58c981e320ed7893e4ddd2d5d
+SHA512: 9ab8d1958cbb9f941be37602309dfbddc75ca584a2143d174f1a691904ee55757b2763fba73e8504a0b48ee41a5c16b5116645226a885e6ad5787910a0b60303
+Description: 将截图钉在屏幕上，此为破解版，内置透光图标。
+Name: snapper3（免授权）
+Author: Jonathan Winger-lang
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
+
 Package: com.Axs.xmzs
 Architecture: iphoneos-arm64
 Version: 1.1-4C
@@ -979,6 +998,24 @@ SHA512: e6700d67c7a4d4a1ed2d2aa2593de7dc3595fa2c69ba3b4c1b76496a62ef728cb302de16
 Description: 为指定App开启守护后台，将任务角色注册为Inactive(非活跃)，并提供一直运行、定时运行、崩溃自动拉起、注销后自动拉起、Wi-Fi/充电/低电量条件控制等功能。同时支持通过桌面长按App图标快速开启/关闭，操作会直接同步到插件设置。已在15.6无根、16.3隐根、17.0隐根测试功能正常。
 Name: 后台运行
 Author: crctdd
+
+Package: com.dao.apptools15
+Architecture: iphoneos-arm64e
+Version: 2.9.1
+Section: 嗨-付费
+Maintainer: aReo
+Depends: firmware (>=15.0), mobilesubstrate
+Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
+Filename: debs/com.dao.apptools15_2.9.1_iphoneos-arm64e.deb
+Size: 2386684
+MD5sum: e7873b20f9d14b74710f136e84b42a00
+SHA1: 8e1a4ec790793cbcfc5a34194d6a5177bd7344c8
+SHA256: 2b5e4201d1a3f4c414f337605d1303b9db8f3e63c64769cdb6b4d8a58b32b1d7
+SHA512: 5da29d1c11b3a61e5cb7bf85d8abd064d0677070ef7a5d4b76053d3a6107e2dd34b78a72ec77b111e4ab278ded3940ff14f8938255ea6d21a0841172d95e3e71
+Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
+Name: AppTools（免授权）
+Author: aReo
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
 Package: com.go.mango
 Architecture: iphoneos-arm64
