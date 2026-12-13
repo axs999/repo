@@ -210,6 +210,25 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.qactions
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.qactions
 
+Package: cn.zqbb.hello.quick.panel
+Architecture: iphoneos-arm64e
+Version: 1.0.0-5
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 5488
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/cn.zqbb.hello.quick.panel_1.0.0-5_iphoneos-arm64e.deb
+Size: 1498378
+MD5sum: cc5516f764f067f89e9112e4ec73c075
+SHA1: dd1510cf7350561120519321710400d932b02e43
+SHA256: 2ea05f0bcfd5ac568b68fa84a3024ebe62b96dfe9ca739ffc9d516473f0f34bc
+SHA512: f39397dce73eacbcc83958f4d40e522605453b69135f8bdc96538dfdd03e33329d63dd33a4de6affe982a1ec6ca343f0410ea2ea0c8e809c2db863bd044bf4bf
+Description: 快捷面板~
+Name: Hello QuickPanel（免授权）
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
+
 Package: com.000.themelab.old
 Architecture: iphoneos-arm64e
 Version: 1.7.4
@@ -1286,6 +1305,23 @@ Description: cool
 Name: SystemX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.xiaomo.secretfriend
+Architecture: iphoneos-arm64
+Version: 1.8
+Section: Tweaks
+Maintainer: xiaomo
+Installed-Size: 964
+Depends: ellekit
+Filename: debs/com.xiaomo.secretfriend_1.8_iphoneos-arm64.deb
+Size: 391704
+MD5sum: b7928cb622c11ed83b1fc2f30a4b2b7d
+SHA1: 2afe016e98d619e5b443d00e61d3e9a533058aab
+SHA256: e912b17debe4fe9ab2de97f31d1b782149bebf6fe3d955ab4508738758ffbb4c
+SHA512: 2513eed7a84f241c525c73dee4eb81f34f55ca008ad4c5c60af4fcfa9d740f3c63cade45fd24cb31b405239336298c4f4411043aaa8bf5547208f19cac3e4497
+Description: 小莫助手 - 微信消息隐藏与联系人管理插件
+Name: 微信独立密友（免授权）
+Author: xiaomo
 
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
