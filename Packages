@@ -3382,6 +3382,28 @@ Name: WeChatX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
 
+Package: com.wxhbts.powercuff.roothide
+Architecture: iphoneos-arm64e
+Version: 1.2
+Section: 常用插件
+Maintainer: Ryan Petrich
+Installed-Size: 401
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.rpetrich.powercuff, com.hk.powercuff, com.qms.powercuff, byg.iosios.net.powercuff, com.dao.powercuff.ccmodule
+Replaces: com.dao.powercuff.ccmodule
+Filename: debs/com.wxhbts.powercuff.roothide_1.2_iphoneos-arm64e.deb
+Size: 30900
+MD5sum: 44221559b911121cefc6719ef896bc98
+SHA1: 8d174bfa886ff360ece57ee733147c14e4bb3d1f
+SHA256: 3a140d118f9c7e9ef96891a8a288701a2e2c9fef780ec5ad10e14f862871f4a0
+SHA512: bbcf2e273c8cc8ee71532b659388d484e56a1e5aeeb43b38fcf3a5da2ed1280929b3413f56d32cd0c19b379fd85882b745379ae0ce26200c766269275d3d122a
+Description: PowerCuff thermal throttling with integrated native five-mode Control Center module for RootHide.
+Name: PowerCuff RootHide（集成原生控制中心）
+Author: Ryan Petrich
+Icon: https://apt.wxhbts.com/icon/%E5%B8%B8%E7%94%A8%E6%8F%92%E4%BB%B6.png
+Depiction: https://apt.wxhbts.com/view/9555
+SileoDepiction: https://apt.wxhbts.com/sileo/9555
+
 Package: com.xiaomo.secretfriend
 Architecture: iphoneos-arm64
 Version: 1.8
@@ -3398,6 +3420,23 @@ SHA512: 2513eed7a84f241c525c73dee4eb81f34f55ca008ad4c5c60af4fcfa9d740f3c63cade45
 Description: 小莫助手 - 微信消息隐藏与联系人管理插件
 Name: 微信独立密友（免授权）
 Author: xiaomo
+
+Package: com.xx.fqxshook
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: x✨
+Installed-Size: 268
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.xx.fqxshook_1.0.2_iphoneos-arm64.deb
+Size: 48050
+MD5sum: 638ec517c7c4eb324907ea68442a6c19
+SHA1: aeacb613fff9deaed166a88e919e2a556e3001b4
+SHA256: 1e11bf6bc85c9071a5b186fce1ab83afd96a47e5fb030106f479594b37c14d42
+SHA512: 66436ce4608edbde7a0ad37ded6c8de73d50dd71df5a901713d4c526c76a0c6894a20055d2a0f047f8e8d97ea7886c8c5b0e5ef63aeecd99ba07427c05554842
+Description: 自用 | 去除一些可见广告 | 秒过激励视频 | 支持版本6.0.8+ | 1.0.1 新增移除底部福利板块 移除底部红点 继续移除一些又出现的新广告 & 1.0.2:修底部BUG
+Name: 番茄小说优化
+Author: x✨
 
 Package: com.xx.supervolume
 Architecture: iphoneos-arm64e
