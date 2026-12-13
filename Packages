@@ -246,6 +246,24 @@ Description: Unlock dynamic refresh rate from 80Hz to 120Hz.
 Name: Hello 120Hz（免授权）
 Author: zqbb
 
+Package: cn.zqbb.hello.bundleid
+Architecture: iphoneos-arm64e
+Version: 1.6.1-5
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 10780
+Filename: debs/cn.zqbb.hello.bundleid_1.6.1-5_iphoneos-arm64e.deb
+Size: 2961700
+MD5sum: 1f5e8449cbff8fdd0c590ab44f4b10fd
+SHA1: 9490ff94b3ac41ba64cd97d852200cb0265b0b43
+SHA256: 5820fd3fe6014fe73e814b13797c71934bab3164b73059cdb14d4953b4e41792
+SHA512: bc317713b4bbd7871331dbbfac009bacd7028f6004302679b4c19980a7f5f24c2ffc08f313ce75beb0f476a051dbbd9f739273a03595d52caf922e2d7eea423f
+Description: 伪装越狱和巨魔应用，让商店应用更难检测越狱!
+Name: Hello BundleID（免授权）
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.bundleid
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.bundleid
+
 Package: cn.zqbb.hello.keyboard.ai
 Architecture: iphoneos-arm64e
 Version: 6.6.6-3
