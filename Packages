@@ -3937,6 +3937,23 @@ Description: load preferences in style
 Author: Dhinak G <dhinak@dhinak.net>
 Name: PreferenceLoader
 
+Package: rootless-compat
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: RootHide Patches
+Maintainer: roothide
+Installed-Size: 284
+Depends: com.roothide.patchloader (>= 0.0.4)
+Filename: debs/rootless-compat_2.0_iphoneos-arm64e.deb
+Size: 93350
+MD5sum: ace9ca2788db5d3ca79e3c61a8b14acf
+SHA1: f907460f814bd2f1b1cbe8df0a05d0b19fc5787d
+SHA256: 08cc5451a1b15dee7faab620c6a88d25b459762715e713dd01c94cad2de5d0b5
+SHA512: f0e7235eb5a9f660129f9ff3718440ae4c63b378fc2188755a165bd28db82d9be681838b82aed0fb487bc5c84d727ea30498a35a985d3a8a53d0906a43c0b9a2
+Description: Compat Layer for Rootless Tweaks
+Name: rootless-compat
+Author: roothide
+
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
