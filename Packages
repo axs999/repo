@@ -2059,6 +2059,43 @@ Name: Taploom
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/taploom.png
 
+Package: com.mowang.neicunyouhua
+Architecture: iphoneos-arm64
+Version: 0.1.6
+Section: Tweaks
+Maintainer: AutoMemGuard local project
+Depends: preferenceloader, firmware (>= 16.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim
+Filename: debs/com.mowang.neicunyouhua_0.1.6_iphoneos-arm64.deb
+Size: 33704
+MD5sum: a4f897d392fbbcaa4b178e4d8632fa4d
+SHA1: 4ce5f4881cf33023690068dc6cd15efd36e93e2d
+SHA256: f94197d5a37590c759600c81817bf843767008ea04b3dbf6efc022e6759e6525
+SHA512: abb9d815f702c9d72738c941c38fe0866188640e927b9bdf8022a2a44e94e5af328bc07d98e6391f7358a1894ed0001ea22e0834bd2e4f63f070afcf9dca47d0
+Description: Automatic low-free-memory monitoring with guarded reclamation and Settings controls.
+Name: AutoMemGuard
+Author: AutoMemGuard local project
+
+Package: com.mrgcgamer.libgcuniversal
+Architecture: iphoneos-arm64e
+Version: 1.7.0
+Section: Development
+Maintainer: MrGcGamer
+Installed-Size: 380
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64e.deb
+Size: 123528
+MD5sum: 7a6eeb707953b8339cc442f560314b7d
+SHA1: 6a65032f7013330f0d96fca46a5db8a80b313822
+SHA256: 60407f4159bc396c0ef3016a0db3bb31e40a2feb99eb828d824915afb4d21c98
+SHA512: 73612f22030f687101fafcecfec0057be4fb87950f07ea5974d56b04d8a9a3ffc4b26b09327bf94fc27a52eb41b2202d6a697f8bdb5e5716cf8ffbe2a9f7fe31
+Description: An awesome library of some sort!!
+Tag: role::developer
+Name: LibGcUniversal
+Author: MrGcGamer
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
