@@ -1544,6 +1544,33 @@ dev:
 Depiction:
 Icon:
 
+Package: com.jzksnsjswkw.relocate-rootless
+Architecture: iphoneos-arm64e
+Version: 1.3.5
+Section: Tweaks
+Maintainer: jzksnsjswkw
+Installed-Size: 860
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist
+Conflicts: me.nepeta.relocate, me.nepeta.relocatereborn, com.jzksnsjswkw.relocate
+Replaces: me.nepeta.relocate, me.nepeta.relocatereborn, com.jzksnsjswkw.relocate
+Filename: debs/com.jzksnsjswkw.relocate-rootless_1.3.5_iphoneos-arm64e.deb
+Size: 123276
+MD5sum: 311c02ba52910b7ccc0f8448091d0ba5
+SHA1: 8b5b59f04df0b00b22158be43fcf3561a76a3bef
+SHA256: b1b7f1ca520d46bf11e6b257233609a417273b165b6ea4a1d75c118cc8de84b5
+SHA512: 7925cdc6d46ea0f729b63d2d69f489881ab5c528f5c5ef053c84e3d5d058586aa7a0573a480e95d66428ec8cc07e931121f13901f126d6b8b8d3f345be4a5809
+Description: 按应用和全局修改 GPS 定位
+ 分别控制每个应用和系统服务上报的坐标，支持全局默认位置与按应用覆盖
+ .
+ - 地图选点，支持搜索与收藏
+ - 摇杆微调，按当前缩放自动调整步长
+ - 国内坐标自动转换（GCJ-02 / WGS-84）
+ - 可单独设置「查找」等服务的位置
+Name: Relocate-rootless
+Author: jzksnsjswkw <214893178@qq.com>
+Icon: https://jzksnsjswkw.github.io/repo/relocate.png
+Depiction: https://jzksnsjswkw.github.io/repo/
+
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -1579,6 +1606,67 @@ Description: 去除录屏延迟，并可实时配置控制中心收起行为
 Name: 去除录屏延迟
 Author: LaYii
 icon: https://huayuarc.github.io/icon/luzhi.jpg
+
+Package: com.lclrc.exacttime
+Architecture: iphoneos-arm64e
+Version: 2.0.4
+Section: Tweaks
+Maintainer: SquidForce
+Installed-Size: 1284
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.gilshahar7.exacttimemail, com.gilshahar7.exacttimephone, com.gilshahar7.exacttimemessages
+Filename: debs/com.lclrc.exacttime_2.0.4_iphoneos-arm64e.deb
+Size: 96872
+MD5sum: d2f2d7f805fe63fbbde930c9a28175a6
+SHA1: 276ef896e4f09faef7d25b2392e25b82be05b98c
+SHA256: d9b9f4f1ea9766c36c65cdcb672393e8e43ae1926ac34aae7b4a4ce81871cba9
+SHA512: b4fa8dbebbfca744944f6a88732573ae2a883bfd1e68ae61bad9feca3a4d049902d9a87c7f96f514bd20bcc9dd9af06ecf6d790aa8f1670c6daa1bfb3d676f1b
+Description: 在通知、信息、电话、邮箱中显示准确时间，闹钟中显示剩余时间。
+Name: ExactTime通知时间-Roothide
+Author: gilshahar7, SquidForce
+Icon: file:///var/jb/Library/PreferenceBundles/ExactTimeprefs.bundle/ExactTime@3x.png
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/com.lclrc.exacttime/depiction.json
+
+Package: com.lenglengyu.passbyccs
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 控制中心
+Maintainer: lenglengyu
+Provides: com.lenglengyu.passbycc
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.lenglengyu.passbycc
+Replaces: com.lenglengyu.passbycc
+Filename: debs/com.lenglengyu.passbyccs_1.0.2_iphoneos-arm64e.deb
+Size: 96060
+MD5sum: 290ca0f39c860b1ef0f93cec5830b2a4
+SHA1: 666a20274151cf8a253cd0228ec5c7eab2e9c59b
+SHA256: 4ba7e7d2a6f4521366fea472e8ff844eaa72f5267a4218c49ad6d807a88f86ec
+SHA512: ddbc62a40858d2d816729cb69d884ea4c1e818c7a00021af08d0b203ea156b2aec7b339df21f7e2c0cf3fd167524cd4f3a3385f4308d7a5e3df9916e7be82e18
+Description: 控制中心模块，临时绕过面容，绕过密码解锁，修改为 FaceID 图标。
+Name: 临时绕过面容 PassbyCC
+Author: lenglengyu
+Depiction: https://repo.lenglengyu.top/packageInfo/passbycc.html
+SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/PassbyCC/js.json
+icon: https://TrollStoreX.Github.io/sileodepiction/PassbyCC/icon.png
+
+Package: com.liquid.morph
+Architecture: iphoneos-arm64
+Version: 0.1.5
+Section: Tweaks
+Maintainer: Furina 2009
+Installed-Size: 420
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.liquid.morph_0.1.5_iphoneos-arm64.deb
+Size: 24644
+MD5sum: 2775ee8f1cbc369a97bab73be67403fb
+SHA1: 97facf8cac049bdae28745c5bccf9031ed97e5ff
+SHA256: 6477e46c1d734be233d43ee04899cf5da72b1e2c027f4ef75ff72da3d900e7df
+SHA512: 43b8983f7e4e3852af0d6fae3047a863e13c15ad43f8acb3c707456a09c871c69325f939e410f5c4fecb674e3b5fe379326d96f7fa1ee9bdebb73450c8bd18c0
+Description: animation Liquid Morph
+Name: Liquid Morph
+Author: Fujb
 
 Package: com.liquidui.wechatglass
 Architecture: iphoneos-arm64e
