@@ -2171,6 +2171,28 @@ Name: PrefNest
 Icon: https://mlgm66.github.io/icon/prefnest.png
 Author: mlgm
 
+Package: com.mlgm.pulloverx
+Architecture: iphoneos-arm64e
+Version: 1.7
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/com.mlgm.pulloverx_1.7_iphoneos-arm64e.deb
+Size: 498426
+MD5sum: 703c8e938ba946b7833d375c8225566e
+SHA1: 135ac06e5e41872bc597b74a29f01db3ad97df9d
+SHA256: b3c649842382e23c1a1d5f5254108097c652b85f6c4272b3f56862f1425d3dfa
+SHA512: 140207d251a90d0cb7f02a0caf54208b7a9262a8588108efb7497a5ee30ba136944de0874aaf9a51b52759f0861993cb2186a8a4f8b8b08bb6231e117c506ca8
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: mlgm
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
 Package: com.mlgm.taploom
 Architecture: iphoneos-arm64
 Version: 1.1.8
