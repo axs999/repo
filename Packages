@@ -2800,6 +2800,23 @@ Description: 鱿鱼三件套通杀插件
  下载鱿鱼三件套再安装这个插件即可本地激活授权。
 Name: 鱿鱼三件套通杀（免授权）
 
+Package: com.vivostyle.tweak
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: huy
+Installed-Size: 412
+Depends: ellekit, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.vivostyle.tweak_1.0.0_iphoneos-arm64.deb
+Size: 30270
+MD5sum: 98f64294f64014c11814d38c7bf6be8d
+SHA1: 5cc0ad9d63c11436a70448e3dfe24a09373242dd
+SHA256: b1ba7078635714224775be6aad382f774741330bcdd4e77197401c3951021f33
+SHA512: 40fc368a4d5e897f60369834c1896840fb3daff4f9e37902182d78dcedda04fceaf5ef5913764116b8d0a6fbb4677f5793a8cf9e765e63b6e5327702bbb0cea3
+Description: vivo OriginOS-style gyroscope "Flip Card" lock screen wallpapers — tilt to cross-fade between your own photos, with parallax depth. Configurable in Settings.
+Name: VivoStyle
+Author: huy
+
 Package: com.wcglass.old
 Architecture: iphoneos-arm64e
 Version: 3.2.1
