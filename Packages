@@ -129,22 +129,6 @@ Name: 乌贼手势无根（免授权）
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
 
-Package: com.000.themelab.old
-Architecture: iphoneos-arm64e
-Version: 1.7.4
-Section: 微信插件
-Maintainer: personal
-Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
-Filename: debs/com.000.themelab.old_1.7.4_iphoneos-arm64e.deb
-Size: 1933204
-MD5sum: 1539cd17166ba1378bc5a62f068a58a7
-SHA1: 2c01978ed0785e1afdfa94578b496371118d6c2e
-SHA256: dbc7f97ed30aa6b269a461cef39886ec3897b02768582d4e94ff96590da8de4f
-SHA512: 44af0d87f73f6629d172e3451a919d6defc6a1ab13e4f00e7424a8541f72e37bd3fcf8f5194d3646277ebf65ec41d452f3b19b2a3619238c14249af042583419
-Description: 000ThemeLab 主题实验室插件
-Name: 000ThemeLab（免授权）
-Author: personal
-
 Package: com.000.themelab
 Architecture: iphoneos-arm64e
 Version: 1.7.4
@@ -177,6 +161,22 @@ Description: 000ThemeLab 主题实验室插件
 Name: 000ThemeLab（免授权）
 Author: personal
 
+Package: com.000.themelab.old
+Architecture: iphoneos-arm64e
+Version: 1.7.4
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.000.themelab.old_1.7.4_iphoneos-arm64e.deb
+Size: 1933204
+MD5sum: 1539cd17166ba1378bc5a62f068a58a7
+SHA1: 2c01978ed0785e1afdfa94578b496371118d6c2e
+SHA256: dbc7f97ed30aa6b269a461cef39886ec3897b02768582d4e94ff96590da8de4f
+SHA512: 44af0d87f73f6629d172e3451a919d6defc6a1ab13e4f00e7424a8541f72e37bd3fcf8f5194d3646277ebf65ec41d452f3b19b2a3619238c14249af042583419
+Description: 000ThemeLab 主题实验室插件
+Name: 000ThemeLab（免授权）
+Author: personal
+
 Package: com.0xkuj.speedads2k26
 Architecture: iphoneos-arm64e
 Version: 1.2.1-1
@@ -192,6 +192,25 @@ SHA512: 6b0e15769a1c6858a7afee6fb1ead6590625c7b1cd60525c3ce2b580f837ae2286a84356
 Description: 广告加速跳过插件 汉化版
 Name: SpeedAds2k26（汉化版）
 Author: 0xkuj
+
+Package: com.axs.debpush
+Architecture: iphoneos-arm64
+Version: 5.2.0-16
+Section: Axs-Tweaks
+Maintainer: Axs
+Installed-Size: 624
+Depends: firmware (>= 15.0), dpkg
+Filename: debs/com.axs.debpush_5.2.0-16_iphoneos-arm64.deb
+Size: 111660
+MD5sum: c1b41f83dccbb4a07d1d4185ae123258
+SHA1: 0b05ea8b56dd2478397fb8c58d7a9fe31a852b12
+SHA256: 5265650d172f191606fdd79857ba7903e6aa2abcd740e93ea66e1efac1f0d9fc
+SHA512: f0d86c038b2200679deffbd8d9914aab810af5fb1c8dbc8ba6535896aaa650d8901b3f956f9d621380c5d6852d48dbc4ea9bb9bee50eba028a33093b23f0302d
+Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
+Name: DebPush
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/debpush.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
 
 Package: com.Axs.floating-view
 Architecture: iphoneos-arm64
@@ -217,65 +236,6 @@ Author: be-huge
 Icon: https://axs66.github.io/pro/icon/svp.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
 
-Package: com.Axs.qjsy
-Architecture: iphoneos-arm64
-Version: 4.1.6
-Section: 系统美化
-Maintainer: 冰蓝
-Installed-Size: 2496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.Axs.qjsy_4.1.6_iphoneos-arm64.deb
-Size: 336980
-MD5sum: 165846e289de27614390df65340d308f
-SHA1: 016ab93d30fbc01d80acfbbe2df8f182d82f44c4
-SHA256: 7e2323b3a4a5f5ee8b3b7ffa98370a5de3d091ab9f667475ebdbfcddc758b0a5
-SHA512: 94c4b148db704f0cae962b27769b55a5e7bf48451855467f8e181952a01966ba347cebd91ec1ba1d620ec0c036363d06d0615347c9a55c0a95db0ec1afcc8392
-Description: 让简单截图，拥有更多可能。
-Name: 全局水印Pro（免授权）
-Author: 冰蓝
-Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
-
-Package: com.axs.debpush
-Architecture: iphoneos-arm64
-Version: 5.2.0-16
-Section: Axs-Tweaks
-Maintainer: Axs
-Installed-Size: 624
-Depends: firmware (>= 15.0), dpkg
-Filename: debs/com.axs.debpush_5.2.0-16_iphoneos-arm64.deb
-Size: 111660
-MD5sum: c1b41f83dccbb4a07d1d4185ae123258
-SHA1: 0b05ea8b56dd2478397fb8c58d7a9fe31a852b12
-SHA256: 5265650d172f191606fdd79857ba7903e6aa2abcd740e93ea66e1efac1f0d9fc
-SHA512: f0d86c038b2200679deffbd8d9914aab810af5fb1c8dbc8ba6535896aaa650d8901b3f956f9d621380c5d6852d48dbc4ea9bb9bee50eba028a33093b23f0302d
-Description: 把本地 deb 生成 Sileo 源索引并推送到 GitHub 仓库，初次使用需要修复联网权限。
-Name: DebPush
-Author: Axs
-Icon: https://axs66.github.io/pro/icon/debpush.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
-
-Package: com.axs.ios16dao.keygen
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: 工具
-Maintainer: personal
-Filename: debs/com.axs.ios16dao.keygen_1.0.0_iphoneos-arm64.deb
-Size: 5516
-MD5sum: 5311513c947c1e5934ea204ab4b6d3ae
-SHA1: 1fc704a23cddaeefd251c3afad6bd589dbeb9960
-SHA256: 6ebaabd7312c250b02543d0703d891d75ae281c7a51a6b42765a723eaf7e7912
-SHA512: 92c68a2c87d67e34a0eb498c9599ec16f20b04f0a3717906d067b67ab6382e91c5bfc59240fe1de1f7d3373aa6dd1417dfe9c2ec09f625eba3a17cf50b0df0a6
-Description: A狗动态岛（ios16dao）激活码生成器。生成 18 位激活码，纯本地计算、不联网。
- 使用说明：
- 1. 打开 A狗动态岛 的授权弹窗，记下 12 位十六进制设备码（如 B67E31825990）；
- 2. 用 Filza 进入 /var/jb/Library/，打开「A狗动态岛激活码生成器.html」；
- 3. 输入设备码，自动生成 18 位激活码，点「复制激活码」；
- 4. 把激活码粘贴回插件弹窗，完成激活；
- 5. 也可在电脑浏览器打开 https://tlzypjy.github.io/jb-repo/A狗动态岛激活码生成器.html 生成，效果一样。
-Name: A狗动态岛激活码生成器
-Author: personal
-
 Package: com.axs.ios16dao
 Architecture: iphoneos-arm64
 Version: 5.2.0-244
@@ -299,6 +259,46 @@ Name: A狗150动态岛（免授权）
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
+
+Package: com.axs.ios16dao.keygen
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: personal
+Filename: debs/com.axs.ios16dao.keygen_1.0.0_iphoneos-arm64.deb
+Size: 5516
+MD5sum: 5311513c947c1e5934ea204ab4b6d3ae
+SHA1: 1fc704a23cddaeefd251c3afad6bd589dbeb9960
+SHA256: 6ebaabd7312c250b02543d0703d891d75ae281c7a51a6b42765a723eaf7e7912
+SHA512: 92c68a2c87d67e34a0eb498c9599ec16f20b04f0a3717906d067b67ab6382e91c5bfc59240fe1de1f7d3373aa6dd1417dfe9c2ec09f625eba3a17cf50b0df0a6
+Description: A狗动态岛（ios16dao）激活码生成器。生成 18 位激活码，纯本地计算、不联网。
+ 使用说明：
+ 1. 打开 A狗动态岛 的授权弹窗，记下 12 位十六进制设备码（如 B67E31825990）；
+ 2. 用 Filza 进入 /var/jb/Library/，打开「A狗动态岛激活码生成器.html」；
+ 3. 输入设备码，自动生成 18 位激活码，点「复制激活码」；
+ 4. 把激活码粘贴回插件弹窗，完成激活；
+ 5. 也可在电脑浏览器打开 https://tlzypjy.github.io/jb-repo/A狗动态岛激活码生成器.html 生成，效果一样。
+Name: A狗动态岛激活码生成器
+Author: personal
+
+Package: com.Axs.qjsy
+Architecture: iphoneos-arm64
+Version: 4.1.6
+Section: 系统美化
+Maintainer: 冰蓝
+Installed-Size: 2496
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.Axs.qjsy_4.1.6_iphoneos-arm64.deb
+Size: 336980
+MD5sum: 165846e289de27614390df65340d308f
+SHA1: 016ab93d30fbc01d80acfbbe2df8f182d82f44c4
+SHA256: 7e2323b3a4a5f5ee8b3b7ffa98370a5de3d091ab9f667475ebdbfcddc758b0a5
+SHA512: 94c4b148db704f0cae962b27769b55a5e7bf48451855467f8e181952a01966ba347cebd91ec1ba1d620ec0c036363d06d0615347c9a55c0a95db0ec1afcc8392
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro（免授权）
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.axs.screenrecording
 Architecture: iphoneos-arm64
@@ -536,42 +536,6 @@ Name: SquidForce VIP
 Author: BVN
 icon: https://huayuarc.github.io/icon/squidforcecrack.jpg
 
-Package: com.charlieleung.liquidify.roothide
-Architecture: iphoneos-arm64e
-Version: 1.3.7-4
-Section: 系统美化
-Maintainer: 一刀
-Installed-Size: 40967
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.charlieleung.liquidify.roothide_1.3.7-4_iphoneos-arm64e.deb
-Size: 15421002
-MD5sum: 6a873a609434b5b3773bcaa8171c9c81
-SHA1: 806fe4d35c837a4b7f6cf3b77522942ac9502188
-SHA256: 0d1170f8ae5bdc982aa6c3b9b504ae21fa951df8351517b226bd9fba069566dc
-SHA512: 03da9d8c5e5304be144239b7f53f395a56f9520524ce51619a27d4c637403880125be1c98afa091d2b9aa38b6aa21acd33495c9f1654b2f3d4e8bf5b71955af7
-Description: 88液态玻璃隐根版（免授权）。修复键盘模糊。液态玻璃美化，RootHide 隐根兼容。内置本地票据验证，无联网，仅自用。
-Name: 88液态玻璃隐根版（免授权）
-Author: 一刀
-
-Package: com.charlieleung.liquidify.rootless
-Architecture: iphoneos-arm64e
-Version: 1.3.8
-Section: Tweaks
-Maintainer: 一刀
-Installed-Size: 41014
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.charlieleung.liquidify.rootless_1.3.8_iphoneos-arm64e.deb
-Size: 16954652
-MD5sum: 5cc2709cdf6a3d03e8c57a08d519fc28
-SHA1: 26c457efdfc8f6f861cfae1b519af596b849da23
-SHA256: 9ef0e15e4cccdcc7e8a1231ea510b42f0224ea365afbfbd3904194d389c7632d
-SHA512: 5719c560565fee28299acd2cab91da13b85aa6d4872fae62ba01539395549b71b336aaa89abaf6a67a4b23085cc84a06639354ed7ae78e3e3b47d1d8b34d14f6
-Description: 需验证刀铺会员 无会员请勿下载
- 液态玻璃
-Name: 88液态玻璃无根版（免授权）
-Author: 一刀
-
 Package: com.charlieleung.liquidify
 Architecture: iphoneos-arm64
 Version: 1.3.7-4+dao88.1
@@ -606,6 +570,42 @@ SHA512: 672045b90ff3a94191eb4513a868547303953a9629bef1d37b96cd9461587dc34480aac2
 Description: 需验证刀铺会员 无会员请勿下载
  液态玻璃
 Name: 88液态玻璃隐根版（免授权）
+Author: 一刀
+
+Package: com.charlieleung.liquidify.roothide
+Architecture: iphoneos-arm64e
+Version: 1.3.7-4
+Section: 系统美化
+Maintainer: 一刀
+Installed-Size: 40967
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.charlieleung.liquidify.roothide_1.3.7-4_iphoneos-arm64e.deb
+Size: 15421002
+MD5sum: 6a873a609434b5b3773bcaa8171c9c81
+SHA1: 806fe4d35c837a4b7f6cf3b77522942ac9502188
+SHA256: 0d1170f8ae5bdc982aa6c3b9b504ae21fa951df8351517b226bd9fba069566dc
+SHA512: 03da9d8c5e5304be144239b7f53f395a56f9520524ce51619a27d4c637403880125be1c98afa091d2b9aa38b6aa21acd33495c9f1654b2f3d4e8bf5b71955af7
+Description: 88液态玻璃隐根版（免授权）。修复键盘模糊。液态玻璃美化，RootHide 隐根兼容。内置本地票据验证，无联网，仅自用。
+Name: 88液态玻璃隐根版（免授权）
+Author: 一刀
+
+Package: com.charlieleung.liquidify.rootless
+Architecture: iphoneos-arm64e
+Version: 1.3.8
+Section: Tweaks
+Maintainer: 一刀
+Installed-Size: 41014
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.charlieleung.liquidify.rootless_1.3.8_iphoneos-arm64e.deb
+Size: 16954652
+MD5sum: 5cc2709cdf6a3d03e8c57a08d519fc28
+SHA1: 26c457efdfc8f6f861cfae1b519af596b849da23
+SHA256: 9ef0e15e4cccdcc7e8a1231ea510b42f0224ea365afbfbd3904194d389c7632d
+SHA512: 5719c560565fee28299acd2cab91da13b85aa6d4872fae62ba01539395549b71b336aaa89abaf6a67a4b23085cc84a06639354ed7ae78e3e3b47d1d8b34d14f6
+Description: 需验证刀铺会员 无会员请勿下载
+ 液态玻璃
+Name: 88液态玻璃无根版（免授权）
 Author: 一刀
 
 Package: com.charlieleung.trollopenjb
@@ -891,24 +891,6 @@ Name: SuMusicPlayerCC
 Icon: https://www.susubaby.top/images/sumusicplayercc.png
 Author: 苏苏
 
-Package: com.susudear.screencore2
-Architecture: iphoneos-arm64
-Version: 2.0.1-1
-Section: 分屏插件
-Maintainer: SuSu
-Installed-Size: 2960
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: debs/com.susudear.screencore2_2.0.1-1_iphoneos-arm64.deb
-Size: 463472
-MD5sum: 3a60ab93acff5351cf4b5d501b605525
-SHA1: 008cb85b94ff6cc5e9cac7f21dfb089a638e4928
-SHA256: a01ee645b2aa59761d71e874f13e6f6318ca8b2903f1145b8667733294362ef6
-SHA512: 4f58889ffa96854bb9eb6b91a7a8d0551f989f0edf16a14a62c655863a0ba6afc3dab44665520005d2286d213679dbe7f265454eec73b89eb701fdc3d2c06345
-Description: ScreenCore 2.0.1 分屏插件
-Name: ScreenCore分屏2.0（wkk）
-Author: SuSu
-Icon: https://repo.susubaby.cn/icons/ScreenCore.png
-
 Package: com.susudear.screencore
 Architecture: iphoneos-arm64e
 Version: 1.1.8
@@ -924,6 +906,24 @@ SHA256: 01333dcf8a0f11f7eca0e653e4e75e11350342e88ef080b0a1f81e929339a4bd
 SHA512: 465983b47f67aba947c0d7c680500bb3dd0686310d525bcdde18c610c39f4b61eaa848abd11ce66a755fe0ea1d08573a2821d8bd78c03145b5f8f9368af15640
 Description: ScreenCore 分屏工具（免授权）。分屏而已。
 Name: ScreenCore分屏
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+
+Package: com.susudear.screencore2
+Architecture: iphoneos-arm64
+Version: 2.0.1-1
+Section: 分屏插件
+Maintainer: SuSu
+Installed-Size: 2960
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore2_2.0.1-1_iphoneos-arm64.deb
+Size: 463472
+MD5sum: 3a60ab93acff5351cf4b5d501b605525
+SHA1: 008cb85b94ff6cc5e9cac7f21dfb089a638e4928
+SHA256: a01ee645b2aa59761d71e874f13e6f6318ca8b2903f1145b8667733294362ef6
+SHA512: 4f58889ffa96854bb9eb6b91a7a8d0551f989f0edf16a14a62c655863a0ba6afc3dab44665520005d2286d213679dbe7f265454eec73b89eb701fdc3d2c06345
+Description: ScreenCore 2.0.1 分屏插件
+Name: ScreenCore分屏2.0（wkk）
 Author: SuSu
 Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 
@@ -1087,6 +1087,25 @@ Description: cool
 Name: SystemX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: io.github.shencang-ui.orange
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 把被越狱检测扫描的插件配置、日志和缓存重定向到越狱根目录内的同一路径，重启越狱后依然有效。
+Name: Orange 文件重定向
+Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
+Author: Aixb
+Maintainer: Aixb
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Replaces: local.apelin.orange
+Installed-Size: 184
+WebDepiction: https://axs999.github.io/repo/
+Filename: debs/io.github.shencang-ui.orange_1.0.0_iphoneos-arm64e-edited.deb
+Size: 23600
+MD5sum: 1a2e149506329a77249c0c2c0cb2f2e4
+SHA1: 1721b957552a77ec5ff1622e5e9081ae5d08055a
+SHA256: 8edb1d313d3703d857ea18e6dcae4af9e9cae2d42a4561667c119e782563b4b0
 
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
