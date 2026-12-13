@@ -72,6 +72,27 @@ Author: sunshinesong
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: byg.iosios.net.settingsrevamp
+Architecture: iphoneos-arm64e
+Version: 3.0.1-1
+Section: 插件依赖
+Maintainer: 搬运工
+Installed-Size: 888
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal, firmware (>= 14)
+Conflicts: com.creaturecoding.shuffle, com.trappledestek.ikset, pro.ikghd.iksettings, preferenceloader.rootless.tops, org.mr.settingswidgets, com.trappledestek.settingswidgets, com.shepgoba.settingswidgets, preferenceloader.rootless.top, com.hk.settingsrevamp.cn.rl
+Filename: debs/byg.iosios.net.settingsrevamp_3.0.1-1_iphoneos-arm64e.deb
+Size: 522430
+MD5sum: 0c93ec37456bf5479ebd6b080ef2725f
+SHA1: 3dcda737c777dd37c846a3eba69fba86374ef3e1
+SHA256: 5a4c6d39903f9cf076dc2d27ea60eb88acf870e0678f6336c027fec0973dc5f0
+SHA512: e6d85083e70592f768d3a2154701cf3d6f1fbea4a7878a29a0f6048bb007f2b02e9ab421ab3466ffd812fd5a1fbe87e2b0d0ab2a2d3cfd6c18c7e2c44bafc0d0
+Description: Customize the ios settings page插件设置归类，一款将插件归类，美化系统设置的插件，已最新汉化，无需汉化包！可以更换设置背景图片，把插件归纳到一起！具体可以观看插件介绍，非常的nice！后续有更新，等搬运工源第一时间更新！2.1.1旧版本搬运工源群文件里有！
+Name: SettingsRevamp-设置归类
+Author: SOPPPra
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
 Package: cn.octoforce.copyvault
 Architecture: iphoneos-arm64
 Version: 1.9.0-1
