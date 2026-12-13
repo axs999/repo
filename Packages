@@ -2096,6 +2096,25 @@ Tag: role::developer
 Name: LibGcUniversal
 Author: MrGcGamer
 
+Package: com.netskao.ccsim
+Architecture: iphoneos-arm64
+Version: 1.1-17
+Section: Tweaks
+Maintainer: Huayuarc
+Installed-Size: 248
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.ccsupport
+Conflicts: com.huayuarc.ccsimfix
+Replaces: com.huayuarc.ccsimfix
+Filename: debs/com.netskao.ccsim_1.1-17_iphoneos-arm64.deb
+Size: 29438
+MD5sum: d17d51af1b7738931531e7f43756c5b5
+SHA1: fdc0b97ba5fd9a47d9becb0ed5829658752d6f8f
+SHA256: 6ea60544475a57fd01347e7c1d149a99b0416f654812dba55f34c7eac495046c
+SHA512: 1a1849eceb36f0608e910ebe509bb709043019713bdef742374a84252d3c60d8930533df7cbfcb68249395c37e00e6776bcc780b997acec2cff23f6737f9c319
+Description: 控制中心快速启用或禁用其中一张 SIM 卡（已内置 iOS 17 卡死修复）。
+Name: CCSIM
+Author: Netskao, Huayuarc
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
