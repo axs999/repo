@@ -3926,6 +3926,22 @@ Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺�
 Name: 输入法自定义优化
 Author: wacljcr
 
+Package: com.wcglass.free
+Architecture: iphoneos-arm64
+Version: 3.5.8-1
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.wcglass.free_3.5.8-1_iphoneos-arm64.deb
+Size: 37457028
+MD5sum: 8ef6e8dfde586a1d8515d982c271ddb9
+SHA1: 2ded23096048658448dafebfa43fcd36432aab2b
+SHA256: 14d15556d5c3460f30d58fd73431661ee77c367f2b1e747887dad14c7313165d
+SHA512: 1a30cb2229bb03482c1bdc49775e5ec0ec1dff5e380b6fdeecc6f7afbefbf82c6676992b1bf77ff631325e02b2629295b536ab192c34a6a894edc1ca40c7ad67
+Description: WCGlass 微信液态玻璃美化插件
+Name: WCGlass（免授权）
+Author: personal
+
 Package: com.wcglass.old
 Architecture: iphoneos-arm64e
 Version: 3.2.1
@@ -4876,6 +4892,26 @@ Description: load preferences in style
 Author: Dhinak G <dhinak@dhinak.net>
 Name: PreferenceLoader
 
+Package: re.frida.server
+Architecture: iphoneos-arm64e
+Version: 16.2.1
+Priority: optional
+Section: Development
+Maintainer: Ole André Vadla Ravnås <oleavr@nowsecure.com>
+Installed-Size: 60808
+Pre-Depends: rootless-compat (>= 0.9)
+Conflicts: re.frida.server64
+Filename: debs/re.frida.server_16.2.1_iphoneos-arm64e.deb
+Size: 34856392
+MD5sum: 4840e13525b13287ed3d3f41bd00669a
+SHA1: 01692e0bace53aad70ab3fbe3ec4dcbe257ca52e
+SHA256: cca25d9b866abeaa3042c466f056236ebb8ed860293edcb0a7f83939b01a8805
+SHA512: 66ca93dfb6bcf1066b20e4d9e8c771955a16f66aa3dd208a75580a6f58ae257d8695f1a1a12e16c0173bf57e5311977fd2d5ef1d24dadfccad3d38ee9cf1d5ff
+Homepage: https://frida.re/
+Description: Observe and reprogram running programs.
+Name: Frida
+Author: Frida Developers <oleavr@nowsecure.com>
+
 Package: rootless-compat
 Architecture: iphoneos-arm64e
 Version: 2.0
@@ -4957,6 +4993,118 @@ Description: 让选定的 app 退到后台保持常驻不被杀，重新打开�
 Name: 常驻后台
 Author: wacljcr
 
+Package: wiki.qaq.irisin
+Architecture: iphoneos-arm64e
+Version: 5.1.8
+Priority: optional
+Section: Applications
+Maintainer: OwnGoal Studio <no-reply@owngoal.dev>
+Installed-Size: 22232
+Depends: firmware (>= 15.0)
+Filename: debs/wiki.qaq.irisin_5.1.8_iphoneos-arm64e.deb
+Size: 5850456
+MD5sum: 8ea84b0a1154f20c02d1eee105b6f55e
+SHA1: 526a9d5653c03c753f3c8ed2bd33fae83cfe0355
+SHA256: 898b7057e113ea000a91ef609de9387a3c0ea2ca608dee968d85f818bc90176a
+SHA512: f9e55781745f3f4de0979871adaadd77240a1218f736250263ba2bd3131fda2b16efc2af63bddf5d3b0cf33be90e495e09857ce91dc60b66740b0b7de4e84604
+Homepage: https://github.com/Lakr233/Irisin
+Description: Modern package manager for roothide custom firmware
+ Browse your repositories, install and remove packages, keep tweaks updated
+ and read every depiction, on iPhone and iPad. The app runs without root;
+ installs go through a small on-demand root daemon whose helper installs
+ packages natively and registers apps with LaunchServices itself. No dpkg,
+ no uicache.
+Name: Irisin
+Icon: https://lakr233.github.io/Irisin/icon.png
+Depiction: https://lakr233.github.io/Irisin/
+SileoDepiction: https://lakr233.github.io/Irisin/depiction.json
+Author: OwnGoal Studio <no-reply@owngoal.dev>
+
+Package: wiki.qaq.umbra.patcher
+Architecture: iphoneos-arm64e
+Version: 3.0-2
+Section: Utilities
+Maintainer: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Installed-Size: 2532
+Depends: firmware (>= 15.0), bash, coreutils, findutils, grep, sed, libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
+Conflicts: com.roothide.patcher
+Replaces: com.roothide.patcher
+Filename: debs/wiki.qaq.umbra.patcher_3.0-2_iphoneos-arm64e.deb
+Size: 882202
+MD5sum: 98eba5ce5e44683b9d308f0a87d1f589
+SHA1: d3e6e3aad134bac31287a7f19f018aec7cf7ee37
+SHA256: 5d82e5d51e75f653412ecf0a8a255f4f73c8257c32d3f428d21eb633705eabe4
+SHA512: 295b8098b3ab5800c2a87e2a4eaeb5d1134fe99d3924a2ddc40687403072089ea9966b471f911abd2ad86fec73460087bec44805b82792442ab0aecac77125a0
+Homepage: https://github.com/owngoal-dev/RootHidePatcher
+Description: Convert supported tweak packages for RootHide custom firmware.
+Name: Umbra Patcher
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Support: https://github.com/owngoal-dev/RootHidePatcher/issues
+
+Package: ws.hbang.alderis
+Architecture: iphoneos-arm64e
+Version: 1.2.3-8+debug
+Section: Development
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Installed-Size: 6016
+Provides: org.thebigboss.libcolorpicker (= 99.0), me.nepeta.libcolorpicker (= 99.0)
+Depends: firmware (>= 12.0), firmware (>= 12.2) | org.swift.libswift (>= 5.0), uikittools
+Replaces: org.thebigboss.libcolorpicker, me.nepeta.libcolorpicker
+Filename: debs/ws.hbang.alderis_1.2.3-8_debug_iphoneos-arm64e.deb
+Size: 1744732
+MD5sum: 210ca1d2dd1ed492331fc33901e93659
+SHA1: b70717fdec081edec492aa6b044e14bcede0a956
+SHA256: e60962c80ce7abf048965f18628659acdd06e8c49cade86fb73bfdf97fdfc9ee
+SHA512: 118f938337574b71bfabda764e28dee355cf6ac14d2bf5a940c722b52cb8bac50f0bcc5d7d8d56f6c0138c5dc56117f3b78f1b7e8ed0d93211237a9955047cbb
+Description: Color picker support library for tweaks
+Tag: role::developer, compatible_min::ios12.0
+Name: Alderis Color Picker
+Author: HASHBANG Productions <support@hbang.ws>
+Depiction: https://chariz.com/get/alderis
+Icon: https://img.chariz.cloud/icon/alderis/icon@3x.png
+Support: https://hashbang.productions/support/
+dev: hbang
+
+Package: xc.lzsxcl.o2pro
+Architecture: iphoneos-arm64
+Version: 19.0.1BT
+Section: Tweaks
+Maintainer: lzsxcl
+Installed-Size: 32212
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Filename: debs/xc.lzsxcl.o2pro_19.0.1BT_iphoneos-arm64.deb
+Size: 13309788
+MD5sum: 4d9767ab1a66ab8073bf2bd9675e6415
+SHA1: 70cbf0393641d2baf1f9f2e288ffe8854cc808b6
+SHA256: 070555f3889c58c85db05e40e53fc22f9f418e1c03ecfb6bbdec7b92627e912d
+SHA512: a3aacf2ff4296a554cd90d44ed35807230fdeb01da16c185c0bd94add75b3fde01386ab94c34ddbcd36f13a3b6504fb85d97e44ccad873f3d88764f4a9ee1b6c
+Description: TOOL TINH CHỈNH IPHONE BETA 1
+Name: o2Pro Việt Hoá
+Author: lzsxcl
+Depiction: https://lzsxcl.github.io/repo/depictions/?p=xc.lzsxcl.o2
+Sileodepiction: https://lzsxcl.github.io/repo/sileodepictions/xc.lzsxcl.o2/depiction.json
+Icon: http://cdn.share.lzsxcl.cc/Tweak/o2Pro.jpg
+
+Package: xyz.cypwn.hellokeyboardai
+Architecture: iphoneos-arm64
+Version: 6.6.6-10k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: cn.zqbb.hello.keyboard.ai, com.zqbb.hello.keyboard.ai
+Filename: debs/xyz.cypwn.hellokeyboardai_6.6.6-10k_iphoneos-arm64.deb
+Size: 12148526
+MD5sum: 113062096237856d155f55f994172ef4
+SHA1: fbb2b524e1c0d07a5ba288f69f3b51d148b8e55c
+SHA256: 1a00554f7ae641553329684625e7c2e67ec78a88d98550c85d0e29ad47294194
+SHA512: 785f5e14e13c2a10664385cd49431a9b10963242d216029043f4ce17533707174941af2ff37f1962d4f556965dc9c9e773036fdfb655706290c7c465c78f5988
+Description: Quickly activate AI mode.
+Depiction: https://repo.cypwn.xyz/depiction/3721
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3721
+Icon: https://repo.cypwn.xyz/packages/HelloKeyboardAI-Rootless/icon.png
+Name: HelloKeyboardAI
+Author: zqbb
+
 Package: xyz.cypwn.k2geisland
 Architecture: iphoneos-arm64
 Version: 1.2.0k
@@ -4999,4 +5147,33 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3486
 Icon: https://repo.cypwn.xyz/packages/RemoteCompanion-Rootless/icon.png
 Name: 多功能快捷手势
 Author: Saihgupr
+
+Package: xyz.cypwn.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.6.8-11
+Section: 实用工具
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/xyz.cypwn.swipedeck_0.6.8-11_iphoneos-arm64.deb
+Size: 3644694
+MD5sum: 194406f497c3e92408bd2d674836a73a
+SHA1: f2bf2adef63e8a7ecf067e82be2d841513e10db8
+SHA256: 629bf842ff0745fab80c1853bfc42ea1b8a7faf3d6cfaa1a93ce26f8aef581de
+SHA512: 5e1fd88e2063c018de003a6e9bfa43018c50fa620ec051a2bb6508f07e693a986c18b34da1f269585bb0b4af660b6a858acc43238915cce3d23217a29ddd379e
+Description: 底部右侧上滑唤出快捷操作面板，按钮、手势、实体键全可自定义。
+  【核心功能】
+  - 快捷面板：自定义按钮（Respring、微信/支付宝付款、锁屏、计算器、常用 App 等），支持触发区域、唤起方式与锁定屏禁用
+  - 面板外观：深色/玻璃/GlassPro 三种主题，渐变预设、背景图或背景视频与背景音、圆角、高度、布局、动画时长与音效均可调
+  - 区域手势：状态栏左右、屏幕中区与底区、桌面与锁屏的双击/三击/长按，双指三指长按、捏合、图标滑动、摇一摇
+  - 实体键：电源键、静音键、音量上下键、Action 按钮、AirPods 按压，支持单击/双击/三击/长按分别绑定
+  - 增强功能：截图隐藏状态栏、屏蔽截图检测、跳过照片删除确认、无限照片缩放、关闭快门声、全屏相机、OLED 黑键盘、面板宠物、节日烟花、VPN 指示
+  - 定时任务、事件监听、配置备份与恢复
+  【使用说明】
+  - 设置路径：设置 → swipedeck 快捷助手
+  - 从屏幕底部右侧上滑即可唤出面板，首次使用建议先在「面板配置」里调整触发区域
+  - 支持 iOS 15.0 及以上，arm64 无根环境
+Name: swipedeck-快捷助手（免授权）
+Author: zooah212
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/xyz.cypwn.swipedeck.json
 
