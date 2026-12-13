@@ -3476,6 +3476,25 @@ Name: 电话助手iOS16-正式版(Roothide)
 Author: xybp888
 dev: xybp888
 
+Package: com.yechen.globalfont
+Architecture: iphoneos-arm64e
+Version: 1.1.13
+Section: Tweaks
+Maintainer: yechen
+Installed-Size: 380
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 16.0), firmware (<< 18.0), preferenceloader, mobilesubstrate | ellekit
+Filename: debs/com.yechen.globalfont_1.1.13_iphoneos-arm64e.deb
+Size: 22032
+MD5sum: 9a55b62027c701ee58a52ee101bab76a
+SHA1: 46f2e243b92fc1b9d4d08a8ced30bcc31d7769b3
+SHA256: d3c92c44984c682410d29dae6a10192b563225cb13c08a564db543365cc8597b
+SHA512: f458da28feda1bf3698a47b909f4dbc0bbb8a5990ce1fec1f0f683dde869687cb5c074205129909a59a0463ee697401334932350dfecaff31f560c719fff04d3
+Description: 仅对桌面长按菜单、锁屏播放器和锁屏通知应用 iOS 原生深浅外观。
+Tag: role::enduser, purpose::extension, cydia::requires-respring
+Name: 文字深浅切换
+Author: 夜辰
+
 Package: com.ylr.wcfloatsplit
 Architecture: iphoneos-arm64
 Version: 3.0-5
