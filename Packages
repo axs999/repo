@@ -1950,6 +1950,24 @@ Name: AppData
 Author: Fouad Raheb <support@fouadraheb.com>
 Icon: https://mlgm66.github.io/icon/appdata.png
 
+Package: com.mlgm.autovarclean
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 272
+Depends: firmware (>= 15.0), mobilesubstrate, launchctl, com.mlgm.actra
+Filename: debs/com.mlgm.autovarclean_1.1.1_iphoneos-arm64e.deb
+Size: 40546
+MD5sum: 596a9bb24c8122c162970189cf612b26
+SHA1: ee96d1103ac55c488371d68a2167ac16adb552d8
+SHA256: 0238185862358ca3e90ac4ee8834eced0aa77056d654f5a2f5ff82c3a3705fdd
+SHA512: e9c188af724c376d54616e88acde7f80e6426cdddfa5ebe5dae28f92161805922e7722b1a0d139ddcdb7fb312549a806b14ba659e92c5154e24f332adfad525d
+Description: 通过 Actra 执行 RootHide ManagerApp 的 Var 清理。
+Name: Auto VarClean
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/AutoVarClean.png
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
