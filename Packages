@@ -2292,6 +2292,41 @@ Description: Rain的Dock栏更美观/毛玻璃/发光边框/壁纸联动/电池�
 Name: Rain 的 Dock（免授权）
 Author: Rain
 
+Package: com.rain.processmonitor
+Architecture: iphoneos-arm64e
+Version: 1.1.1-14+unlocked
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1624
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.rain.processmonitor_1.1.1-14_unlocked_iphoneos-arm64e.deb
+Size: 311952
+MD5sum: 8cff2f4ab5515c1f014d29529aea7553
+SHA1: ceec9ccdbe08320f3ce02c7e4c82ef6fc04585d2
+SHA256: c35d6c607463c03c119153578bfdb336b58693e218ce531486751a33e3181f61
+SHA512: 8f77f8787a52e0c33cfc6d02d3d23a0b8d4ad6635796a8c4fb899fee13b35fa1def335510f912817b1c018dcafb73092eef7d8cc3146e44d25255976cae3ce87
+Description: 进程监控与管理工具。功能包括：使用统计、性能统计、通知统计、运行中进程、插件管理、定时调度、插件备份、更新检测、资源监控、启动分析、后台管理、超级墓碑、双声音通知、应用冷冻、依赖关系分析、进程关系图谱、应用DNA分析、网络流量监控、A/B对比测试、Tweak热加载、剪贴板监控、发热追踪、沙盒检查、Hook探测、进程快照对比等。
+Name: Rain 的应用（免授权）
+Author: Rain
+
+Package: com.rain.raincontainer
+Architecture: iphoneos-arm64e
+Version: 2.9.0-7+debug
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1956
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, com.opa334.crane
+Filename: debs/com.rain.raincontainer_2.9.0-7_debug_iphoneos-arm64e.deb
+Size: 317660
+MD5sum: 0d0fffff7ae0510462a879ff85174647
+SHA1: 41c11800cd1762a143624251be74421f8a3e5fb3
+SHA256: f78e189d155c4fd1371c97689a3241c99a365681546be65b263118b63f050d2c
+SHA512: 7b0549f44397c8bc0c390939212c0acb52c1caaaef28dcd229aadb17641d994547ee8c206bd0cf3d5292b901e243c687038fe337d5d326a2d353830ebd075d30
+Description: 基于 Crane 开发，感谢作者 opa334 编译开发的优秀插件；需安装原版的 Crane 即可生效
+Name: Rain的容器
+Author: Rain
+
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
 Version: 1.0-1
