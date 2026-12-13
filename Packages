@@ -2015,6 +2015,22 @@ Description: 微信液态玻璃美化插件，已去除授权。微信界面液�
 Name: LiquidUI（免授权）
 Author: TLzypjy
 
+Package: com.liquidui.liquidui180
+Architecture: iphoneos-arm64e
+Version: 1.80
+Section: 微信插件
+Maintainer: TLzypjy
+Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
+Filename: debs/com.liquidui.liquidui180_1.80_iphoneos-arm64e.deb
+Size: 16616360
+MD5sum: 3be38c9b409d0361f42471c6efd91767
+SHA1: 5e28700678b96818ad3c6ca7fa64ff3b77e7e2e3
+SHA256: 5834f00b6660f106e21c065ec559b1a81c06fd72d6cb031761a894b640777245
+SHA512: 2ab0ebbc6a9ebd5b2fa4bd96a1f781fb3f5ac400b7e6636aa213008cc3adb534734eafc0c4f200027dfba1838a4d4633084f307fe480d0e81b79083d8beb6c63
+Description: 微信液态玻璃美化插件，已去除授权。微信界面液态玻璃风格美化，含输入框、列表、动态岛等组件。
+Name: LiquidUI（免授权）
+Author: TLzypjy
+
 Package: com.liquidui.wechatglass
 Architecture: iphoneos-arm64e
 Version: 1.0
