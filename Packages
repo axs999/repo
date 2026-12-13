@@ -1439,6 +1439,24 @@ Section: Tweaks
 Maintainer: 一刀
 Installed-Size: 55608
 Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Filename: debs/com.charlieleung.trollopenjb_1.5.2_iphoneos-arm64e.deb
+Size: 24269102
+MD5sum: f6f1c0c707649897eae3ce151b4e5e65
+SHA1: 91162133c20b77d47951821aea56b5c5bd8b3324
+SHA256: afcae623dc0a8c74631538caa9dd98dee53489d6ec3fb1c5fcd0742c6f10988c
+SHA512: f87cfb7cd36ad8354ffe95c1830e6c72d8229c0e016de03a3fbbc9f3cec520c458f32409a2a876d41cae4cac17673b147643b18a97446297900172301cdac11b
+Description: 内置离线版，在16系统隐根状态测试正常，其他系统自测。
+ 需验证刀铺会员 无会员请勿下载
+Name: TrollOpen 无根（免授权）
+Author: 一刀
+
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: Tweaks
+Maintainer: 一刀
+Installed-Size: 55608
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
 Filename: debs/com.charlieleung.trollopenjb_rootless_1.5.2_iphoneos-arm64e.deb
 Size: 24269102
 MD5sum: f6f1c0c707649897eae3ce151b4e5e65
@@ -1812,6 +1830,51 @@ Description: Swap/freezer settings and App protection for iOS 15-18, with option
 Name: SwapMem
 Author: gavin & Banana
 
+Package: com.jontelang.snapper3
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: Jonathan Winger-lang
+Installed-Size: 4148
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader
+Conflicts: com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33
+Filename: debs/com.jontelang.snapper3_1.2.1_iphoneos-arm64e.deb
+Size: 1265604
+MD5sum: abc5abec51fbd5ea7e0d5bf5ec018069
+SHA1: 14a19bb9fe0bced0a113d3584d981866cd6d035a
+SHA256: 10f5ea785cb2ff174c135a777496c87479b20d59623ccbe65be104ed90d28014
+SHA512: 4a08cdc5347ffaec3e5ba961eec81624390eb2f1dfd1e67541c314d7ad187c1be218fab99f0340bbf7650d70bf1e343d34a2a5ddb8aa65e914018b0a6c0271a0
+Description: Pin screenshots on the screen.
+Name: Snapper 3
+Author: Jonathan Winger-lang
+
+Package: com.jzksnsjswkw.pusher-rootless
+Architecture: iphoneos-arm64e
+Version: 3.0.1
+Section: Tweaks
+Maintainer: jzksnsjswkw
+Installed-Size: 7748
+Provides: com.jzksnsjswkw.pusher
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist, com.82flex.libsandyxpc
+Conflicts: com.noahsaso.pusher, com.jzksnsjswkw.pusher, com.jzksnsjswkw.pusher-roothide
+Replaces: com.noahsaso.pusher, com.jzksnsjswkw.pusher, com.jzksnsjswkw.pusher-roothide
+Filename: debs/com.jzksnsjswkw.pusher-rootless_3.0.1_iphoneos-arm64e.deb
+Size: 4416478
+MD5sum: 565f593847b6c5d5a554a6416941c745
+SHA1: 4aa5ffa120a5247c653b01b332ceb68005585f84
+SHA256: 5dd4840f200b385ff09e3e59bc89f059455893c0e147efaa3089e4a7c2f150c6
+SHA512: 187b2e75dc8a1fa9d36773025654f24e8924d68198e159fe1b864cff4ab3abcd62c297b0dca36fef06a4d58a5f0a833e604fe90390eaabf060409a547991d4f6
+Description: 将通知转发到其他设备
+ 将收到的通知转发到你想要的地方，还可以根据关键字拦截通知
+ .
+ - 将通知转发到 Bark、钉钉、企业微信、飞书、邮件、Gotify、Webhook 等
+ - 写 JavaScript 自定义转发服务
+Name: Pusher-rootless
+Author: jzksnsjswkw <214893178@qq.com>
+Icon: https://jzksnsjswkw.github.io/repo/pusher.png
+Depiction: https://jzksnsjswkw.github.io/repo/
+
 Package: com.jzksnsjswkw.relocate-rootless
 Architecture: iphoneos-arm64e
 Version: 1.3.5
@@ -1935,6 +1998,22 @@ SHA512: 43b8983f7e4e3852af0d6fae3047a863e13c15ad43f8acb3c707456a09c871c69325f939
 Description: animation Liquid Morph
 Name: Liquid Morph
 Author: Fujb
+
+Package: com.liquidui.liquidui178
+Architecture: iphoneos-arm64e
+Version: 1.78
+Section: 微信插件
+Maintainer: TLzypjy
+Depends: mobilesubstrate | org.coolstar.libhooker | ellekit, firmware (>= 15.0)
+Filename: debs/com.liquidui.liquidui178_1.78_iphoneos-arm64e.deb
+Size: 15840596
+MD5sum: 747c2be346ceea30d65bc915691aa2d3
+SHA1: 6ac7a713236194a6e2a2e34797dbb6aa4c460633
+SHA256: 188a3bbb2b62bd0d97700b6391347532ae2920d8406d4c801e13598a55c7c1a4
+SHA512: c3087e335e6f14d14f02786b602095277edf21e0f8ae654c8be83f328fb01a924458c8ed43feaec442368be78d383268483f0794761e134b702ff2c762ad3ee5
+Description: 微信液态玻璃美化插件，已去除授权。微信界面液态玻璃风格美化，含输入框、列表、动态岛等组件。旧版本，供降级使用。
+Name: LiquidUI（免授权）
+Author: TLzypjy
 
 Package: com.liquidui.wechatglass
 Architecture: iphoneos-arm64e
