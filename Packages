@@ -2702,6 +2702,24 @@ Name: ScreenCore分屏
 Author: SuSu
 Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 
+Package: com.susudear.screencore
+Architecture: iphoneos-arm64
+Version: 2.0.1
+Section: Tweaks
+Maintainer: SuSu
+Installed-Size: 2960
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore_2.0.1_iphoneos-arm64.deb
+Size: 463492
+MD5sum: 5a1601d9cb2ada3527b48f09b2da0bf6
+SHA1: 9d2635d5e4cf7643a34a35509fed9bc54f6fe97a
+SHA256: 8a78b2aaf870f494630e444b432750b5362a2ab964ba4fc4e8231e4aec373a9e
+SHA512: 826f89c70e8a05b672fc0b906700c136b22d596ae9adc04c86373666c26447a630e521ea32497f80f980802d7f9fac2cc143b8d938d8a041bb981691c9069a37
+Description: 分屏而已
+Name: ScreenCore
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64
 Version: 2.3.6
