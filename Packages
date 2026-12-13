@@ -168,6 +168,29 @@ Name: CocoaTop64 inject (RootHide)
 Author: Domo, SXX , zp
 SileoDepiction: https://rootless.zqbb.cf/web/cn.zqbb.cocoatop64.inject.roothide
 
+Package: cn.zqbb.fix120hz.obf
+Architecture: iphoneos-arm64e
+Version: 3.3.3-3
+Section: Hello系列
+Maintainer: zqbb
+Installed-Size: 1216
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/cn.zqbb.fix120hz.obf_3.3.3-3_iphoneos-arm64e.deb
+Size: 413006
+MD5sum: 07c4b1dcb8857c8ecb4e3eb375c40b2a
+SHA1: 8e82bf5f92d983762673e3ebc7a7bc21f7ed5d71
+SHA256: a2e1d1ec3a2e65388f49de171d6286410c5746a706d87ee0e4083b228e05223b
+SHA512: 177f8a5aedc830c5d08e0a79ecb901e46be63ba8dce75791820849d841398209883e4213c3d1bc87841e1e4ab2d6d669cf3be41610a823cd18c4560bb5027d1d
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Name: Hello 120Hz（免授权）
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
 Package: com.000.themelab.old
 Architecture: iphoneos-arm64e
 Version: 1.7.4
@@ -255,6 +278,25 @@ Name: FV分屏（免授权）
 Author: be-huge
 Icon: https://axs66.github.io/pro/icon/svp.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
+
+Package: com.Axs.kongzhidiy
+Architecture: iphoneos-arm64
+Version: 2.3.3-end
+Section: 控制中心
+Maintainer: binglan
+Installed-Size: 3028
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.Axs.kongzhidiy_2.3.3-end_iphoneos-arm64.deb
+Size: 674340
+MD5sum: 666e7676fdc00eb84385165fde65a776
+SHA1: f9aa43f3a24de302530bd4c9884e117f4216fa25
+SHA256: 6586461cacda4d16afbe9a5fbbcd4ff3ad95bc92bf1aec96d633cf5fd3c5489b
+SHA512: 430ab544d1c31eeeab66ede8db6c127fec690da696cabf04f0f2f24d40ec3eef75013abede72f3f5bfa584d0b3f92681e680d151b51476395b757d459c5b55d4
+Description: 这是一个简单的控制中心美化插件。
+Name: 冰蓝控制中心2.3.3-end（免授权）
+Author: binglan
+Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
 
 Package: com.Axs.qjsy
 Architecture: iphoneos-arm64
@@ -499,6 +541,58 @@ SHA256: 8dc215e594a51648111b6387793451e8fb3583c93222b5b266d793e936e2658c
 SHA512: 41eae266a9ca213f2fc08efc281d72736c7177ab4ac36d579fa5d95b301bbbca817a86ef68ef3138e1aab1f47afc90d4443bc8ee225ad7e74bd5348fd32f016f
 Description: 灵动岛背景美化插件
 Name: 灵动岛背景（免授权）
+Author: 冰蓝
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64
+Version: 1.0.7
+Section: 系统美化
+Maintainer: 冰蓝
+Installed-Size: 772
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.binglan.dynamicfx_1.0.7_iphoneos-arm64.deb
+Size: 115776
+MD5sum: 0da67c62ffd42d0b476436f7415b419a
+SHA1: 5ebb648d4dd7e0f49e5de4139b97c74268cdd8d2
+SHA256: 61b88f7b7a80a55d778a4fda6ad72d169a9234180531d0d1bc4bc2b0b5d0adb1
+SHA512: 8badedbdce50d358d8ad73dcd08122fbb2749d41d6858fe8041c2ad4784b7f31f9dacc3cd10ac63c4c6e4c992705089341c9e59dff8935d73b6067c85c9fe0b0
+Description: 灵动岛背景？
+Name: 冰蓝灵动岛背景（免授权）
+author: 冰蓝
+
+Package: com.binglan.kongzhidiy
+Architecture: iphoneos-arm64
+Version: 2.3.6-end
+Section: 控制中心
+Maintainer: binglan
+Installed-Size: 8024
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.ccsupport
+Filename: debs/com.binglan.kongzhidiy_2.3.6-end_iphoneos-arm64.deb
+Size: 3740156
+MD5sum: d013692bdeedab422b38ad5d1a373149
+SHA1: daef32141d5e97102fdb5d9ffd65a4ad3ef5f756
+SHA256: 0707fdaf56ccdfe284afcfdd5f9bafab6726d0dd1f32bf99a06a3e8b52d2744e
+SHA512: 85d0fce7822d691854685970f2228ba10947c8ec57007eac74a52301be12019bad0563e9877c53b42cbd1e68ab655b7522e85aef5fa6b684cd94b972766d67fb
+Description: 控制中心中心美化？
+Name: 冰蓝控制中心2.3.6-end（免授权）
+Author: binglan
+Icon: https://i.imgs.ovh/2026/06/10/dfb8c206be141bb3c7d070b29d0d9d56.jpg
+
+Package: com.binglanqjsy.deb
+Architecture: iphoneos-arm64
+Version: 3.0.0
+Section: 系统美化
+Maintainer: 冰蓝
+Installed-Size: 908
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.16)
+Filename: debs/com.binglanqjsy.deb_3.0.0_iphoneos-arm64.deb
+Size: 164700
+MD5sum: 7b8c58cb8a72be2619d24206150ec195
+SHA1: 906f4452fecc7b97c088a4dab5badde54635ae75
+SHA256: c57f554ec6d687d2214fc9b39d52a20aa7be8d9ae2adc58c2f2be6645f6e16ce
+SHA512: c74236393ef3602b1d6b5f32e59007b5140eae3304a61d3d18c2d358c951d8dd5e8fd0c52258796750cf5e6bada229dc207b0605e595e2211dc058667c6b207c
+Description: 添加全局水印相关功能，支持截图水印，录屏水印，套壳截图，套壳录屏。
+Name: 冰蓝全局水印套壳（免授权）
 Author: 冰蓝
 
 Package: com.bolilita.free
@@ -981,6 +1075,36 @@ SHA512: c20f43fd2628bd51151c0ad5629e6dd927a9449605ce1937119fc782c38ee8dac36f3a09
 Description: 微信主题盒子
 Name: 主题盒子（免授权）
 Author: Mao
+
+Package: com.tlzypjy.douyinvirtualreward
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 实用工具
+Maintainer: TL回收站
+Installed-Size: 424
+Depends: mobilesubstrate, firmware (>= 14.0)
+Filename: debs/com.tlzypjy.douyinvirtualreward_1.0_iphoneos-arm64.deb
+Size: 130390
+MD5sum: d633de75f846df133cfc8128bf2b816a
+SHA1: 59bdbe756dc3e50e684b5a148250397a6ad93207
+SHA256: c8e9df27ce02acdfd292b7be7cd4353038e3bed97b2bf03f1573213a00d4f759
+SHA512: 94113a4af61a1cf38381eec00cecebbf9e9a09ceda7fa1117fb31503baa0045788dc7caba9131099cec873f672baaf9c7c99dbc1b16d06c0b1f4efb8ac883d89
+Description: 抖音直播间本地虚拟打赏插件：在直播间内本地模拟刷礼物、虚拟钻石余额与财富等级徽章，播放官方全屏特效和公屏消息，全程零扣真实钻石。
+  【核心功能】
+  - 本地刷礼物：在抖音原生礼物面板点嘉年华等任意礼物即可播放官方全屏特效、连击条与公屏消息，不扣真实钻石
+  - 自定义本地钻石：可设 100 万钻、999 万钻或任意数值，仅本机显示
+  - 财富等级徽章：自定义公屏等级（Lv1～Lv75），可选原等级 / 榜一同步 / 仅特效三种模式
+  - 神豪体验：进场飘屏与大礼顶部广播
+  - 神秘 / 稀有礼物库：自动收录直播间见过的稀有礼物，可点选设为连击目标
+  - 一键节奏连刷：自动按节奏连发，期间点连击按钮可随时停止
+  - 本场状态与诊断日志：查看本场贡献、一键重置虚拟余额、复制或导出日志
+  【使用说明】
+  - 双指打开设置界面（在抖音内双指轻点屏幕唤出）
+  - 进入直播间后生效，需真实送礼时关闭总开关即可
+  - 支持 iOS 14.0 及以上，arm64 无根环境
+Name: 抖音虚拟打赏（免授权）
+Author: TL回收站
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.tlzypjy.douyinvirtualreward.json
 
 Package: com.unknown.wuzeililiang
 Architecture: iphoneos-arm64e
