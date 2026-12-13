@@ -2041,6 +2041,24 @@ Name: PrefNest
 Icon: https://mlgm66.github.io/icon/prefnest.png
 Author: mlgm
 
+Package: com.mlgm.taploom
+Architecture: iphoneos-arm64
+Version: 1.1.8
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1124
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.mlgm.taploom_1.1.8_iphoneos-arm64.deb
+Size: 184744
+MD5sum: e48d33d604d723968a4d104aa1a136bd
+SHA1: cc1ec8c98cd2bedfce9b5a73d8d71c6a1ce4fa3f
+SHA256: 8c3b3c12aa455b799246d6ae61cbfbd75e53201efacc8a1a1265a49311bd9ff7
+SHA512: c004cdd39747043a98754bcd0bc9a4d065ebbc38aae7b368626e5de0657731032e8edebab49f51a78b15dc1d044a0e0fb870b92a49f03a40e780ea82f3bd3442
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
