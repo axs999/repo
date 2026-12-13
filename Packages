@@ -2175,6 +2175,24 @@ Name: CCSupport
 Author: opa334
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
 
+Package: com.opa334.libsandy
+Architecture: iphoneos-arm64e
+Version: 1.1.6-4
+Section: System
+Maintainer: opa334
+Installed-Size: 468
+Filename: debs/com.opa334.libsandy_1.1.6-4_iphoneos-arm64e.deb
+Size: 45996
+MD5sum: 79ce3b491989d0e775cc324cd8a906f6
+SHA1: 9fcb65e9e2b24dedcd16f620caa53a14ddec69f5
+SHA256: 3b22f89afa6811633f4eeba7ac3aa3fcde32ea4320ca248b3a80188d23617df7
+SHA512: 3ccadcfbe056320157756bcfbdec319b971023b0940dcdf869e31c42b4e0ad447190c99a9306505dbdc306c10a1fb3e6905a25935c22d250de68d66ff05eee10
+Description: Securely extend the sandbox of system processes and user applications
+Tag: role::developer
+Name: libSandy
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=libsandyDp
+Author: opa334
+
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64
 Version: 2.1-5beta1
