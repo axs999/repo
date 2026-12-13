@@ -3175,6 +3175,22 @@ Description: WeChatNeo 微信美化全家桶（免授权）。主面板/截图�
 Name: WeChatNeo（免授权）
 Author: personal
 
+Package: com.wcneo.free
+Architecture: iphoneos-arm64
+Version: 1.1.2-3
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.wcneo.free_1.1.2-3_iphoneos-arm64.deb
+Size: 4152168
+MD5sum: 57feedd2f68dfe36450422e71b0cbbbe
+SHA1: 78027d609b3ca669a58d0dce2dd57a4d69a3c093
+SHA256: db5c8ee1dd0182730cdd690aae8c14bc2b8159e16df77ef1a0b1d89c8724269e
+SHA512: 69405e6cb83beb03ead3c0794694488a8d5a08c34211044a726d9ccc433e6c0f07defc4f22fd48883c5840fdebe9aa65e092ed3fba3f922edd921052ecc37381
+Description: WeChatNeo 微信美化全家桶（免授权）。主面板/截图工具/手势截图/头像自定义/主题色等。
+Name: WeChatNeo（免授权）
+Author: personal
+
 Package: com.wkk.aemulo
 Architecture: iphoneos-arm64e
 Version: 1.2.5
