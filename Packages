@@ -2855,6 +2855,132 @@ Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺�
 Name: 隐藏地球图标
 Author: wacljcr
 
+Package: com.wacljcr.keyboardstatus
+Architecture: iphoneos-arm64
+Version: 1.4.48
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 1308
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.keyboardstatus_1.4.48_iphoneos-arm64.deb
+Size: 439696
+MD5sum: 70361122b87cf19ac5695f82d9274087
+SHA1: 31151ed396755cad2c014236b9f14649f1bbf105
+SHA256: 8552d431dd6c71e5eaada04523c287f37c5a0b4fe2129929c1b7485485e8a911
+SHA512: 848b3edbdcf305a3144a1a0e81084ae2c9e8bdbccb9884638643da3b88eaa12eaddcf477fd943b06544f4aebeaba8ca485f02697c40c7d75c065a07225aa0c4f
+Description: 给系统键盘底栏加一排常用按钮，打字不用再长按选字
+ 在系统键盘下方加一排按钮：全选、剪切、复制、粘贴、剪贴板历史、短语、光标左右移、短删、全删、撤销、收起键盘、快捷启动、文言文、切换输入法，共 16 个。每个都能单独开关，也能拖动排序；工具栏支持单排／双排、图标版／文字版，字号、间距、左右偏移与上下抬高都可调。
+ .
+ 【隐藏地球键】（合并自 HideGlobe，默认开启）：把系统键盘最左下角那个输入法切换键整个藏起来、同时禁用点击，底栏更干净也少误触；需要切输入法时用工具栏上的「切换」按钮代替，功能一样。开关随时可关，关掉后地球键原样回来。
+ .
+ 其他细节：
+ - 验证码 / 密码等纯数字、密码框场景自动隐藏工具栏；Flutter / React Native 应用不会被误判成「假输入框」
+ - 「全选」选中网址时，再点一下 = 复制 + 跳转
+ - 四种光标样式：系统默认 / 细竖线 / 横线 / Mac 拼音横线
+ - 复制网址三档：关闭 / 浮出「跳转网页」按钮（默认）/ 直接用指定浏览器打开，浏览器可自选
+ - 文言文转换与剪贴板历史均为本地实现，不联网
+ - 一键备份与恢复设置、诊断信息、设置内反馈入口
+ - 不注入 SpringBoard，空闲不轮询、不驻留，逐功能可关
+ .
+ 支持 iOS 15.0 – 16.6 的 rootless 越狱（Dopamine / Relaxin / RootHide）。设置入口：设置 → 键盘下方状态。遇到问题点右上角「反馈」，会自动带上机型与系统版本。
+Name: 键盘下方状态
+Author: wacljcr
+
+Package: com.wacljcr.lockscreenclock
+Architecture: iphoneos-arm64
+Version: 1.0.0-18
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 396
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.lockscreenclock_1.0.0-18_iphoneos-arm64.deb
+Size: 54798
+MD5sum: 25e964d36b81b8a376ed5f928b7bc6ef
+SHA1: f553573e83da3cf8ff26bc0230fbc6fa93386789
+SHA256: 4113f5874c9ac14f2f992b5f6c3e27336a5dee845e7406c96df10468d67222e9
+SHA512: 2622d1b0a75809bd04cc40783c624a0bcbb1a777621a7d4b5b89c9f169c6fac88274b25ea4b410f4cbdd71cfbc58e440f6708f74f69340445bab3565639fca8b
+Description: 锁屏后时钟显示时分秒并着色（支持时分/秒双色）
+ 手机锁屏后，系统时钟改为「时:分:秒」实时显示并着色，支持彩虹渐变 / 预设纯色 / 系统色板 / 时分秒双色。
+ 横屏锁屏时叠全屏大时钟，竖屏不叠加。设置 → 锁屏时钟可开关、显示秒、12/24 小时制、选颜色。
+ .
+ 仅适配 Relaxin 16.6 越狱；多巴胺用户谨慎安装，不生效请卸载。
+Name: 锁屏时钟
+Author: wacljcr
+
+Package: com.wacljcr.nomutebanner
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 356
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.nomutebanner_1.0.1_iphoneos-arm64.deb
+Size: 16732
+MD5sum: a59d076ff4b612d0d74304a809361a85
+SHA1: 4f472e26ba2a85fb773d23b236ba51b7ec9c521a
+SHA256: 89af0516def5bd8d7d3d64eb43c407b2a9856f46f10da045441d51446883ae60
+SHA512: 1abc2a85aec8738332baabf2cdd593ffcf655790f6f26537b007b12602835e1e305340ab9287fe8104504ad8fd6e9bf370e5fbdb1e61fd8e3284acbe5d06844b
+Description: 拨动静音开关时不再弹出屏幕顶部的「静音/响铃」横幅，音量 HUD（按音量键那条）完全不受影响。装即生效，设置里可随时开关。本插件只注入 SpringBoard、不启动任何后台定时器、不 hook responder 基础方法。
+Name: 隐藏静音弹窗
+Author: wacljcr
+
+Package: com.wacljcr.qqmixtxtimg
+Architecture: iphoneos-arm64
+Version: 1.2
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 428
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.qqmixtxtimg_1.2_iphoneos-arm64.deb
+Size: 54346
+MD5sum: 371b509e77bec473848aaca30d5d2863
+SHA1: ddb0870485a87f3079379f2672efc7d2ad868fc2
+SHA256: 0342d4dce339bca56e0e52726c90d1f8e32c6fcc5be9b9151a99b612ffd420e5
+SHA512: f9885eda637435fd38363c982602be01687cd288e9b8654cca94c410c1a93986857fa2e334e7535ab175674662867993f74fe388dab7aab41aedfd59896d35bd
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 让移动端 QQ 像电脑端一样把「图片 + 文字」合并成一条消息发送。
+ 在聊天发送流程里，把已选图片与输入框文字合并进同一条消息（text element + image element），
+ 不再需要先把图发完再补文字。支持 iOS 14+ rootless 越狱（Dopamine / Relaxin / RootHide）。
+ 设置入口：设置 → QQ图文同发。
+Name: QQ图文同发
+Author: wacljcr
+SileoDepiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.json
+Depiction: https://wacljcr.github.io/mumu/depictions/com.wacljcr.qqmixtxtimg.html
+
+Package: com.wacljcr.restartcc
+Architecture: iphoneos-arm64
+Version: 2.3.4
+Section: Tweaks
+Maintainer: wacljcr
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader, com.opa334.ccsupport, firmware (>= 14.0)
+Filename: debs/com.wacljcr.restartcc_2.3.4_iphoneos-arm64.deb
+Size: 72650
+MD5sum: ccaf2b41189513b35edb4063854cead7
+SHA1: 9d54321167a172e957f02ce8b36dbf0541fff430
+SHA256: 2ee58de69e04d4415862845f6365093488b346f9966a9bb6a10d799e5a7ebd56
+SHA512: 5fc24dbdb0d901a653feeb42a77a1cc780c3029ad494ebc6361d17e69ac73af75a7b8179e86d45203b48d7e8e3e02c922ecdcd563ea2cdbe6da5792eb8a48d7b
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 控制中心「重启 / 注销」模块 + 设置面板。点按控制中心模块弹出选择框执行；设置内也有对应按钮。
+Name: 重启/注销
+Author: wacljcr
+
+Package: com.wacljcr.restartcctop
+Architecture: iphoneos-arm64
+Version: 1.0.11
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 432
+Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.wacljcr.restartcctop_1.0.11_iphoneos-arm64.deb
+Size: 60874
+MD5sum: 0059e707aabc7e83b19cb69f846edb91
+SHA1: 4593644f5558972026980d2ddca18f160b52a609
+SHA256: 2eeeb853f9a0cccebb31e83a806c0e59a7218fb165b76c3023d08c8413f0145e
+SHA512: 74c06469311136b007dcc7eaec945f6f9b407a72849cec0259fc402b2728c89bc1e566f09ad363468dedb983123126eb7e61244823ebbb1be06569393d8c83ce
+Description: 控制中心右上角电量文字上方电源按钮，点击/长按弹注销、重启、关机菜单并真正执行；按钮随控制中心下拉出现、收起消失。电源菜单内「查看诊断」直接导出日志，不依赖设置。
+Name: 重启/注销（控制中心顶部按钮）
+Author: wacljcr
+
 Package: com.wcglass.old
 Architecture: iphoneos-arm64e
 Version: 3.2.1
