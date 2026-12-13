@@ -464,6 +464,24 @@ Author: binglan
 Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
 
+Package: com.Axs.lddgifbg
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 灵动岛
+Maintainer: liuf
+Installed-Size: 356
+Filename: debs/com.Axs.lddgifbg_1.0.0_iphoneos-arm64.deb
+Size: 15872
+MD5sum: b55b7dc7d98c1c4f417b144bc46dd69b
+SHA1: b1aaf16d5b1f18d405b5a040197bac338162d4c1
+SHA256: 2e293ed6d60710885557972ef9d96943cac71cb7bf6506a92c4a5a271d433761
+SHA512: 0c5569823a21e7f00049d50f0405977160bbda3fbdd9c59c9cea7028e627a8767d27d17bd609fabda920c2b8c0872985a4b9ff900345a11a8b12c6674c030aab
+Description: 灵动岛GIF背景 i!
+Name: 灵动岛 GIF 背景
+Author: liuf
+Icon: https://axs66.github.io/repo/icon/lddgifbg.png
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/lddgifbg/js.json
+
 Package: com.Axs.qjsy
 Architecture: iphoneos-arm64
 Version: 4.1.6
@@ -1177,6 +1195,24 @@ Description: 微信密友插件
 Name: 微信密友
 Author: personal
 
+Package: com.shtm.amplify
+Architecture: iphoneos-arm64
+Version: 1.1-0beta2
+Section: 微信插件
+Maintainer: SHTM
+Installed-Size: 2008
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.shtm.amplify_1.1-0beta2_iphoneos-arm64.deb
+Size: 514264
+MD5sum: 697790000817f82f91f8a9e2deeeaaa3
+SHA1: 64f9c18cf695dba55ac6a5b5cc4551415a55e2bf
+SHA256: 443bc677961ba570bbe229e97fb555bfcba962eea2ea37a8981bebeb7bc3b222
+SHA512: 16e15410304db1e0ebfebc76c2ab849ed80b4207505027b368bf44206cabc0a704bd1682cb7666cc97df08f7c49afce1d20ed6fa7f3910dd16c88bf4f717130d
+Description: 微信美化插件
+Name: AmpLify
+Author: SHTM
+Icon: file:///Library/PreferenceBundles/AmpLifySettings.bundle/icon.png
+
 Package: com.siwenjiajia.tweak.comm
 Architecture: iphoneos-arm64
 Version: 28.35
@@ -1489,6 +1525,24 @@ SHA512: 2513eed7a84f241c525c73dee4eb81f34f55ca008ad4c5c60af4fcfa9d740f3c63cade45
 Description: 小莫助手 - 微信消息隐藏与联系人管理插件
 Name: 微信独立密友（免授权）
 Author: xiaomo
+
+Package: dylv.deepliquid
+Architecture: iphoneos-arm64e
+Version: 0.1.93b
+Section: Tweaks
+Maintainer: Ai
+Installed-Size: 5320
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader
+Filename: debs/dylv.deepliquid_0.1.93b_iphoneos-arm64e.deb
+Size: 2354260
+MD5sum: 00f6ec623bfe1433eb4123a4050e1a2b
+SHA1: dbc718c7b4db67420ab8875daebb4a721fb8ff56
+SHA256: ba41968a47c62e80772cd0e8af922e408b2b2546b0d243b4df4c46008b76a13e
+SHA512: fef8ef19b2193f32f9314b9fc3a72c729b7fc9e8b5423aee278310dec9e3072cd6d0e759b615c2bee24ef9e1a57dbfa58e10cb14533bf2ea97cff411bdba1352
+Description: 深度优化的液态玻璃效果，智能帧率控制 + 全局数量预算，告别发烫
+Name: Ai 液态玻璃
+Author: Ai
+icon: https://huayuarc.github.io/icon/LiquidAss.png
 
 Package: dylv.sbliquidglass
 Architecture: iphoneos-arm64e
