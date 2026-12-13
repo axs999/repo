@@ -445,6 +445,35 @@ Author: be-huge
 Icon: https://axs66.github.io/pro/icon/svp.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
 
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64
+Version: 1.5
+Section: 系统美化
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
+Size: 2645774
+MD5sum: 8e240fe54c3fc66b6491e1a8f94aeb61
+SHA1: 790dfac99c46862d3657448ffd3740c0c7e74211
+SHA256: eb32038ebf7fa515e24b106f5f18d8ad43a11a7942e04a433ba47423b2ace9fb
+SHA512: 3c0dd8f03a8e48136d5e202f234e48ede61eeb2410e0f8f00b0305eebeba1a6f5d52af9a64df9ede58503eaf14be0a430b085600380692c15127bc65b4e9282b
+Description: 全局液态玻璃套装：控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件全面玻璃化，折射参数可细调，支持 iOS 15～17。
+  【核心功能】
+  - 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标
+  - 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式
+  - 灵动岛：背景、边框、渐变参数可调
+  - 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效
+  - 组件与通知：小组件、通知卡片玻璃化
+  - 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率
+  【说明】
+  - 支持 iOS 15.0 ~ 17.x（arm64 无根环境）
+  - 安装后自动注销相关进程，设置生效路径：设置 → GlasscapeX
+Name: GlassSuiteX（免授权）
+Author: Axs
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/glasssuitex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.Axs.glasssuitex.json
+
 Package: com.Axs.kongzhidiy
 Architecture: iphoneos-arm64
 Version: 2.3.3-end
