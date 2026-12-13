@@ -53,6 +53,25 @@ Author: go
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: byg.iosios.net.native-island
+Architecture: iphoneos-arm64
+Version: 1.0.3
+Section: 杂七杂八
+Maintainer: 搬运工
+Installed-Size: 908
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2), org.thebigboss.libcolorpicker
+Filename: debs/byg.iosios.net.native-island_1.0.3_iphoneos-arm64.deb
+Size: 259264
+MD5sum: 07d0f8e4cfb658b58396820c17f22927
+SHA1: 616c6e39d8ce8a10160295859cc951197e37f05f
+SHA256: 8a4139729dbe68ec287f857e9c167fa82cff4d79b24ea98b152a76168e1e6fcb
+SHA512: bba9ba5ca12ff1816ef89987774ee2c301f9ff4eed0b4e09515f4f43573c4c79dbacdde05ae7e74fa5084a82d52812243e7bb4efd8cf946667be16e4682e375a
+Description: 不要50块，不要40块，也不要30块！免费使用！原生岛通知，从简即可。仅仅支持iOS16.0+！至于是不是原生岛，仁者见仁，智者见智，搬运工源小编不参与讨论！
+Name: NI-notifier原生岛通知-Rootless
+Author: sunshinesong
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
 Package: cn.octoforce.squidextender.roothide
 Architecture: iphoneos-arm64e
 Version: 3.7.4+offline.1
@@ -471,6 +490,23 @@ SHA512: 755e7eacd4869e579250fec9422eda72d3d001218df7ba8969c5d0d8faeb87ae5c026bdd
 Description: 抖音优化 破解版 28.17（免授权·精简版）。功能较少、联网轻，仅自用。
 Name: 抖音优化（免授权）
 Author: siwenjiajia
+
+Package: com.unknown.wuzeililiang
+Architecture: iphoneos-arm64e
+Version: 1.0
+Priority: optional
+Section: 工具
+Maintainer: Unknown <unknown@none.local>
+Installed-Size: 822
+Filename: debs/com.unknown.wuzeililiang_1.0_iphoneos-arm64e.deb
+Size: 165460
+MD5sum: 5de2a2be3032a85da4055fd3e6082472
+SHA1: de86786f7ca88cddc7841bbdd112883e66d658af
+SHA256: 30df28579a7bf6335136a24ff90845c2b2fd19292be08e7cb44cff9f24970448
+SHA512: 071550642e5cdcabb0283bb1cd4ba628b8941af92aece40dec8df87246508064bd7ffb949a3a03af09ddab84a679d860405124bef8a414ea52e1b45f9aaef8ae
+Description: 鱿鱼三件套通杀插件
+ 下载鱿鱼三件套再安装这个插件即可本地激活授权。
+Name: 鱿鱼三件套通杀（免授权）
 
 Package: com.wcliquidglass.free
 Architecture: iphoneos-arm64e
