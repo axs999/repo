@@ -1329,6 +1329,23 @@ Name: AppTools15-17(RootHide)
 Author: aReo
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
 
+Package: com.doimty.fiona
+Architecture: iphoneos-arm64e
+Version: 0.4-4
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 304
+Depends: firmware (>= 15.0)
+Filename: debs/com.doimty.fiona_0.4-4_iphoneos-arm64e.deb
+Size: 5096
+MD5sum: 1d14408d1f5969d4bc1c18a17d985de1
+SHA1: 82ecd8d602a4e8e076ccf16bba1c3de5802aac49
+SHA256: 29d0bca9e53e56120f82c64319d2d406d93d264c89c555e8713d0c6c6122d8ed
+SHA512: 9b3ebf3cd68bec934be5a64becd701ce841985b96d92a21415a664cf0945fc5460f90d4391b42942f6c8f51fa4c1871266d508967eff2f5bdeeedd03d1901d7a
+Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
+Name: Fiona
+Author: doimty
+
 Package: com.go.mango
 Architecture: iphoneos-arm64
 Version: 1.0-Beta7-6
@@ -1820,6 +1837,33 @@ Description: 剪贴板与复制历史面板插件，从屏幕边缘上滑呼出�
   【使用说明】
   - 设置路径：设置 → CopylogX
   - 本版 1.2-3 为隐根版（arm64e），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64
+Version: 1.2-7
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 2740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-7_iphoneos-arm64.deb
+Size: 876180
+MD5sum: c0b8fbbf29438c585f98b01ae5cca4a9
+SHA1: df298235c79e75865f0fd5dace71adfc5876d2f9
+SHA256: 21b86f6d0208d65f7ba1e871b80c62038fe126346f8ec0b8458e3c693d0ecc2c
+SHA512: a7da78e28966e620286af6ef085a6224a6dd8959f360917b15f1e8f0b564fd29450ee05f0236ff4082d613aac120d82f7498186a7259c3340e17a06107500020
+Description: 剪贴板与复制历史面板插件。从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏；1.2-7 新增删除音效与更细的面板参数。
+  【记录面板】最多记录条数、备注方式（右侧备注或覆盖备注）、收藏与分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、面板阴影扩散、毛玻璃强度、分类按钮间距，支持面板预览
+  【呼出手势】最小上滑距离（100–300pt）、最小上滑速度、最大横向偏移（0–120pt），可分别调灵敏度与防误触
+  【复制与删除反馈】复制成功提示音与震动、面板呼出震动样式、删除单条或清空时的删除音效（可试听）
+  【内容保存】分别开关保存文本、图像、文件，支持文件重命名、发送时显示原名、显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-7 为无根版（arm64），支持 iOS 15.0 至 17.x
 Name: CopylogX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
