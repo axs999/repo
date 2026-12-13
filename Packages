@@ -3581,6 +3581,24 @@ Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺�
 Name: KKGameAutoLogin
 Author: yzdmm
 
+Package: com.yzdmm2024.myvoice
+Architecture: iphoneos-arm64
+Version: 2.8.83
+Section: Tweaks
+Maintainer: yzdmm2024
+Installed-Size: 2020
+Depends: firmware (>=14.0), mobilesubstrate (>= 0.9.7100) | com.rpetrich.ellekit
+Filename: debs/com.yzdmm2024.myvoice_2.8.83_iphoneos-arm64.deb
+Size: 412098
+MD5sum: 25e44b20eb82a5ab8ae861e771ae72e8
+SHA1: 465558fc8003f0019c41a63b522689af67dc1630
+SHA256: c1b6291e01781785ec79063b0e33d3437c5e6fbe7029077f02c623bd70d100f1
+SHA512: 97d5f5629858e59b36d0d43fb0898188ffb1daabadc18682165a4c5b057d9c67907ff6235b68eb561342dac15c4e48742441beae391fd8a7923f3efd042756c6
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 不想说话 只想打字（验证系统升级为 license_kit 时效授权：解锁码带到期+签名、防回拨；旧码失效需重新发码；设置面板图标修正；修复微信载入期闪退）
+Name: 我的语音
+Author: yzdmm2024
+
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64e
 Version: 0.1.93b
