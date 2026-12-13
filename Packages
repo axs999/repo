@@ -3740,6 +3740,25 @@ Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.pn
 Author: Aixb
 WebDepiction: https://axs999.github.io/repo/
 
+Package: io.github.shencang-ui.orange
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: Aixb
+Installed-Size: 184
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Replaces: local.apelin.orange
+Filename: debs/io.github.shencang-ui.orange_1.0.0_iphoneos-arm64e.deb
+Size: 23574
+MD5sum: 9dd8a1d2841e8ce2105725d647b69e95
+SHA1: ae1b61a7e0ca06df6f2db3cf4eec43252789443b
+SHA256: 3be7ee848f3b9715ad9bb12173af9c70e6aeea68651863bd93db2360dc22eb07
+SHA512: e4fd2d367eb0cc11b2634a274a781c5328d57ed31f9590634eacc02e7dc96619193a5a71a73a74f7bf5a1f395ee144242da2c377a542f2beec127980b9d1f0e0
+Description: 把被越狱检测扫描的插件配置、日志和缓存重定向到越狱根目录内的同一路径，重启越狱后依然有效。
+Name: Orange 文件重定向
+Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
+Author: Aixb
+
 Package: netskao.wechatpurifications
 Architecture: iphoneos-arm64e
 Version: 2026.04
