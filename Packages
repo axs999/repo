@@ -177,6 +177,22 @@ Description: 000ThemeLab 主题实验室插件
 Name: 000ThemeLab（免授权）
 Author: personal
 
+Package: com.0xkuj.speedads2k26
+Architecture: iphoneos-arm64e
+Version: 1.2.1-1
+Section: 工具
+Maintainer: TLzypjy
+Depends: com.opa334.altlist, preferenceloader, mobilesubstrate | org.coolstar.libhooker | org.coolstar.ellekit, firmware (>= 15.0)
+Filename: debs/com.0xkuj.speedads2k26_1.2.1-1_iphoneos-arm64e.deb
+Size: 65520
+MD5sum: 927d68d5c075987f5f9d4894e7c4ca61
+SHA1: f6cc85326a9a9d62515db5efe06af58850b7acef
+SHA256: 81e845c1001b6a0393cf6f9d579b739ab3c91577156b8f17275dfa0b4b34c1a6
+SHA512: 6b0e15769a1c6858a7afee6fb1ead6590625c7b1cd60525c3ce2b580f837ae2286a843560c02780c36ad63a23dfeb947a50b1d8a53ba22b5b6d101b215ee7905
+Description: 广告加速跳过插件 汉化版
+Name: SpeedAds2k26（汉化版）
+Author: 0xkuj
+
 Package: com.Axs.floating-view
 Architecture: iphoneos-arm64
 Version: 1.6.0-6
@@ -303,6 +319,85 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/screenrecording.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/screenrecording/js.json
 
+Package: com.Axs.snapper3
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: Jonathan Winger-lang
+Installed-Size: 4148
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Filename: debs/com.axs.snapper3_1.2.1_iphoneos-arm64e.deb
+Size: 1273734
+MD5sum: 89a03ecc73f5f60700b7c9fdd7fe37d4
+SHA1: 8894d787688d29e65fc07f0bdf0144796c64fa9e
+SHA256: 1fa090a837b2c4d059e4e8136275bbfeaafd66d58c981e320ed7893e4ddd2d5d
+SHA512: 9ab8d1958cbb9f941be37602309dfbddc75ca584a2143d174f1a691904ee55757b2763fba73e8504a0b48ee41a5c16b5116645226a885e6ad5787910a0b60303
+Description: 将截图钉在屏幕上，此为破解版，内置透光图标。
+Name: snapper3（免授权）
+Author: Jonathan Winger-lang
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
+
+Package: com.axs.snapper3tag
+Architecture: iphoneos-arm64e
+Version: 5.2.0-326
+Section: 工具
+Maintainer: Axs <qiaozhini000@163.com>
+Installed-Size: 1052
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.axs.snapper3tag_5.2.0-326_iphoneos-arm64e.deb
+Size: 607086
+MD5sum: d9f7044e76071e2c3ab954a112b32d4f
+SHA1: f597c6068b2d02e963b73f3acf94f09ea43b0590
+SHA256: 9efea4b6265d8bf828ca1c7ead86c62dfb8636ef2f0e8c951a6294da178863ab
+SHA512: 853b46d13dd13d7807a13e0cd9448227af1bddacbb761003e76bc49391c6d5ad985a07e3bcd643090885be51488845ce1bca8e12e99fd95cf8b049d059400d9e
+Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
+ * 一、【自定义图标】
+ * 创建 "/var/mobile/Axs/Snapper3图标/自定义文件夹" ，放入以下对应素材，即可替换默认图标：
+ *   标记    ：tag.png   / tag_menu.png
+ *   长截图  ：long.png  / long_menu.png
+ *   ocr识别 ：ocr.png   / ocr_menu.png
+ *   翻译    ：trans.png / trans_menu.png 
+ *   Ai互译  ：huyi.png  / huyi_menu.png
+ *   Ai回答  ：wenda.png / wenda_menu.png
+ * 二、【截图标记】
+ * 颜色选择：红/黄/蓝/绿/白/黑等6种颜色；
+ * 箭头标记：手指拖拽绘制方向箭头；
+ * 自由画线：手指跟随绘制任意曲线；
+ * 文字标注：点击图片任意位置弹出输入框与键盘，输入文字落点标注，支持字号滑条实时调节；
+ * 矩形图标：点击1次是矩形框选+点击2次是矩形填充；
+ * 圆形图标：点击1次是圆形框选+点击2次是圆形填充；
+ * 高亮图标：点击1次是高亮框选+点击2次是半透明填充；
+ * 马赛克图标：网格分块打码，颗粒固定细腻；
+ * 撤回操作：一键撤销上一步标注；
+ * 删除操作：一键删除所有标注；
+ * 保存相册：渲染并写入系统相册；
+ * 复制剪贴板：一键复制标注后截图；
+ * 三、【长截图 Pro】
+ * 两种模式可选：滚动拼接/ 一键到底；
+ * 智能帧匹配，自动拼接；
+ * 支持保存到相册、复制到剪贴板；
+ * 四、【OCR识别】
+ * 使用 PaddleOCR模型识别截图文字；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备API Token。
+ * 五、【翻译】
+ * 百度翻译 API，自动检测语言双向翻译；
+ * 支持图片翻译和文本翻译两种通道；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备百度开发者信息中的 AppID 和 密钥。
+ * 六、【Ai互译+问答】
+ * 支持中英文互译和中文问答；
+ * 半屏浮层展示，支持涂抹选择、一键复制；
+ * 需自备阿里云 API Key。
+ * 七、【长按音量-冻结】
+ * 开启后，长按音量减键约0.2秒即可调出Snapper3冻结模式，适合无手势（不开启悬浮球/手势）的用户，用物理按键直接使用本插件全部标注功能。
+Name: Snapper3 Expand
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper3expand/js.json
+
 Package: com.axs.switchicon
 Architecture: iphoneos-arm64
 Version: 5.2.0-131
@@ -421,6 +516,25 @@ Description: 乌贼剪贴板
 Name: CopyVault（免授权）
 Author: SquidForce, Backup
 icon: https://huayuarc.github.io/icon/CopyVault@2x.png
+
+Package: com.bvn.squidforcecrack.rl
+Architecture: iphoneos-arm64e
+Version: 1.0.1-1
+Section: 工具
+Maintainer: BVN
+Installed-Size: 328
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.bvn.squidforcecrack.rl_1.0.1-1_iphoneos-arm64e.deb
+Size: 36936
+MD5sum: 3a817babf0231da296be4d9ae76b6573
+SHA1: 553d01b3a65b53821b9088d9bf197f7445565d82
+SHA256: 6a410d9869316a2b141e5dff9d656f71f60cb221e14762bf53c1627e714c390b
+SHA512: ed0c976d4ccf2e8403ca5a69381c1592a48700e9bcc06ee7c601130d00a3b98b412de540876ee05b5741a9207a3a0efde8987f98b25a918bdf68329f2c588acf
+Description: 乌贼系列VIP解锁无弹窗（CopyVault（免授权）依赖包）
+Name: SquidForce VIP
+Author: BVN
+icon: https://huayuarc.github.io/icon/squidforcecrack.jpg
 
 Package: com.charlieleung.liquidify.roothide
 Architecture: iphoneos-arm64e
@@ -618,6 +732,23 @@ Name: 去除录屏延迟
 Author: LaYii
 icon: https://huayuarc.github.io/icon/luzhi.jpg
 
+Package: com.liquidui.wechatglass
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: TLzypjy
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.liquidui.wechatglass_1.81_iphoneos-arm64e.deb
+Size: 24243202
+MD5sum: b7716b5e1e555ac0e0ba0e48e14d97c1
+SHA1: 84768c5f26f6f394ab53e9044f7e3214774fb4f6
+SHA256: 2ba1e1f8e49bf1eb09fa5f63203d63dbfd7d1b1c4235990f6d678d54deeade91
+SHA512: 7d61f6a2257370d8b2326ff73dd0155862b6dc74b47bbad87ddde4e5c631316ca4b5dd52ffeac1043e43d7bb7bd34097e17c2e61ac1dab424f3e014d88119fd5
+Description: 需验证刀铺会员 无会员请勿下载
+ 微信液态玻璃效果，LiquidUI+KUI 双组件注入
+Name: LiquidUI 微信液态玻璃（免授权）
+Author: TLzypjy
+
 Package: com.liuf.wxyj
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -653,6 +784,26 @@ Description: 手势与事件自动化工具
 Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
+
+Package: com.nx.stheno
+Architecture: iphoneos-arm64
+Version: 0.1.23-1
+Section: 分屏插件
+Maintainer: Crassna
+Installed-Size: 2988
+Provides: com.h.sthenokb (= 1.1.2-59), com.nx.stheno.fix (= 0.1.23-1~defaultscache1)
+Depends: dev.theos.orion (>= 1.0.0), mobilesubstrate, firmware (>= 16.0)
+Conflicts: com.h.sthenokb, com.nx.stheno.splitlastownerprobe, com.nx.stheno.splitcycleownerprobe, com.nx.stheno.renderresourceprobe, com.nx.stheno.surfaceownerprobe, com.nx.stheno.splittransitionownerprobe, com.nx.stheno.splitcontextunbindfix, com.nx.stheno.fix.bannerpull80fix1, com.nx.stheno.fix.nativereplycompetition1, com.nx.stheno.fix.nativereplydisable1, com.nx.stheno.fix
+Replaces: com.h.sthenokb, com.nx.stheno.fix.bannerpull80fix1, com.nx.stheno.fix.nativereplycompetition1, com.nx.stheno.fix.nativereplydisable1, com.nx.stheno.fix
+Filename: debs/com.nx.stheno_0.1.23-1_iphoneos-arm64.deb
+Size: 551092
+MD5sum: 7ed596f3d35ffb732ee455c276576311
+SHA1: 2bb6756f159d8eb0a365e0ad136082cf3e9f6d17
+SHA256: 9c992726b747363ecb057522dcb6de9f54bcdb0a6471f4f59ec390b59c3ed50a
+SHA512: 345ff56a999e429e366d5ee9279d4f688cfa17d7cff60a539a9353b2ff8e24da44f52779490a6e793294d747952f387017788f834996c8cd21210b066530620b
+Description: Stheno分屏正式版（关闭诊断文件日志） 下拉分屏点击全屏 只支持原生横幅通知。原插件含激活码授权验证，仅自用。
+Name: Stheno奥利奥分屏
+Author: Crassna
 
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
@@ -703,6 +854,60 @@ SHA512: 755e7eacd4869e579250fec9422eda72d3d001218df7ba8969c5d0d8faeb87ae5c026bdd
 Description: 抖音优化 破解版 28.17（免授权·精简版）。功能较少、联网轻，仅自用。
 Name: 抖音优化（免授权）
 Author: siwenjiajia
+
+Package: com.susu.sumusicplayercc
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Section: 控制中心
+Maintainer: 苏苏
+Installed-Size: 628
+Depends: com.opa334.ccsupport
+Filename: debs/com.susu.sumusicplayercc_1.0.1_iphoneos-arm64.deb
+Size: 86752
+MD5sum: 139d5083cb7adb124547e4b89f64f7bf
+SHA1: 75cae2282ffc97fbd7b96deadd8f7714932e1b81
+SHA256: ba67757d51a1b7d73e30db031e9bb6e19506eaa1fb4b1770ff35583c390d6cf9
+SHA512: 8c6b6b053771cce8ce25764ffd5adb0af34e92da5128232a134ba05b96e7a03f84fe0f5e5342e01c9a52b55033a14a54d4d459c649326b8c9d4c0719721d75f3
+Description: 控制中心播放器视频背景美化
+Name: SuMusicPlayerCC
+Icon: https://www.susubaby.top/images/sumusicplayercc.png
+Author: 苏苏
+
+Package: com.susudear.screencore2
+Architecture: iphoneos-arm64
+Version: 2.0.1-1
+Section: 分屏插件
+Maintainer: SuSu
+Installed-Size: 2960
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore2_2.0.1-1_iphoneos-arm64.deb
+Size: 463472
+MD5sum: 3a60ab93acff5351cf4b5d501b605525
+SHA1: 008cb85b94ff6cc5e9cac7f21dfb089a638e4928
+SHA256: a01ee645b2aa59761d71e874f13e6f6318ca8b2903f1145b8667733294362ef6
+SHA512: 4f58889ffa96854bb9eb6b91a7a8d0551f989f0edf16a14a62c655863a0ba6afc3dab44665520005d2286d213679dbe7f265454eec73b89eb701fdc3d2c06345
+Description: ScreenCore 2.0.1 分屏插件
+Name: ScreenCore分屏2.0（wkk）
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
+
+Package: com.susudear.screencore
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: 分屏插件
+Maintainer: SuSu
+Installed-Size: 2836
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore_1.1.8_iphoneos-arm64e.deb
+Size: 440972
+MD5sum: 7a4dfacf6651b93c3d128f3dafb7dde6
+SHA1: 73f9d055e59182b305ded260340af5ccff69cbfb
+SHA256: 01333dcf8a0f11f7eca0e653e4e75e11350342e88ef080b0a1f81e929339a4bd
+SHA512: 465983b47f67aba947c0d7c680500bb3dd0686310d525bcdde18c610c39f4b61eaa848abd11ce66a755fe0ea1d08573a2821d8bd78c03145b5f8f9368af15640
+Description: ScreenCore 分屏工具（免授权）。分屏而已。
+Name: ScreenCore分屏
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64
@@ -826,6 +1031,42 @@ SHA256: c1dbb513eae9695fc79f064df00bdfc7fc9963502f09bbff728b841a866230e9
 SHA512: e6ef0777e98829991182f50eb7248c3b8e978a9cf040c1eb158572f1e020265217030bd61717ec2a59f94b4e8066fcee2fac323d434e5c258aa86f980fe6e76a
 Description: 键盘调整。
 Name: KeyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.onestepx
+Architecture: iphoneos-arm64e
+Version: 1.1-0
+Section: 工具
+Maintainer: wkk
+Installed-Size: 516
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 17.0)
+Filename: debs/com.wkk.onestepx_1.1-0_iphoneos-arm64e.deb
+Size: 111816
+MD5sum: d16ac13e352b02bbb93e44798bff05c0
+SHA1: 3ec2ae580adcbea3c30da251620317daed8cd883
+SHA256: eebc660432e9af8a7e62ee520569387eefd1edd4ac248102449ea0ce14e3a338
+SHA512: f4f46b7baf83d4446922ace5ad8e848a0cdb485a74a334fa2f05a11710754859193f008166909945e52cb43ca1043ba9d26a9f4918df7f3f8dc97d87cb000883
+Description: 为 iPhone 操作按钮、锁屏按钮、桌面、底部与状态栏提供独立动作。
+Name: OneStepX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.systembox
+Architecture: iphoneos-arm64
+Version: 1.4-7
+Section: 系统美化
+Maintainer: wkk
+Installed-Size: 1572
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.systembox_1.4-7_iphoneos-arm64.deb
+Size: 316342
+MD5sum: 5c4336f7239dd8596647d83ab1a3a390
+SHA1: ae5eed60b6667cc0081f298882b8dc4d8091b885
+SHA256: 6d03a689be4241fdd4e07141e5ae0120ce699a571684bfed2df457a32fddfa0d
+SHA512: 76cc8692b3f2886ab16eecfcea309aa965026bfb1637a0da8a68cf5f557ccb87e86a0ffd8c2be54fb2a2f4d420bf2e7fe70be84ee0cfc0a257eaad4f5a44a164
+Description: cool
+Name: SystemX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
