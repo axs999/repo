@@ -2303,6 +2303,21 @@ Name: Auto VarClean
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/AutoVarClean.png
 
+Package: com.mlgm.clippa.shells
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Addons
+Maintainer: mlgm
+Installed-Size: 31208
+Filename: debs/com.mlgm.clippa.shells_1.0_iphoneos-arm64e.deb
+Size: 30415212
+MD5sum: 5f5173d106fdbbe57920fcb7f410d6fb
+SHA1: 14115c5c9241775f44b8677188f0bb179187439b
+SHA256: 8b565bb1b9eccea197f2014960bb2f658ec2fcda0d8e9d4abf82f9c5877bb929
+SHA512: fdea95c487070b6faf3ed590ecc7b83ae17f602ebdd0febf31341149669d964e86b0dc33e7c4d89568d3f57dac285a0e553090b79fa4a3ddab6b63cc919a35a2
+Description: Clippa 带壳截图所使用的机壳图片
+Name: Clippa 图片资源包
+
 Package: com.mlgm.clippa
 Architecture: iphoneos-arm64
 Version: 1.2.1
@@ -2361,6 +2376,25 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.clone
+Architecture: iphoneos-arm64
+Version: 0.9
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5344
+Depends: firmware (>= 15.0), ellekit (>= 1.2), preferenceloader (>= 2.2.8), com.opa334.altlist (>= 1.0.11), com.opa334.libsandy (>= 1.1.6-4)
+Filename: debs/com.mlgm.clone_0.9_iphoneos-arm64.deb
+Size: 919024
+MD5sum: e5130761c770b742c9f78d0cf515502d
+SHA1: 6714af5ebbf8434788afdd5e1299cb3782219433
+SHA256: 23fc112972fefc0bd2117547618e2f36bfb779cf89ab0b049756e06564708d72
+SHA512: 7bbfa180df22da234795f50e0a0cfb6e4e901942e2291b2bf024c031c914ac3dc7185233cf5ca72ca62eb98919cbd1a654e74d6a1cda50c84790c1b368a047a0
+Description: 克隆万千分身，掌控每一个身份。(鄙人仅测试了App Store，其他场景需自测！数据无价，操作需谨慎，丢失风险自负)
+Name: Clone
+Icon: https://mlgm66.github.io/icon/clone.png
+Author: mlgm
+
+Package: com.mlgm.clone
 Architecture: iphoneos-arm64e
 Version: 0.9
 Priority: optional
@@ -2378,6 +2412,27 @@ Description: 克隆万千分身，掌控每一个身份。(鄙人仅测试了App
 Name: Clone
 Icon: https://mlgm66.github.io/icon/clone.png
 Author: mlgm
+
+Package: com.mlgm.fila
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Priority: optional
+Section: Utilities
+Maintainer: mlgm
+Installed-Size: 100436
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/com.mlgm.fila_1.1.2_iphoneos-arm64.deb
+Size: 25315094
+MD5sum: 831fef7d6813baab3101eaeb0d0dfedc
+SHA1: 7bd44c435dd9e6c3ba97151ea8578a3ee914f85a
+SHA256: 28b84a07b6ae36077bc1e63e554bb37b5b2e795d563af7c4d2523d1c505b1d36
+SHA512: 1dbf8f36da8449e5f81cb5b94a41ab97a33eeda7e87a152ed61a26130071b62c62afdaa0a2d8fdc32c2ae6bf6dd0d946012ea5e03e321fa16ecd8bef90d60a40
+Description: Fila 文件管理器典藏版
+Name: Fila
+Icon: https://mlgm66.github.io/icon/fila.png
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
 Package: com.mlgm.fila
 Architecture: iphoneos-arm64e
