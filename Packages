@@ -3759,6 +3759,62 @@ Name: Orange 文件重定向
 Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
 Author: Aixb
 
+Package: libmpfr6
+Architecture: iphoneos-arm64e
+Version: 4.1.0
+Priority: optional
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 516
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libgmp10
+Filename: debs/libmpfr6_4.1.0_iphoneos-arm64e.deb
+Size: 308410
+MD5sum: 54a835335cc90fea3885c9ac1d02c4ec
+SHA1: 70d4affc6815f9411fb2445ac8db43486147ac10
+SHA256: 9b368af8ca414bd64e2985d933e3de2b5d091a9253d19cb13058f4cdcdcce792
+SHA512: 89d4c1305b5f8d455613720a8554cf1d3567883d059b94e2a904502fb80de9f5480d45ad9a1f2168efcdc16d23012db48468a0d8620afa8c1d9ba89b4fa46449
+Homepage: https://www.mpfr.org
+Description: multiple precision floating-point computation
+ MPFR provides a library for multiple-precision floating-point computation
+ with correct rounding.  The computation is both efficient and has a
+ well-defined semantics. It copies the good ideas from the
+ ANSI/IEEE-754 standard for double-precision floating-point arithmetic
+ (53-bit mantissa).
+
+Package: libxar1
+Architecture: iphoneos-arm64e
+Version: 1.8.0.487.100.1-1
+Priority: optional
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 144
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libssl3
+Conflicts: xar (<< 1.8.0.487.100.1-1)
+Replaces: xar (<< 1.8.0.487.100.1-1)
+Filename: debs/libxar1_1.8.0.487.100.1-1_iphoneos-arm64e.deb
+Size: 52644
+MD5sum: df75b614363dc732ab03e954628e434b
+SHA1: f575e67e64c9662466b4c1ae45fc910c3ac3b43e
+SHA256: 1f716e79edd74863900cfbc669ca96f73acc3e3e8326757e0c556ab678035ed3
+SHA512: 53ecf32619d6aab270de57337b9b43f4275a7b12d56f7367d95ea5e745bc68caf36339637433589bc74c5579382bf8807f6070a3fba95e5f49666278f64d8209
+Homepage: https://mackyle.github.io/xar/
+Description: eXtensible ARchive format - dynamic library
+
+Package: local.zengniu.strawberry
+Architecture: iphoneos-arm64e
+Version: 0.0.12
+Section: Tweaks
+Maintainer: ZengNiu
+Depends: ellekit, preferenceloader
+Filename: debs/local.zengniu.strawberry_0.0.12_iphoneos-arm64e.deb
+Size: 70208
+MD5sum: 9bd9efc30b995d44e56c02de92cb7368
+SHA1: bb6f5c8deb815d3e2085b0f7e83b014ea43054e1
+SHA256: 00410a9d80146cfde2784db6ebe56052c177d472e1e7ccde89a063a967001615
+SHA512: 210da145a85feffd0cd45508661122ce4a4ed2666147cea938be42ea720d1e4364074318fffb435bd922795abb9b5febbf1c1d7e770ed699879c9cbf415b3537
+Description: iOS 15–16 内存与温度悬浮窗；独立传感器开关、横排分隔、触摸穿透、旋转定位与本地授权。
+Name: 曾牛 - 悬浮窗🐮
+
 Package: netskao.wechatpurifications
 Architecture: iphoneos-arm64e
 Version: 2026.04
