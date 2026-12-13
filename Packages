@@ -1907,6 +1907,23 @@ Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
 
+Package: com.wkk.glasssuitex
+Architecture: iphoneos-arm64e
+Version: 1.1-0-arm64e
+Section: Tweaks
+Maintainer: wkk
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.wkk.glasssuitex_1.1-0-arm64e_iphoneos-arm64e.deb
+Size: 395776
+MD5sum: e05644b2bbf066f1de580da77a745355
+SHA1: 178a5ab3987957241cb90a614dd6a6c81c27c059
+SHA256: 8cb99cd454c1e744834e8ffb1385fac68c7d4d7cefb536ec1534d5e1e1e25dfe
+SHA512: 190fe75ead5662cfe5afd520429930d399b84bca7104424a4bf171a4f62fbccac96425cf3a65981aa1ca017f4e0299a61580efa100837e6cb0ba8c54dbaedfd6
+Description: wkk 卖 20 的液态弹窗，只去授权，安不安全自测
+Name: GlassSuiteX（免授权）
+Author: wkk
+
 Package: com.wkk.installedpackages
 Architecture: iphoneos-arm64
 Version: 1.0-1
