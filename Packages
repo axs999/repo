@@ -849,6 +849,24 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ips.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
+Package: com.Axs.lddgifbg
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 灵动岛
+Maintainer: liuf
+Installed-Size: 356
+Filename: debs/com.axs.lddgifbg_1.0.0_iphoneos-arm64.deb
+Size: 15872
+MD5sum: b55b7dc7d98c1c4f417b144bc46dd69b
+SHA1: b1aaf16d5b1f18d405b5a040197bac338162d4c1
+SHA256: 2e293ed6d60710885557972ef9d96943cac71cb7bf6506a92c4a5a271d433761
+SHA512: 0c5569823a21e7f00049d50f0405977160bbda3fbdd9c59c9cea7028e627a8767d27d17bd609fabda920c2b8c0872985a4b9ff900345a11a8b12c6674c030aab
+Description: 灵动岛GIF背景 i!
+Name: 灵动岛 GIF 背景
+Author: liuf
+Icon: https://axs66.github.io/repo/icon/lddgifbg.png
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/lddgifbg/js.json
+
 Package: com.axs.screenrecording
 Architecture: iphoneos-arm64
 Version: 5.2.0-35
