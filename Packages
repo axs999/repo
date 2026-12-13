@@ -2285,6 +2285,22 @@ Name: Nice真灵动岛【Roothide】
 Author: niceios
 Sponsor: niceios
 
+Package: com.ntm.privacymanager
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
+Maintainer: yzdmm2024
+Depends: preferenceloader
+Filename: debs/com.ntm.privacymanager_1.1.0_iphoneos-arm64.deb
+Size: 58816
+MD5sum: 8df26ee0b5fc585309f78c6cf5232d98
+SHA1: 6be984cc8f755903a066fd6dade3eeb4f721742e
+SHA256: 6fe34672eb9e99609c1276e84eb2489372286200cea1d2d94385cbf098030e0e
+SHA512: a0eaa654ec64f14eb440552937840dc866749e8fcf763029855472fbde44f6b77a42e58d845c008aef3cc14ed4ce09276524e58e12451462250dbd1d98c40b94
+Description: 隐私总开关：系统「设置→隐私与安全性」的实时镜像。App 列表直接取自系统 TCC 数据库（与系统面板完全一致），七个权限开关实时读写同一 TCC.db——你在此开/关，系统设置立刻同步（双向）。顶部「按功能一键开关」可一次性对某权限（照片/本地网络/麦克风/相机/定位/跟踪/通讯录）对全部应用开启或关闭；每个 App 卡片支持独立开关与重置。本地网络为尽力项。支持配置导入导出。跟踪权限为双重管控：面板写 TCC 授权状态，同时 App 侧 hook（PMHook）静默应答 ATT「允许跟踪」弹窗——抹除/还原设置后打开 App 不再弹出跟踪询问（未配置的 App 默认拒绝跟踪）。 定位支持三态：使用app期间 / 始终 / 下次询问或在我共享时（长按定位开关选择）。
+Name: 隐私总开关
+Author: yzdmm2024
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
