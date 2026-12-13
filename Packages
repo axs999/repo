@@ -4180,6 +4180,26 @@ Description: 让选定的 app 退到后台保持常驻不被杀，重新打开�
 Name: 常驻后台
 Author: wacljcr
 
+Package: xyz.cypwn.k2geisland
+Architecture: iphoneos-arm64
+Version: 1.2.0k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.k2geisland
+Filename: debs/xyz.cypwn.k2geisland_1.2.0k_iphoneos-arm64.deb
+Size: 5059492
+MD5sum: dc66c7ace90b5c24bb67a724c0466335
+SHA1: da65fa000722c3ddcc41a28aa98dd812e1bc0a38
+SHA256: a8e3a8a7349d7f0db26990e67d13ce9657c4a7c4d5fbdc3efbc7b524642ccee0
+SHA512: 1cee4d6d1ee120bbd9eaf929d1264ae70dfb6a1882cb2804e714421a86b0205c4da56aa7a9a8145e42a39c2e003b9323863d6e471b1dcd2e4c2ecd99679224cb
+Description: Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Depiction: https://repo.cypwn.xyz/depiction/3725
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3725
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
+Name: K2geIsland
+Author: mafu
+
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
