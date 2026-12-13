@@ -1912,6 +1912,24 @@ Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
+Package: com.mlgm.airdropx
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 292
+Depends: firmware (>= 16.2), mobilesubstrate
+Filename: debs/com.mlgm.airdropx_1.0.2_iphoneos-arm64.deb
+Size: 67858
+MD5sum: 3884ac7480362a31456cb74330b26df5
+SHA1: 1d33c9c3491a2eb7c514c36725a2738368701af3
+SHA256: 8179f467aea4263f1666219098985e21cb770ad44cee255e996023c470337090
+SHA512: 8d1a0fed3f5dc0b2e6de4aabb1a56ca6e59ec532048020d0eba804953f3d75dadb0f8a6c892379accb201395141fc8777058bdcd4c544e6c6e72ff48daebde1d
+Description: 为控制中心「隔空投送」新增「所有人（无限制）」模式，并向 Actra 提供四种接收模式动作。
+Name: AirDropX
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/airdropx.png
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
