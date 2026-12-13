@@ -72,6 +72,25 @@ Author: sunshinesong
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: cn.octoforce.copyvault
+Architecture: iphoneos-arm64
+Version: 1.9.0-1
+Section: 工具
+Maintainer: SquidForce, Backup
+Installed-Size: 6868
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: com.squidforce.copyvault
+Filename: debs/cn.octoforce.copyvault_1.9.0-1_iphoneos-arm64.deb
+Size: 1852780
+MD5sum: a34b23362229f3b5d28b7dd4c334a5cb
+SHA1: 3f5932264b43801edc281ebe2aef4af35b241dfc
+SHA256: c55ca5456c95172f3dea96bca075479342bd859cb680881c7747286bf2418b2b
+SHA512: c80c744ac9fc761a29a4448fc2e68d3223b94753c2542cb2221fe39511baae182e2b72304bf3ef66ee9e8e1280181c07496097828c070f1e242220aba0653275
+Description: 正版乌贼剪贴板
+Name: CopyVault(激活码版)
+Author: SquidForce, Backup
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
+
 Package: cn.octoforce.squidextender.roothide
 Architecture: iphoneos-arm64e
 Version: 3.7.4+offline.1
@@ -157,6 +176,30 @@ SHA512: 9270124435175666336a3e2a641a826760ddf0e5b2b9b48312060d55ec8fc63c552cbed9
 Description: 000ThemeLab 主题实验室插件
 Name: 000ThemeLab（免授权）
 Author: personal
+
+Package: com.Axs.floating-view
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Section: 分屏插件
+Maintainer: Axs
+Installed-Size: 2700
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.Axs.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 652840
+MD5sum: 0d2d5aac852ff4378c2166ba65a1f5ab
+SHA1: 8cee066216cf72b1fdf8062d8c995570271c0782
+SHA256: b1607a1dc635f30616b1a138a0975299bf779758029331b35765fdd9ef6fd8a0
+SHA512: cf87c049b04685ad6d59664719081b8da2e9709b76e380e700da946eaddc6954a4050590e203b703930091a5bfd70a4017afc9b2033182684dd7e5fd0ed07c3e
+Description: 温馨提示:
+  * 1、仅供个人备份与学习研究使用。
+  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
+  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
+  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
+  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
+Name: FV分屏（免授权）
+Author: be-huge
+Icon: https://axs66.github.io/pro/icon/svp.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
 
 Package: com.Axs.qjsy
 Architecture: iphoneos-arm64
@@ -358,6 +401,27 @@ Name: 乌贼本地离线授权
 Author: BVN
 icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 
+Package: com.bvn.copyvault.rl
+Architecture: iphoneos-arm64e
+Version: 1.9.0k
+Section: 工具
+Maintainer: SquidForce, Backup
+Installed-Size: 6220
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist, com.bvn.squidforcecrack.rl
+Conflicts: com.squidforce.copyvault
+Filename: debs/com.bvn.copyvault.rl_1.9.0k_iphoneos-arm64e.deb
+Size: 1640920
+MD5sum: 3557e6933f0a85ff3d11e2e1b58f8ed2
+SHA1: fdad90089ef2051c66aa62cfa3df5fcf8548400b
+SHA256: dad91deed84e180c33100abf5b4a74c193e2708e0bf1b0bbe72a94bbf8d078f2
+SHA512: aabad1e88b468b174941778f265609dada9ba740a677eea773bc329d4dc2062aad632b0f1d0fcfe37dc80926d910a4f2cccce29232d03e066a2e91cddc4bb584
+Description: 乌贼剪贴板
+ 先下载这个版本本地激活一下授权，授权激活成功卸载这个版本和依赖，再去源里下载 CopyVault（激活码版），即可免费使用正版乌贼剪贴板。
+Name: CopyVault（免授权）
+Author: SquidForce, Backup
+icon: https://huayuarc.github.io/icon/CopyVault@2x.png
+
 Package: com.charlieleung.liquidify.roothide
 Architecture: iphoneos-arm64e
 Version: 1.3.7-4
@@ -499,6 +563,24 @@ SHA512: c907d0f92098ea5f3d28f5c457260aef6673d71ec7ca45e11a4fdfbb91e773c92ca875cf
 Description: 强制满血120Hz刷新率
 Name: 满血120Hz
 Author: 半生年华
+
+Package: com.iosdump.appdata
+Architecture: iphoneos-arm64e
+Version: 2.7.5
+Section: Tweaks
+Maintainer: iosdump
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdatas, com.netskao.appdata, cn.zqbb.appdata, com.fouadraheb.appdata
+Filename: debs/com.iosdump.appdata_2.7.5_iphoneos-arm64e.deb
+Size: 1810400
+MD5sum: 372e704671b07e14d8d8d664051720a3
+SHA1: 720e59d7ebbf7c8652745c18f18febd1139bd6ef
+SHA256: a76066c2250bbf30b9ca73a0dbaab1b4ca10d512d700c7dc31cb5124cc68d54b
+SHA512: e87d1a6a052cadc04934cb3eabe97f5a27ecf5d5565ddf9598389620c95c71ef9b92b6e83268e3b3939510f2602c758e9b83f8799c4122b684b1a6fc251d4e95
+Description: 在主屏幕查看应用数据与管理应用
+Name: AppData
+Author: iosdump
+Icon: file:///Library/PreferenceBundles/AppDataPrefs.bundle/AppData@3x.png
 
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64e
@@ -670,6 +752,82 @@ SHA512: 882bc0a4e11e2731b15a8e6913122af3c840f1951723cbe8a9dbd36a9964944a8094d246
 Description: 58微信液态玻璃（免授权）。微信界面液态玻璃风格美化，rootless 专用。内置本地公钥验签，无联网授权，仅自用。
 Name: 58微信液态玻璃（免授权）
 Author: TLzypjy
+
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64
+Version: 1.1-9
+Section: 工具
+Maintainer: wkk
+Installed-Size: 1828
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.1-9_iphoneos-arm64.deb
+Size: 273136
+MD5sum: 257634ba3d61b3916d16238923d54d24
+SHA1: 44425af08268cc4eaa52e1c25e6bbbaf7ba256a9
+SHA256: a2bbc0bc150ebf3f9b88f4771f82e2c9f3cc537e72efdbdf7ba5ec204149ade7
+SHA512: c071ccdf9250688fc46d04ec5c9719b8c3e5a51330694d144066403715f68df637a332579ca3aa8bff5701ec9173e34fd4cf7e7b1ffd433317145d471969b3d2
+Description: cool！
+Name: CopylogX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.installedpackages
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Priority: optional
+Section: 工具
+Maintainer: wkk
+Installed-Size: 912
+Depends: firmware (>= 15.0)
+Filename: debs/com.wkk.installedpackages_1.0-1_iphoneos-arm64.deb
+Size: 431928
+MD5sum: a8375463f23edef27aa6989f592d963b
+SHA1: ba9bd4e2cbc28aad8ab40cf9d7934c84f947d9d7
+SHA256: 9a90461dfa409e3e4b815bb0522799497c984d33be46c68cec8086f3b38dc4f2
+SHA512: 769472f31ba3564e7756f158b8f0b59e86872a12a5c35e67773ff0aaa47b626987a268bf8b1537415345eeebb78b7f4bd51fb5d9d2fb36653f753d15b6a04e2f
+Homepage: https://github.com/roothide/Sileo-roothide
+Description: 是否受够了进入Sileo时卸载已安装插件慢如蜗牛般的速度？这是一款独立的越狱插件包管理器，用于快速查看和卸载本机已安装的插件包。
+ 安装后会在桌面显示应用图标。
+Tag: purpose::application, compatible_min::ios15
+Name: InstalledPackages（wkk）
+Author: wkk
+Icon: file:///Applications/InstalledPackages.app/icon_large.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.0-6
+Section: 手势键盘
+Maintainer: wkk
+Installed-Size: 516
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.0-6_iphoneos-arm64.deb
+Size: 64140
+MD5sum: 084f96a4782ebf20af5c8626305dc668
+SHA1: 1d5d27542fbb85243d027cca91a76f67b8a42814
+SHA256: 6df3b0fadb914ae7a89f2e4bbb275ce8163fbdaed20c7c0e0b12f859e5eb2ac4
+SHA512: 1399561f87642a8fed6b629814c74a8da13fc5ac2d551933077e20058a1edca2730e807e0391bcdbbce4046b1d9561f0dac97b9bbed9450e963b56c52fa1226e
+Description: 键盘调整。
+Name: keyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64
+Version: 1.1-6
+Section: 手势键盘
+Maintainer: wkk
+Installed-Size: 616
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.1-6_iphoneos-arm64.deb
+Size: 80056
+MD5sum: 7f08c48602b60c8473c738247fe71bd2
+SHA1: afc77b3387c645ed2352921f1f4eb70a8138fe31
+SHA256: c1dbb513eae9695fc79f064df00bdfc7fc9963502f09bbff728b841a866230e9
+SHA512: e6ef0777e98829991182f50eb7248c3b8e978a9cf040c1eb158572f1e020265217030bd61717ec2a59f94b4e8066fcee2fac323d434e5c258aa86f980fe6e76a
+Description: 键盘调整。
+Name: KeyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
