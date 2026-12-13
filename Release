@@ -9,8 +9,8 @@ Description:
 Support: https://axs999.github.io/repo/
 Icon: https://axs999.github.io/repo/CydiaIcon.png
 MD5Sum:
- 5f818f323af6e837ecbc11a5b6c49209  203133 Packages
- 9bc155fcd0e483bfca36bbbc575d36be  80353 Packages.gz
+ 30bd3f3208a85a8d5e80c508e40aa178  203844 Packages
+ 39560a89feda7831808e042f93bfce7a  80753 Packages.gz
 SHA256:
- 9d25dd17191deaa45acd4e6941e845de5f385de94845ae6ac8ec304463898bf3  203133 Packages
- f59101cf678cb99650fa5f07f5bed90b34d039578edf2ce849635224994396d4  80353 Packages.gz
+ 9a65a1fa741c0208aafd1b5c0a46900f8fbbe3d3c78321e52d2cee4da9c1782a  203844 Packages
+ 55129043a58828a79f383fd496078bab27a1508def4481447587f5af80d4532e  80753 Packages.gz
