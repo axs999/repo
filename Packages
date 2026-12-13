@@ -1,3 +1,20 @@
+Package: axssb666
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 微信插件
+Maintainer: JJ
+Installed-Size: 296
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/axssb666_1.0.0_iphoneos-arm64.deb
+Size: 40690
+MD5sum: 1fec19e11cec7ac8e1211e8d0d2a2f90
+SHA1: 0627c90e13be282a80f745d2309f458ea57819c1
+SHA256: 493879b30298a28541b9b6d2b9eee2b8838a7f2ee4ef7097787c8c91fe3dc232
+SHA512: 5dff44c5f7d5f2e937d6e15c5e631be665b12859626033395e613120959f58417dc302ca0e009504c6d63e57ea1e1b0474f1efda2cdb4f77c7271223b9ba03cd
+Description: A狗微信全局圆角破解组件 安装此组件即可解锁授权 需要配合全局圆角主插件使用
+Name: 微信全局圆角（免授权）
+Author: JJ
+
 Package: byg.iosios.net.autotouch
 Architecture: iphoneos-arm64e
 Version: 8.0.11
@@ -16,6 +33,44 @@ Name: 按键精灵连点器（免授权）
 Author: Kent Krantz
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: byg.iosios.net.mango
+Architecture: iphoneos-arm64
+Version: 1.0-Beta4-2
+Section: 分屏插件
+Maintainer: 搬运工
+Installed-Size: 3548
+Depends: mobilesubstrate
+Filename: debs/byg.iosios.net.mango_1.0-Beta4-2_iphoneos-arm64.deb
+Size: 904652
+MD5sum: dc6b62ce6af67123b6f45db3cf894052
+SHA1: 8e1d7c19d02ab3061960e78e68322b0b99cd4a0b
+SHA256: fbea8ead09d1ec02991d9ba004aa85d8c55f8ef1d5a12b73940fd0c8003aacee
+SHA512: 401c211df1cdd947e7c7c9558b1c09c9cc1263d0893449c90a4f137c21cb1d00e95daf21ceb48a3e08eef0acdfdc48750ee078b69ee64108e564b2dfdca87230
+Description: 一款非常不错的分屏插件，需要授权才能使用，但是免费功能可以液态玻璃 视频壁纸 双击锁屏 音量键锁屏等等，还是可以的，大家可以自行看看是否是自己需要的，觉得不错的可以支持一下！
+Name: 芒果分屏1.0-Beta4-2（免授权）
+Author: go
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: cn.octoforce.squidextender.roothide
+Architecture: iphoneos-arm64e
+Version: 3.7.4+offline.1
+Section: 手势键盘
+Maintainer: SquidForce, Backup
+Installed-Size: 10254
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: debs/cn.octoforce.squidextender.roothide_3.7.4+offline.1_iphoneos-arm64e.deb
+Size: 2306812
+MD5sum: c0538acf10927677f2cc2d48ca02ac97
+SHA1: 9e35a4fc272e42d2ba6ff17772e2143e9fc02a8b
+SHA256: 6eb6ce1c198d556894a19cea02977269a4bdeb6bc35b9167c11640e828134599
+SHA512: 60dc5fe8c39740b1b6127a9736d4888f1cbb64d5bef4523ab17b84f07afc5c77c4fc87dd75896daa3e17cab7f07bc65f73f3c69b25c636f753a78cd15b5290bc
+Description: Local device-bound license recovery for SquidExtender 3.7.4. No activation server required. Device validation pending.
+Name: 乌贼键盘隐根（免授权）
+Author: SquidForce, Backup
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 
 Package: com.000.themelab.old
 Architecture: iphoneos-arm64e
@@ -65,6 +120,25 @@ Description: 000ThemeLab 主题实验室插件
 Name: 000ThemeLab（免授权）
 Author: personal
 
+Package: com.Axs.qjsy
+Architecture: iphoneos-arm64
+Version: 4.1.6
+Section: 系统美化
+Maintainer: 冰蓝
+Installed-Size: 2496
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.Axs.qjsy_4.1.6_iphoneos-arm64.deb
+Size: 336980
+MD5sum: 165846e289de27614390df65340d308f
+SHA1: 016ab93d30fbc01d80acfbbe2df8f182d82f44c4
+SHA256: 7e2323b3a4a5f5ee8b3b7ffa98370a5de3d091ab9f667475ebdbfcddc758b0a5
+SHA512: 94c4b148db704f0cae962b27769b55a5e7bf48451855467f8e181952a01966ba347cebd91ec1ba1d620ec0c036363d06d0615347c9a55c0a95db0ec1afcc8392
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro（免授权）
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
 Package: com.axs.debpush
 Architecture: iphoneos-arm64
 Version: 5.2.0-16
@@ -83,6 +157,74 @@ Name: DebPush
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/debpush.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
+
+Package: com.Axs.yuanjiao
+Architecture: iphoneos-arm64e
+Version: 1.8.6
+Section: 微信插件
+Maintainer: Axs
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.axs.yuanjiao_1.8.6_iphoneos-arm64e.deb
+Size: 634908
+MD5sum: bf9bed1ad5d4b4e6be4a36259084b00c
+SHA1: af49e9e108361c8f1d7eb2c8d4772b2058b20f61
+SHA256: 08363d1172528f11b9050d61492715b0878d1f3c6578abc542101b5587345330
+SHA512: 0df1377d94ea459c80a413e7c0b69a3a903431d4d33fac43133f777ddcc52ff279d513a288c5c5f1878cb171a93edea20f71913e2ec70aae8fd8fd0c3e7a8935
+Description: A狗的微信全局圆角插件原版 1.8.6-END 下载源里全局圆角（免授权）插件即可解锁授权
+Name: 微信全局圆角
+Author: A
+Icon: https://axs66.github.io/repo/icon/wechat.png
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64
+Version: 1.0.7-1
+Section: 工具
+Maintainer: 冰蓝
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.binglan.dynamicfx_1.0.7-1_iphoneos-arm64.deb
+Size: 115730
+MD5sum: 20bd50233fcc6eedfe3861762c83f75e
+SHA1: 406b1e6ed8688c88b261f6e53384ccdc4ec600e9
+SHA256: 8dc215e594a51648111b6387793451e8fb3583c93222b5b266d793e936e2658c
+SHA512: 41eae266a9ca213f2fc08efc281d72736c7177ab4ac36d579fa5d95b301bbbca817a86ef68ef3138e1aab1f47afc90d4443bc8ee225ad7e74bd5348fd32f016f
+Description: 灵动岛背景美化插件
+Name: 灵动岛背景（免授权）
+Author: 冰蓝
+
+Package: com.bolilita.free
+Architecture: iphoneos-arm64
+Version: 2.0.3
+Section: 系统美化
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.bolilita.free_2.0.3_iphoneos-arm64.deb
+Size: 1316724
+MD5sum: e5bcd8b2cd7153c4d411830af5c6af91
+SHA1: 2be47b4876264b709c991b891d6e225afbda6eb1
+SHA256: bf92c950379c32a5b7589210b6f187173efcfd37473a59e724974eb0a05d3880
+SHA512: 3604ee723dcf4d6d986edecbba2a3a5a4ca480da901f20baeecd41bbf2ea2aa009975b4d7713d8212f1a3c27ab54a6031b66ced35c2b37a8ad79264101fe08de
+Description: 微信液态玻璃（免授权）。内置 ECDSA 公钥离线授权校验，无联网端点，仅自用。
+Name: 玻璃液态（免授权）
+Author: personal
+
+Package: com.bvm.wuzeililiang
+Architecture: iphoneos-arm64e
+Version: 1.0.1-1
+Section: 工具
+Maintainer: BVN
+Installed-Size: 328
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.bvm.wuzeililiang_1.0.1-1_iphoneos-arm64e.deb
+Size: 38092
+MD5sum: edbdb03513b16f3880b7acd7cd0554d9
+SHA1: c5f46ce1816793ee2fc7ca995cb98b92e6e61289
+SHA256: 8026c0829fe9c7b5febe958a962814756ff9bd35ac0c2ff6b706e8e210400960
+SHA512: 8cb70fe06c81d38fef4e4720ea7b23ea89e3d61df62086d2315910d97e3dc4caff785ad454f237665487286a1a838299b8bfcb0e8252932b112541969568b90b
+Description: 乌贼三件套通杀插件，内置 DCrack 离线授权（本地生成、绑定设备、无需激活服务器）
+Name: 乌贼本地离线授权
+Author: BVN
+icon: https://huayuarc.github.io/icon/wuzeililiang.jpg
 
 Package: com.charlieleung.liquidify.roothide
 Architecture: iphoneos-arm64e
@@ -156,6 +298,161 @@ Description: 需验证刀铺会员 无会员请勿下载
 Name: 88液态玻璃隐根版（免授权）
 Author: 一刀
 
+Package: com.crctdd.stayalivelite
+Architecture: iphoneos-arm64e
+Version: 0.1.7
+Section: 工具
+Maintainer: crctdd
+Installed-Size: 300
+Depends: firmware (>= 15.0), firmware (<< 17.4), preferenceloader
+Filename: debs/com.crctdd.stayalivelite_0.1.7_iphoneos-arm64e.deb
+Size: 65844
+MD5sum: 31b9e4ab8764f3f7c5d1d4425c5e24f8
+SHA1: 9856c32cad99eecce342bba71b4cb53c2a7b0b03
+SHA256: 7a3e44919a3083f0b15c05b2e9d1b60796468ba254eb20bc3e2e5b5ff7dac78a
+SHA512: e6700d67c7a4d4a1ed2d2aa2593de7dc3595fa2c69ba3b4c1b76496a62ef728cb302de164c6104accaf7bead71d0b28525dd9d45bce76f1547326972f7859226
+Description: 为指定App开启守护后台，将任务角色注册为Inactive(非活跃)，并提供一直运行、定时运行、崩溃自动拉起、注销后自动拉起、Wi-Fi/充电/低电量条件控制等功能。同时支持通过桌面长按App图标快速开启/关闭，操作会直接同步到插件设置。已在15.6无根、16.3隐根、17.0隐根测试功能正常。
+Name: 后台运行
+Author: crctdd
+
+Package: com.go.mango
+Architecture: iphoneos-arm64
+Version: 1.0-Beta7-6
+Section: 分屏插件
+Maintainer: go
+Installed-Size: 3284
+Depends: mobilesubstrate
+Filename: debs/com.go.mango_1.0-Beta7-6_iphoneos-arm64.deb
+Size: 845284
+MD5sum: fe55bfd09a850c363052c192ef1fea16
+SHA1: 7501163aa4d4a048b46c7caaacc413b91e7451c8
+SHA256: 5877d8f7d34816534d619cd2207b01bf5ce8a7b6312447ce0d3c82c2777b0621
+SHA512: b10ef5378684065b835443ec8a6d299a2f055cc5bf6572722928ed5e19177f91ca34d8f1af0a1095171bb5248dbb9f25eed2fbdd187cab2ca431f0f9b8f73801
+Description: V6 = V5全功能解锁+弹窗屏蔽 + 修复OS27样式不生效：原生Beta7的mangoos.plist/MangoOSRendering.plist漏写com.apple.Preferences，导致设置App不注入dylib、OS27样式开关无效。V6补上设置App注入Filter，OS27样式正常生效。已排除微信玻璃组件。
+Name: 芒果分屏1.0-Beta7-6（免授权）
+Author: go
+
+Package: com.huayuarc.picturemodule16
+Architecture: iphoneos-arm64
+Version: 1.3.2
+Section: 控制中心
+Maintainer: Huayuarc
+Installed-Size: 1868
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: com.4nni3.picturemodule
+Filename: debs/com.huayuarc.picturemodule16_1.3.2_iphoneos-arm64.deb
+Size: 68824
+MD5sum: 32fabccf8ebb4017e835c77a38d95c64
+SHA1: 713070f2b29e4b6adc89a16694303f399b260ea2
+SHA256: fc01a6b7817af066aae2c30339933710aabc652c715e6f82013688177ef83ab6
+SHA512: 013e0ea20a54f7117e169ec349a55bab29b85aae019859ffd307dab8937acc3010ab58684c1f231430fcdae855f0850399830fac3c2eb199134252122ca26a69
+Description: 适配 iOS 16 的原版风格图片与视频控制中心模块，内置自动互斥注册桥。
+Name: 控制中心视频模块背景
+Author: Huayuarc
+icon: https://huayuarc.github.io/icon/PictureModule.jpg
+
+Package: com.hx.120
+Architecture: iphoneos-arm64e
+Version: 2.0-1
+Section: Tweaks
+Maintainer: TLzypjy
+Installed-Size: 168
+Depends: mobilesubstrate
+Filename: debs/com.hx.120_2.0-1_iphoneos-arm64e.deb
+Size: 7520
+MD5sum: b644dbb4ce852804508053eb8965d52e
+SHA1: 97a389a039293c8360d0141817fdb2ce6f0e6b44
+SHA256: 0f540d6c9cfd5dcb955741f9e4e8c7f4117217aaafe4af8aa8399901c03fbe90
+SHA512: c907d0f92098ea5f3d28f5c457260aef6673d71ec7ca45e11a4fdfbb91e773c92ca875cf355fca4d52e5910dbea5736c05e075d6b49b4f51bb9b9459a8d83ede
+Description: 强制满血120Hz刷新率
+Name: 满血120Hz
+Author: 半生年华
+
+Package: com.layii.ccrnd
+Architecture: iphoneos-arm64e
+Version: 0.1.0
+Section: Tweaks
+Maintainer: LaYii
+Installed-Size: 344
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/com.layii.ccrnd_0.1.0_iphoneos-arm64e.deb
+Size: 31254
+MD5sum: bba011d3b561725d098d57e276a45793
+SHA1: cf4ba1f92575137579158e72b0da7e21fc9c61f4
+SHA256: 0421be0e86e1e042b49f5988a204ae5d22328667ecb2cce5427f7ca54bd607e1
+SHA512: 8ebd505a87324d1bd1dfb7396fdb35c39c163bafc2e7da930974c6dff298726c6795fa0dc1c139495ed88670fe5cb5475e46e5430fd7d457cc0220cfe2b02581
+Description: 去除录屏延迟，并可实时配置控制中心收起行为
+Name: 去除录屏延迟
+Author: LaYii
+icon: https://huayuarc.github.io/icon/luzhi.jpg
+
+Package: com.liuf.wxyj
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 微信插件
+Maintainer: TLzypjy
+Depends: mobilesubstrate
+Filename: debs/com.liuf.wxyj_1.0_iphoneos-arm64.deb
+Size: 107616
+MD5sum: 192ae59bb7bcfe01ba9e23e952805024
+SHA1: c45b6addbcb3244e22f82218837f8823982dac2d
+SHA256: 707350a2780e2a220f3b5df996e2ced5d8cac9bfbead4af102ceaccf403fff4b
+SHA512: 5d3a2f339a14df7060d92a6e2f0ad254c1dd6b9b0c8eba6a118266f3f052bdc4e92105e2380a7f448bf9323c179d15fda9e4911dbaf59dd975a1a5913b4f513b
+Description: 微信美化插件
+ 德发素材仓 微信美化插件：支持角标、背景、底栏、顶栏、输入框、置顶、工具栏、索引、附件、搜索、返回、菜单、头像框、提示音、通知背景、表情、字体、时间背景等素材自定义。
+Name: 德发素材仓（免授权）
+Author: 德发
+
+Package: com.secretfriend.wechat
+Architecture: iphoneos-arm64
+Version: 1.0-1
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.secretfriend.wechat_1.0-1_iphoneos-arm64.deb
+Size: 125462
+MD5sum: c92698491c98dc5e25d63a077dec5512
+SHA1: 7eff8d867bec1ac6119c4e77bfd9a7bac08a0a35
+SHA256: 7ffc60e5e172b9bcfa60e856ee1550090f872f87f6c9b7c9fcafef696522e482
+SHA512: 29ca39e99854f7552c5e354d795e6014b28b3b25a44c3fc1349f184098aa9e7c99946c9b3842518fb0534057a40de61de5ad87b3a0f84138058d1118d035d394
+Description: 微信密友插件
+Name: 微信密友
+Author: personal
+
+Package: com.siwenjiajia.tweak.comm
+Architecture: iphoneos-arm64
+Version: 28.35
+Section: 抖音插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Conflicts: com.siwenjiajia.tweak.free
+Filename: debs/com.siwenjiajia.tweak.comm_28.35_iphoneos-arm64.deb
+Size: 3587956
+MD5sum: 557cf40277104de011fb729f45380a66
+SHA1: 8f7ed16dc8bb9472035a3f7acadeb17931c3c653
+SHA256: 174c14a2a6b42799a9bcdbe1edb7961d9071e4c649e284d52e5581900b9cfeba
+SHA512: 8ea55710a48653b6e209b47a54895dac54132d02e2adb0dfa7911edb74b6f65e393e7306dc3a97768345fe5515cd356d08c48652669b5d01d2a414ef86f76378
+Description: 抖音优化 交流版 28.35（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
+Name: 抖音优化（免授权）
+Author: siwenjiajia
+
+Package: com.siwenjiajia.tweak.free
+Architecture: iphoneos-arm64
+Version: 28.17
+Section: 抖音插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Conflicts: com.siwenjiajia.tweak.comm
+Filename: debs/com.siwenjiajia.tweak.free_28.17_iphoneos-arm64.deb
+Size: 2894200
+MD5sum: c980747340cf89f3d04cead8f1d00d4e
+SHA1: 850cda4f2c6fadd0aea42e7f80d51991d53f5d69
+SHA256: 429871b1f4d7eed42b38c5e5ea3efc2089dca7d29a1829bdff097702ae4fd598
+SHA512: 755e7eacd4869e579250fec9422eda72d3d001218df7ba8969c5d0d8faeb87ae5c026bdd4d0d36bed8548ddba390f0d5b4b199a242a27bfde92d29da296661d5
+Description: 抖音优化 破解版 28.17（免授权·精简版）。功能较少、联网轻，仅自用。
+Name: 抖音优化（免授权）
+Author: siwenjiajia
+
 Package: com.wcliquidglass.free
 Architecture: iphoneos-arm64e
 Version: 2.0.3
@@ -171,4 +468,27 @@ SHA512: 882bc0a4e11e2731b15a8e6913122af3c840f1951723cbe8a9dbd36a9964944a8094d246
 Description: 58微信液态玻璃（免授权）。微信界面液态玻璃风格美化，rootless 专用。内置本地公钥验签，无联网授权，仅自用。
 Name: 58微信液态玻璃（免授权）
 Author: TLzypjy
+
+Package: xyz.cypwn.remotecompanion
+Architecture: iphoneos-arm64e
+Version: 8.0.11
+Section: Tweaks
+Maintainer: CyPwn
+Installed-Size: 1060
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0), netcat
+Conflicts: com.pizzaman.remotecommand
+Replaces: com.pizzaman.remotecommand
+Filename: debs/xyz.cypwn.remotecompanion_8.0.11_iphoneos-arm64e.deb
+Size: 281600
+MD5sum: a13045160e5ec71e5d590151d50cd6c1
+SHA1: 484385da2f688a64ad92f55a1aeac58e0829adf2
+SHA256: 1e934623f5aa7b8ed24685e6d9923e8786ec5b09db0248112c99a3f802dec3b4
+SHA512: 46c3452b11470bd5aef24e7039854593dc808a67ae8fee3f9cb0898aca73df318586dc8765a022fd4ca030e812ce2e21714c000d00b137d8dda6f14a3e2f27e9
+Description: A modern Activator replacement for rootless jailbreaks. Bind triggers like Touch ID, Power/Volume buttons, and Status Bar gestures to system actions, Siri automation, and custom TCP commands. GitHub: https://github.com/saihgupr/RemoteCompanion
+Depiction: https://repo.cypwn.xyz/depiction/3486
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3486
+Icon: https://repo.cypwn.xyz/packages/RemoteCompanion-Rootless/icon.png
+Name: 多功能快捷手势
+Author: Saihgupr
 
