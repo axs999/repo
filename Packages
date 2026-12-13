@@ -1987,6 +1987,60 @@ Name: Clone
 Icon: https://mlgm66.github.io/icon/clone.png
 Author: mlgm
 
+Package: com.mlgm.isgkb
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 448
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.mlgm.isgkb_1.1.1_iphoneos-arm64.deb
+Size: 41476
+MD5sum: 70d46153ce8b4e889c5e0ce65ca642ab
+SHA1: dca286306144ad27637449109026613cd5c44098
+SHA256: 4ceab7e9524061374bfbdf835ec8e0924480ee5a0f389135637537d3dc38a3b3
+SHA512: 54430b1fbd22b03a22af7d4b1aa8b7005fc3e492d0b0bc89506fd24d625ae480429d08ee914f57e43bc3030d03b5ec0b55691ff3205d1ea5aea252d5c7da0252
+Description: 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。
+Name: iSgkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/isgkb.png
+
+Package: com.mlgm.iwxkb
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.mlgm.iwxkb_1.1.1_iphoneos-arm64e.deb
+Size: 42880
+MD5sum: aac37906e305c90f635b0a104e8bc808
+SHA1: 84702d698f117d0a9b40923277029c3cf5504f69
+SHA256: e3b2fba77bb3915a97e9152d2440c78999f3afdb41ca983285e500e3d16dd249
+SHA512: 47bc041e5251eb8dd7457c7b7a789007fbe1d534dcf4f0e09b2cfa303b6ea9c39b2e4491619b0d2bf191df68abd11c8ac99df6d180c931b1d89e5066e4830888
+Description: 更换微信输入法 Logo，自定义动作快捷呼出剪贴板。
+Name: iWxkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/iwxkb.png
+
+Package: com.mlgm.prefnest
+Architecture: iphoneos-arm64
+Version: 1.2.3
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 888
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
+Filename: debs/com.mlgm.prefnest_1.2.3_iphoneos-arm64.deb
+Size: 173566
+MD5sum: 5422aa416b3300203e00a22b8cf78bfc
+SHA1: 5b8b24e67d38aaff361812c61f686287cb5bacaa
+SHA256: f0f768d3957d5db9ce9a7efbe15d7c5dde88e922124f3223eea7025e902ec91c
+SHA512: f0d98a1db20974d49ee5a079498810a8b9f79bcedabbe15f43f35ba503684e53e28ebb3818bc28671423af13be0d5907e778187182c892944fa02dc60ab5cd69
+Description: 整理设置首页，集中收纳越狱插件。
+Name: PrefNest
+Icon: https://mlgm66.github.io/icon/prefnest.png
+Author: mlgm
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
