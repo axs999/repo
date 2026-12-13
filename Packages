@@ -2698,6 +2698,23 @@ Description: 微信主题盒子
 Name: 主题盒子（免授权）
 Author: Mao
 
+Package: com.tiao.linearitycurvecrack
+Architecture: iphoneos-arm64
+Version: 1.1-1
+Section: Tiao-Cracks
+Maintainer: Tiao
+Installed-Size: 88
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.tiao.linearitycurvecrack_1.1-1_iphoneos-arm64.deb
+Size: 18364
+MD5sum: 81f22d274ba5a4ee44ef431ee978b23d
+SHA1: 6615b3b2210c733750314f0d121c22aa62758ac1
+SHA256: 0f20889dad589a9da5ee237108991ff3088c36b0404e9cee7a4efe365e96a647
+SHA512: 8dae81f4c6cc19044acf7b79a567d96508bd9e84ae398466b2f3c5940d1112cc0673402b310ebb6ad89be70dba79b235af378a476ee0431232cd137246b01bff
+Description: LinearityCurveCrack
+Author: Tiao
+Name: LinearityCurve Crack
+
 Package: com.tlzypjy.douyinvirtualreward
 Architecture: iphoneos-arm64
 Version: 1.0
