@@ -1,0 +1,16 @@
+Origin: 
+Label: 
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 
+Support: https://axs999.github.io/repo/
+Icon: https://axs999.github.io/repo/CydiaIcon.png
+MD5Sum:
+ fac634a9f7b3b78bf3646117ad64f9ac  803 Packages
+ 167dac9925ff2faac6240ead30e82822  616 Packages.gz
+SHA256:
+ 5a69d178072a83afaa248f4138613345968db0f21176cb94d4d7e269afc9c90b  803 Packages
+ 563d80d7f8492aa5402298978cd0b115bc932d043021b2958f85c13bc19a0f82  616 Packages.gz
