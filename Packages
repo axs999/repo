@@ -2284,6 +2284,27 @@ Name: Clone
 Icon: https://mlgm66.github.io/icon/clone.png
 Author: mlgm
 
+Package: com.mlgm.fila
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Priority: optional
+Section: Utilities
+Maintainer: mlgm
+Installed-Size: 100436
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: debs/com.mlgm.fila_1.1.2_iphoneos-arm64e.deb
+Size: 25310800
+MD5sum: 7c11268133ac2bafbf59d687710cee14
+SHA1: c87b6fe8182bc64bcf17aa31187edf77ff4d7f71
+SHA256: d74a592e19cc436215c0f7e09bd6fe3d7bf2c74b472035c7a05a68a8cd2b1468
+SHA512: 987bcd1d6a8083dee0aa5bdb9dc32bc6ac394ac06249282c559a9672692f353ec8bd142796d9ed151a655b223d50f1b4a2e5f135eca258b20b9dc1e8e58c7bfc
+Description: Fila 文件管理器典藏版
+Name: Fila
+Icon: https://mlgm66.github.io/icon/fila.png
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
 Package: com.mlgm.isgkb
 Architecture: iphoneos-arm64
 Version: 1.1.1
