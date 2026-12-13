@@ -3039,6 +3039,24 @@ Description: vivo OriginOS-style gyroscope "Flip Card" lock screen wallpapers �
 Name: VivoStyle
 Author: huy
 
+Package: com.wacljcr.floatingurl
+Architecture: iphoneos-arm64
+Version: 1.4.3-1+debug
+Section: Tweaks
+Maintainer: wacljcr
+Installed-Size: 1296
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wacljcr.floatingurl_1.4.3-1_debug_iphoneos-arm64.deb
+Size: 446938
+MD5sum: f15c6f28ea156b382dc3080b9722cb07
+SHA1: f83090012109f500444a6d0cde8880035b9660f1
+SHA256: cef5bc1636f58446e8a0cfdc2814312fe902c17b34f768ea3cc78c1917e1fb50
+SHA512: 9e07e518c8c67868f1059832188d98be5f2048d16d41df44ce956a52e79b21b2adbc95e1c32420f430bb78cada4309ec2a7c8824c2d808669a0059241f71820c
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 解锁URL玩法！
+Name: 悬浮URL
+Author: wacljcr
+
 Package: com.wacljcr.hideglobe
 Architecture: iphoneos-arm64
 Version: 1.0.6-1+debug
