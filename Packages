@@ -1,3 +1,18 @@
+Package: com.000.themelab
+Name: 000ThemeLab（免授权）
+Version: 1.7.4
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Description: 000ThemeLab 主题实验室插件
+Author: personal
+Maintainer: personal
+Section: 微信插件
+Filename: debs/com.000.themelab_1.7.4_iphoneos-arm64e.deb
+Size: 1933200
+MD5sum: fae8399f3245df99aa6e479c3b674763
+SHA1: b194f9ab6eb35dc482454b1102732eac6f227f97
+SHA256: 0e2aabfe17334f8db26a71d83dd2ff3eac7503d348fd71b3c14dc7b08f357cf9
+
 Package: com.axs.debpush
 Architecture: iphoneos-arm64
 Version: 5.2.0-16

@@ -8,9 +8,20 @@ Components: main
 Description: 
 Support: https://axs999.github.io/repo/
 Icon: https://axs999.github.io/repo/CydiaIcon.png
+Date: Sun, 13 Dec 2026 09:25:21 +0800
+
 MD5Sum:
- fac634a9f7b3b78bf3646117ad64f9ac  803 Packages
- a9c91f54d5cae42337e25483200ace9c  616 Packages.gz
+ 25a0369954ebf52da0eba92931b758a3 1328 Packages
+ bf5df8b1bd1037603a7227cfc4bd6587 867 Packages.gz
+SHA1:
+ 612255bbfbe21fdccce0fb507f09b5d23f89729c 1328 Packages
+ 712d9b44fa930c4d460a612b3c5ffd7c53eea467 867 Packages.gz
 SHA256:
- 5a69d178072a83afaa248f4138613345968db0f21176cb94d4d7e269afc9c90b  803 Packages
- dbc197a7688301767dc26a9de7b4d54656ae24d20b7290893f82f4876ed48612  616 Packages.gz
+ 22a9940f2919e3e9b4a291784cc1f0a6f2e50156b4a750874f4ef56c0b1915dd 1328 Packages
+ c1ea69a7be64f1ab9ce6864ec9dcc811f5554389ee3c3b0770698ba2fe1f675c 867 Packages.gz
+MD5Sum:
+ f5b23e1a240f1b0bb4b12c47272a006b 949 Packages.bz2
+SHA1:
+ 2057fb61134b90a76f8155b9e2e696b99fa27a09 949 Packages.bz2
+SHA256:
+ f3cbe0febe93e21b8ac0dd80b04e0fa47b816be54bf12601558dcf589a8335d8 949 Packages.bz2
