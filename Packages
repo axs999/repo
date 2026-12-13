@@ -1381,6 +1381,23 @@ Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把�
 Name: CC 播放器（免授权）
 Author: 夜辰
 
+Package: com.crctdd.autocopyverify
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Section: Tweaks
+Maintainer: crctdd
+Installed-Size: 740
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.autocopyverify_0.0.5_iphoneos-arm64e.deb
+Size: 77904
+MD5sum: 2ef6c3207c86a0a079e85adeaac2b36d
+SHA1: d90eb46979690e0c006f08a2316078eccf4f1de9
+SHA256: 4f225849650253091f73d5bd2accf69d1f1f24018996131201da2821a7c8fca4
+SHA512: 6a3a951ed8e5a2ecae76173e096d83925d872507d551e1af1833d2dfac8339ee436dad5d8c6034cdd717f9fd5e76d5f9d1e8e8c8c83d67285dfb868143d8fcdc
+Description: 自动复制短信、系统邮件、部分主流第三方邮件的验证码到剪切板，第三方邮件只能从临时通知框内获取，获取不到则无法复制；无设置项。（支持iOS 15-17）
+Name: Auto Copy Verify
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
@@ -1450,6 +1467,27 @@ SHA512: 9b3ebf3cd68bec934be5a64becd701ce841985b96d92a21415a664cf0945fc5460f90d43
 Description: Keeps Wi-Fi connected while locked and shows weak networks (below -80 dBm) in the Wi-Fi list. Also keeps Personal Hotspot on after the last client leaves (iOS 15.1.1 on iPhone 13 Pro Max only; off elsewhere). No settings. Active right after install.
 Name: Fiona
 Author: doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 0a602d4265eaef0cddf67921c580a68c
+SHA1: 7d945eea2d6c561f7895f096fd147ea91b2328e0
+SHA256: da68a3a4604a185aeb7159e68e8d75387a435186f70f0257c16d1fd8df9b4041
+SHA512: 0aff04fe1aa1f05b034e77e41cc9f1c99738e3641d01b0a5424aaf80906fc39b24eadbd2f13f07e3871f1cfe12b235a9723554569f9634761e21f9e89d66e981
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
 
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64e
