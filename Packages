@@ -1346,6 +1346,44 @@ Description: Keeps Wi-Fi connected while locked and shows weak networks (below -
 Name: Fiona
 Author: doimty
 
+Package: com.doimty.vedette
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 1976
+Depends: firmware (>= 15.0), roothide, preferenceloader, mobilesubstrate (>= 0.9.5000), com.opa334.altlist
+Conflicts: com.udevs.vedette
+Replaces: com.udevs.vedette
+Filename: debs/com.doimty.vedette_1.2.3_iphoneos-arm64e.deb
+Size: 394788
+MD5sum: 0502afbfb2594fcde72e5e7b79542a80
+SHA1: 3d62165308e4d309b6d54e4b8e44754eded11624
+SHA256: a54157e5852cd4a60e3e6c038848ebb2afaafc07a4a1c69419e0185c663f7bd9
+SHA512: 1b1794b6a8eca4c76f446f1e178f6cc7ff3e19fcdbc4ba3efcd31a0ba19c55c28cde1cd0bb249048ec3abc4646feb73d720c3fef96c626e7ecab81b29adf94ca
+Description: 按应用与守护进程独立管理 CPU 限制和 nice 调度优先级，支持内存上限及回收优先级规则
+Name: Vedette
+Author: doimty
+Icon: https://doimty.github.io/icons/com.doimty.vedette.png
+Depiction: https://doimty.github.io/depictions/com.doimty.vedette/
+
+Package: com.duckduck.randomapp
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: duckduck
+Installed-Size: 464
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.duckduck.randomapp_1.0.0_iphoneos-arm64.deb
+Size: 93882
+MD5sum: 59a038d34e68e0e04a095af3bed4cf8d
+SHA1: fbfd904b885c0a92f7578d790c6592833ad240dd
+SHA256: cb517bd0d613233668c2b3e0c9c1f3dca08e1858db3ff01e4638e17495ac2cd9
+SHA512: 09659bb0c4a2d6d17d7def5da283f3518610e337e5618f888b27772c290a79425a35c602bdc92bd346eeebe1d53b431cb080afdc025f2f12d0f9ba144cc7315b
+Description: 在设定时间段的随机时刻打开所选 App，支持每天/按星期指定开启日。只注入 SpringBoard，改动后注销生效。
+Name: 随机时间打开app
+Author: duckduck
+
 Package: com.go.mango
 Architecture: iphoneos-arm64
 Version: 1.0-Beta7-6
