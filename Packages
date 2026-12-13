@@ -2305,6 +2305,42 @@ Name: Fila
 Icon: https://mlgm66.github.io/icon/fila.png
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
+Package: com.mlgm.idata
+Architecture: iphoneos-arm64
+Version: 1.3.7
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 8288
+Depends: firmware (>= 15.0), apt, dpkg
+Filename: debs/com.mlgm.idata_1.3.7_iphoneos-arm64.deb
+Size: 2482608
+MD5sum: cd37002bb364477612132a4b9d3344f6
+SHA1: dd546b4799ad21d416e24d7137be99f742cef065
+SHA256: 867b7eff00239cb52f4c99f6d9971107310fb99afbb17aaab295718c4363eb94
+SHA512: f3f07b1fb51d504cafb872cfd74ce1bf6afe0cc61a435a8065d8fb0a762c3f07df4515bac5932200df9625d5e6eb8249dc9c4be71f5a5693310ca1a0c0467991
+Description: 应用、插件数据管理工具，一键备份/恢复
+Name: iData
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/idata.png
+
+Package: com.mlgm.ilog
+Architecture: iphoneos-arm64
+Version: 1.3.1
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 2580
+Depends: firmware (>= 15.0)
+Filename: debs/com.mlgm.ilog_1.3.1_iphoneos-arm64.deb
+Size: 1558756
+MD5sum: e0ce0ab1308795287df3b5da0dabd872
+SHA1: 359a4079bff8b11296a35578b8908417c87e8308
+SHA256: fa601db082ab01d621ee7f789d468c1dcda894ff258add3e37cde539955d3240
+SHA512: c59acbcfb748f185c6aa4eaf73008fb31e0f46dd3b9a08d091b6b76c9c6654a6692c7d372569c5a2b6af4ebed89b8327e59d33e029ad8e4134a8d10f48c06942
+Description: 查看、预览、分享和清理 iOS 日志
+Name: iLog
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+
 Package: com.mlgm.isgkb
 Architecture: iphoneos-arm64
 Version: 1.1.1
@@ -2915,6 +2951,26 @@ Description: JSC security hardening for WebContent process. Configures JavaScrip
 Name: lockdown
 Author: roothide
 
+Package: com.roothide.patcher
+Architecture: iphoneos-arm64e
+Version: 2.1.4-1+debug
+Section: Utilities
+Maintainer: roothide
+Installed-Size: 4124
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil (>= 0.2.2-1), uikittools (>= 2.1.6-4)
+Filename: debs/com.roothide.patcher_2.1.4-1_debug_iphoneos-arm64e.deb
+Size: 2823170
+MD5sum: 9a3a10eab6da0dfd99f99a17f9cd27fb
+SHA1: d0cb5481244e8859ddd20ff0fdec665b6a1b432b
+SHA256: 18152a94d14bf72c7b5bf294f0fe0543ce3d38f7080a405d007251fdc0f209bb
+SHA512: 01364ecfca02aa412c204daba4284323aca3f1a569fbb05fef5346022fdd0032a3e448dfdd7198d8c4aa763aa4906387db16dcfaba76f25befe9c0776787d766
+Description: patch rootless package to roothide, not work for all packages.
+Name: RootHide Patcher
+Author: roothide
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
+
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
 Version: 1.0-1
@@ -2930,6 +2986,28 @@ SHA512: 29ca39e99854f7552c5e354d795e6014b28b3b25a44c3fc1349f184098aa9e7c99946c9b
 Description: 微信密友插件
 Name: 微信密友
 Author: personal
+
+Package: com.shadow.h5ggapp.rootless
+Architecture: iphoneos-arm64
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/com.shadow.h5ggapp.rootless_7.9_iphoneos-arm64.deb
+Size: 2069296
+MD5sum: 2181ca832e6aef65f177b0b2765f8390
+SHA1: b2278c8acfdc096c52d95d7d02db1fdaadec4977
+SHA256: 0fce7f66cacd87ac0daa9941923ba833c855a15bfb2e3b54ee96f43296d63306
+SHA512: 3e96bf119dbed589c203de43d34edded4934782890c9affd16e42055b59360bc95033df52ca197c97bd6a84a6394efa8b289bd6da29c879801e983cb9a320bf6
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(iOS15)-Rootless
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
 
 Package: com.shtm.amplify
 Architecture: iphoneos-arm64
@@ -3560,6 +3638,30 @@ SHA512: c20f43fd2628bd51151c0ad5629e6dd927a9449605ce1937119fc782c38ee8dac36f3a09
 Description: 微信主题盒子
 Name: 主题盒子（免授权）
 Author: Mao
+
+Package: com.thefool.ccaudioplay
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: 系统美化
+Maintainer: thefool
+Installed-Size: 29540
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.thefool.ccaudioplay_2.0_iphoneos-arm64e.deb
+Size: 25276452
+MD5sum: 39e49a7dcc40baff8766389fd4d93c7c
+SHA1: f11feba0d9eb3be19dacc136d57e8f29db7035e4
+SHA256: 3447a19c8b1654d0506a34a37018e157bfcf4f38b4506e742820430777f8e82c
+SHA512: b0e81a03f3c75a0632c7cc4bd1d028314a4bf3bee9c79deecd7fe7ea5f1d941d2d7d37776d0d4ae2519b8b16604169217682c9384e804d4ba0b22bad7ae7dbf0
+Description: 控制中心音频播放器美化插件，TL 回收站基于原版 CCAudioPlay 二次修改。在保留原版界面美化的基础上，新增素材库与播放控制增强，支持随机播放、顺序播放、固定播放三种模式，并优化控制中心收放时的播放联动。
+  【核心功能】
+  - 素材库：内置音频素材管理，可添加、导入、预览、删除自定义音频
+  - 播放模式：随机播放 / 顺序播放 / 固定播放，一键切换
+  - 播放联动：关闭控制中心时自动暂停播放，重新下拉控制中心后自动继续播放
+  - 播放器美化：控制中心音频模块界面美化（原版功能完整保留）
+Name: CCAudioPlay 控制中心播放器美化
+Author: thefool
+Icon: https://huayuarc.github.io/icon/CCAudioPlay.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.thefool.ccaudioplay.json
 
 Package: com.tiao.linearitycurvecrack
 Architecture: iphoneos-arm64
@@ -4570,6 +4672,24 @@ Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺�
 Name: 我的语音
 Author: yzdmm2024
 
+Package: com.zengniu.splitview
+Architecture: iphoneos-arm64
+Version: 5.4.8
+Section: Tweaks
+Maintainer: ZengNiu
+Installed-Size: 6766
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.zengniu.splitview_5.4.8_iphoneos-arm64.deb
+Size: 2588096
+MD5sum: 5f857a289e55eeeb56098bbfaea77068
+SHA1: f2d1ce5b910f9233f3fee30375bdc5986262227a
+SHA256: 7cfd06fb4bd6d2e82ec2342a4e825d1db1d23deead1d5f34e25816f0936082ef
+SHA512: 214027c3263784dd98606f48f127fc39b2fc7f50d066c986205d00d0801465be0879db252efc6d2a8d56aa87a2d66f0e03a93473a46ae4b795a01375e9afdfed
+Description: 曾牛分屏：实时 App 小窗、多任务与手势控制。
+Name: 曾牛-分屏🐮
+Icon: https://ys8smjzty4-dot.github.io/ZengNiupackages/depictions/com.zengniu.splitview/icon.png
+Author: ZengNiu
+
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64e
 Version: 0.1.93b
@@ -4675,6 +4795,35 @@ Description: Recognize the type of data in a file using "magic" numbers
  .
  This package contains the file program itself.
 
+Package: gawk
+Architecture: iphoneos-arm64e
+Version: 5.1.0-2
+Multi-Arch: foreign
+Priority: important
+Section: Utilities
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 3236
+Provides: awk
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), libintl8, libreadline8, libmpfr6, libgmp10
+Filename: debs/gawk_5.1.0-2_iphoneos-arm64e.deb
+Size: 1274806
+MD5sum: dbbfa9bfeb80848aa05cb889ebcad10d
+SHA1: e86bc4a28f357c26cb58b452b6ff08633b78a184
+SHA256: db91a471f6f5dc57b6d312d904c792d2cf9ccf7c2ec2bdac707727dc492e7b4c
+SHA512: 006279677a9a617b410eb1e1e974bf3d6d4d9819b6c6c740fcd8b5a1839a35478982c59d3398b27f5e78aaa475afe01e3b183af37e9762262da80193d052b66c
+Homepage: http://www.gnu.org/software/gawk/
+Description: GNU awk, a pattern scanning and processing language
+ `awk', a program that you can use to select particular records in a
+ file and perform operations upon them.
+ .
+ Gawk is the GNU Project's implementation of the AWK programming language.
+ It conforms to the definition of the language in the POSIX 1003.2 Command
+ Language And Utilities Standard. This version in turn is based on the
+ description in The AWK Programming Language, by Aho, Kernighan, and
+ Weinberger, with the additional features defined in the System V Release
+ 4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
+ extensions, and some GNU-specific extensions.
+
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
 Version: 1.0.0
@@ -4713,6 +4862,26 @@ Description: 把被越狱检测扫描的插件配置、日志和缓存重定向�
 Name: Orange 文件重定向
 Icon: https://1103945342.github.io/Luros/icons/com.fluoxetine.luros.dev.tweak.png
 Author: Aixb
+
+Package: libmagic1
+Architecture: iphoneos-arm64e
+Version: 5.43
+Priority: important
+Section: Libraries
+Maintainer: RootHide <RootHideDev@twitter>
+Installed-Size: 7996
+Depends: roothide (>= 0.0.6), libiosexec1 (>= 1.3.1), liblzma5 (>= 5.2.5)
+Conflicts: file (<< 5.43)
+Replaces: file (<< 5.43)
+Filename: debs/libmagic1_5.43_iphoneos-arm64e.deb
+Size: 687514
+MD5sum: 301dba213388a52f6c4229331d6ddceb
+SHA1: dd56cda2f8f1e2c6dc360afbc2f52c71f69f7aaa
+SHA256: 9660091fd990e4430924486df7220a37dbd00ff73241ed87a5b50af00f2f7ea4
+SHA512: a2abd6d46ed516f0659266ce5e3060afbdb8ec98b0004925efaef2e77a1215b0b65709d7d8368654d6cc5d660d1169e6fe9d5dfba283e0edf5525675fea2097d
+Description: Recognize the type of data in a file using "magic" numbers - library
+ This library can be used to classify files according to magic number
+ tests. It implements the core functionality of the file command.
 
 Package: libmpfr6
 Architecture: iphoneos-arm64e
@@ -4835,6 +5004,24 @@ Name: libhooker
 Author: CoolStar (libhooker), Doimty (roothide port)
 Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
 Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64
+Version: 2.5.1-19
+Section: Packaging
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1-19_iphoneos-arm64.deb
+Size: 3410784
+MD5sum: ac96a9b4d368c8a6302726deeb2bd063
+SHA1: e7d5debd06484eb7daf7efea6c971808636348e5
+SHA256: 698c6c568badca9bacaa91094eb3397c5faee5918b7795862cc561e89458ba7a
+SHA512: f3f2a4c9503c9aa6ee4dd47e1c22d01a9754b067767feaa8b2ea760b56c324751f9838e3545e444095b0ad65722dbcf6ca84c79c1170d6a5e77e470f9252dee0
+Description: A modern APT package manager frontend
+Name: Sileo
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: org.mlgm.sileo
 Architecture: iphoneos-arm64e
