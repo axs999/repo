@@ -608,6 +608,24 @@ Description: 需验证刀铺会员 无会员请勿下载
 Name: 88液态玻璃隐根版（免授权）
 Author: 一刀
 
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: Tweaks
+Maintainer: 一刀
+Installed-Size: 55608
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Filename: debs/com.charlieleung.trollopenjb_rootless_1.5.2_iphoneos-arm64e.deb
+Size: 24269102
+MD5sum: f6f1c0c707649897eae3ce151b4e5e65
+SHA1: 91162133c20b77d47951821aea56b5c5bd8b3324
+SHA256: afcae623dc0a8c74631538caa9dd98dee53489d6ec3fb1c5fcd0742c6f10988c
+SHA512: f87cfb7cd36ad8354ffe95c1830e6c72d8229c0e016de03a3fbbc9f3cec520c458f32409a2a876d41cae4cac17673b147643b18a97446297900172301cdac11b
+Description: 内置离线版，在16系统隐根状态测试正常，其他系统自测。
+ 需验证刀铺会员 无会员请勿下载
+Name: TrollOpen 无根（免授权）
+Author: 一刀
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
