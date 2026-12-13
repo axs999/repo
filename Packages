@@ -1839,6 +1839,41 @@ Description: 微信美化插件
 Name: 德发素材仓（免授权）
 Author: 德发
 
+Package: com.local.mygestures
+Architecture: iphoneos-arm64
+Version: 0.11.13
+Section: Tweaks
+Maintainer: yzdmm2024
+Installed-Size: 488
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Filename: debs/com.local.mygestures_0.11.13_iphoneos-arm64.deb
+Size: 63984
+MD5sum: a85b5ab89e970fa8e50ea42bbd1b4bb5
+SHA1: 24e34a00a6717ebcf5dae3d60fcb79b7995e2f56
+SHA256: 09c7ad11a75741fef088b91eddb13570df06424f1b7c5d1e6d893342b88445e1
+SHA512: a5eb92affe7c3baec7b3c548b4030c8c4752b5dc4304bab8f5126392465591813d82234aad15adae16abee9496cbfec7eb01812a58acf3108b6b064165847a5f
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 状态栏左右耳朵手势：单击/双击/左滑，刘海灵动岛触摸忽略，下滑透传兼容控制中心插件，分区独立配置+黑名单。rootless 适配。
+Name: 我的手势
+Author: yzdmm2024
+
+Package: com.mallin.tunnelsharevpn
+Architecture: iphoneos-arm64
+Version: 1.2.6
+Section: Tweaks
+Maintainer: Mallin
+Depends: firmware (>= 15.0), mobilesubstrate | substitute | libhooker | ellekit, com.opa334.ccsupport, preferenceloader
+Filename: debs/com.mallin.tunnelsharevpn_1.2.6_iphoneos-arm64.deb
+Size: 170246
+MD5sum: a3aa6695d7f137887fe7bd29702fbe4e
+SHA1: b5b511352270d093c136b82fa329f3b357707172
+SHA256: 99ba4789ff482d88bce531904d54e6cc8881199eddeb02b46fa1b56e084c881e
+SHA512: 50ce57a136319b9cd9423631c77d6f3d11e02ae655b688054d2618e44544a1dd0ce3f72bc348daecc30f0f4bc9489465ae3a81ffd2eb0e0cc653ead31d8fddf2
+Description: 该插件能够实现该手机的科学上网功能直接通过热点形式分享给其他设备，在“设置-控制中心”添加快捷键，即可实现一键操作，目前测试使用Shadowrocket科学上网，只用于科研与查阅外网资料！
+Name: VPN 共享（免授权）
+Author: Mallin
+Icon: https://mallinrepo.pages.dev/depictions/tunnelsharevpn/icon.png
+
 Package: com.mlgm.actra
 Architecture: iphoneos-arm64e
 Version: 1.0
