@@ -867,6 +867,66 @@ Author: A
 Icon: https://axs66.github.io/repo/icon/wechat.png
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
 
+Package: com.binglan.ccprimex.roothide
+Architecture: iphoneos-arm64e
+Version: 9.9.9
+Section: 系统美化
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.binglan.ccprimex.rootless
+Filename: debs/com.binglan.ccprimex.roothide_9.9.9_iphoneos-arm64e.deb
+Size: 506170
+MD5sum: b3916541a44c62c69c5bfa882dbd6307
+SHA1: 2f33ac1adf53a99e4a446309bfda5f12ad71a4c4
+SHA256: 950537d10c0982180308e878920ae52ba7d972828966fa9c5d5f55e9ea42e139
+SHA512: 59f76c943dcc60dab7cfc2218a76b8d0f2a73dd4ff3962aa4228dcd1b584a1349bc137a2784bdfcebf8556b6c61ba00b8adea74f5c9f796e984a644c7a7bd065
+Description: 控制中心美化插件，隐根（RootHide）纯净版，已移除授权校验，安装即用。
+  【核心功能】
+  - 控制中心模块美化：2×1 及常规模块背景、圆角与透明度可调
+  - 背景素材：支持自定义控制中心背景，暗黑/浅色两套素材自动切换
+  - 视频背景：支持随机视频背景轮播
+  - 免挂载：无需挂载文件系统即可生效，适配 RootHide 越狱环境
+  【使用说明】
+  - 设置路径：设置 → CCPrimeX
+  - 修改后注销或重启 SpringBoard 生效
+  - 素材目录：/var/mobile/CCPrimeX（暗黑模式背景素材、浅色模式背景素材）
+  - 支持 iOS 15.0 及以上，iphoneos-arm64e 架构
+Name: CCPrimeX（隐根）
+Author: binglan
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/ccprimex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.ccprimex.roothide.json
+
+Package: com.binglan.ccprimex.rootless
+Architecture: iphoneos-arm64
+Version: 9.9.9
+Section: 系统美化
+Maintainer: binglan
+Installed-Size: 3780
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), com.opa334.ccsupport
+Conflicts: com.binglan.ccprimex.roothide
+Filename: debs/com.binglan.ccprimex.rootless_9.9.9_iphoneos-arm64.deb
+Size: 511346
+MD5sum: ac9a5e8a33cf5aaca39ed5276010c445
+SHA1: 95d4fa019b579817ec9eebf78fb7a9cd58ebd86f
+SHA256: 55ba25d753ac52e6143c9ceab0d8c8a85db8745589924baab26f56801b279b29
+SHA512: 2f5e2e577314ac3006aaa34d75621fb26ac7f9c837a85061bc70a46c3e271d51b2dc8bc3076a265976c590cd5706d0e61dcaddd6eee21748162bdaf738a797e5
+Description: 控制中心美化插件，无根（Rootless）纯净版，已移除授权校验，安装即用。
+  【核心功能】
+  - 控制中心模块美化：2×1 及常规模块背景、圆角与透明度可调
+  - 背景素材：支持自定义控制中心背景，暗黑/浅色两套素材自动切换
+  - 视频背景：支持随机视频背景轮播
+  - 免挂载：无需挂载文件系统即可生效，适配 Rootless 越狱环境
+  【使用说明】
+  - 设置路径：设置 → CCPrimeX
+  - 修改后注销或重启 SpringBoard 生效
+  - 素材目录：/var/mobile/CCPrimeX（暗黑模式背景素材、浅色模式背景素材）
+  - 支持 iOS 15.0 及以上，iphoneos-arm64 架构
+Name: CCPrimeX（无根）
+Author: binglan
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/ccprimex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.ccprimex.rootless.json
+
 Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64
 Version: 1.0.7-1
@@ -899,6 +959,23 @@ SHA512: 8badedbdce50d358d8ad73dcd08122fbb2749d41d6858fe8041c2ad4784b7f31f9dacc3c
 Description: 灵动岛背景？
 Name: 冰蓝灵动岛背景（免授权）
 author: 冰蓝
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 676
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.binglan.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 107958
+MD5sum: b92acb6ad8ba22762b92fd9c5f4863d4
+SHA1: de24c69c7f511fae1f25c578da832bcaaf5fa2fe
+SHA256: fc8c23d3a1c473f8e5a434790252994935f3e97c63a540359535b3771a6b1018
+SHA512: 4793d8d424dd0c0df7ab5a1e66a562c016ce771ca11c4fcc89f5c0f419ad575f4fdb69486ec0934bc84d982a9a55c385f8a0d86e254329dab57df26f3ba329cb
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
 
 Package: com.binglan.kongzhidiy
 Architecture: iphoneos-arm64
