@@ -2399,6 +2399,24 @@ Name: Taploom
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/taploom.png
 
+Package: com.mlgm.watchfix
+Architecture: iphoneos-arm64e
+Version: 2.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5360
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.mlgm.watchfix_2.1.1_iphoneos-arm64e.deb
+Size: 829678
+MD5sum: 9d781a4b95b5ee4ea5a11d43fa07a587
+SHA1: f0e127c8749f99a47cceec03bb8064788fe44795
+SHA256: b7ee47f40dde1b86001070858eb33dad1f3c12e3c8be752b8693d0fa371323cf
+SHA512: 5182081a7fa889b3376001536f4c7694cf0fa68ea13a2284cbf3edea646ee493df873b8fc663376b37e6ad40326064991da53926b06a7f1c18f63cc7a4226da9
+Description: 解决 Apple Watch 连接问题
+Name: WatchFix
+Author: 577FKJ
+Icon: https://mlgm66.github.io/icon/watchfix.png
+
 Package: com.mowang.neicunyouhua
 Architecture: iphoneos-arm64
 Version: 0.1.6
@@ -2435,6 +2453,26 @@ Description: An awesome library of some sort!!
 Tag: role::developer
 Name: LibGcUniversal
 Author: MrGcGamer
+
+Package: com.muzi.mutool
+Architecture: iphoneos-arm64
+Version: 2.2.83-1
+Section: Tweaks
+Maintainer: Muzi
+Installed-Size: 5884
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.muzi.mutoollite
+Filename: debs/com.muzi.mutool_2.2.83-1_iphoneos-arm64.deb
+Size: 926260
+MD5sum: d2f5a8834f1b8565bdeebfbe30b7c421
+SHA1: 3203df36bed5fef1c305ac5f09e5067091539992
+SHA256: 8e1e68773306628bb736ba479d1eacdfa92378103561f5b2ff619e930d879058
+SHA512: f6f49771782b389d112e69c1aa91d33446b3e212441b47ed6e21bfc46b437e1f7e01387a7a8c46a2d7c9771a0c5b72313701aa3285ba95838bbd3875597cf005
+Description: MUtool 多功能工具集：灵动岛电池胶囊与电源菜单、桌面悬浮信息药丸（网速 / CPU / 内存 / 电池 / 天气 / 时间）、三合一状态栏、文件夹主题与大文件夹、通话自动录音与录屏增强、自动禁用 SIM 与卡槽管理、IPCC 运营商配置、WiFi 永连、充电提示音与 MagSafe 动画、温控调优、锁屏与主屏幕增强、定时任务、电池健康与深度信息。支持 rootless / roothide，iOS 15-17。
+Name: MUtool（免授权）
+Author: Muzi
+Icon: https://muzikeji.github.io/sileo/icons/mutool.png
+SileoDepiction: https://muzikeji.github.io/sileo/depictions/com.muzi.mutool.json
 
 Package: com.netskao.ccsim
 Architecture: iphoneos-arm64
@@ -2566,6 +2604,25 @@ Description: Advanced Tweak Configuration!
 Name: Choicy
 Depiction: https://opa334.github.io/depic/Choicy/index.html
 Author: opa334 <opa334@protonmail.com>
+
+Package: com.opa334.crane
+Architecture: iphoneos-arm64e
+Version: 1.3.18-2
+Section: Tweaks
+Maintainer: opa334
+Installed-Size: 3268
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: firmware (>= 11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>= 1.0.5), com.opa334.libsandy (>= 1.1.6), com.opa334.libundirect (>= 1.1.4) | firmware (<< 14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Filename: debs/com.opa334.crane_1.3.18-2_iphoneos-arm64e.deb
+Size: 614740
+MD5sum: b03f81033d895779a9b441c94efc47a5
+SHA1: 6457bc86d98288097263e6e3872cf6d17a6bd080
+SHA256: ef8e41577f358137198232d6d08de326e043b0dfa2cc2dc2309be30db6f8219b
+SHA512: 324697c6b5c62d92ab7a2ac6f12f268506e48acdc848de05912106dbb63e665fe5f24cd75c607dbc189108e91dc589c1e82a21364ce6d2b4834cffab8139d26f
+Description: Multiple containers for your applications!
+Name: Crane
+Author: opa334
 
 Package: com.opa334.libsandy
 Architecture: iphoneos-arm64e
