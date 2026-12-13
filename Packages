@@ -2466,6 +2466,26 @@ Description: 基于 Crane 开发，感谢作者 opa334 编译开发的优秀插�
 Name: Rain的容器
 Author: Rain
 
+Package: com.rain.rainmhz
+Architecture: iphoneos-arm64
+Version: 6.14.1-1
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 1320
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.opa334.altlist (>= 1.0.4)
+Filename: debs/com.rain.rainmhz_6.14.1-1_iphoneos-arm64.deb
+Size: 183964
+MD5sum: 9c68928e2cab4229298e2de640cf1884
+SHA1: 0e4b192db287d928a787a19fe8fb9731877dafd3
+SHA256: 936598e512411a685da8ec0d623fdbeda410c0aa68d2ace876088e4e28ddf4e5
+SHA512: 2a692b5442975bd19c5da0074b651f58ccfe6459601d76aa9642bf04e8d0e12a86a61732d2232a6e15f1fc92994f2a5d036fc6937ad6cafda49865d8ba93b7ef
+Description: Rain的CPU性能与稳帧控制插件
+ 通过IOKit控制Apple ARM DVFS，支持低发热、均衡、极限性能、智能与稳帧模式
+ 包含动态仪表盘、分级设置、场景预设、温控、性能监控与智能后台管控
+Tag: role::hacker, purpose::extension
+Name: Rain 的 Mhz（免授权）
+Author: Rain
+
 Package: com.repobvn.carbridge13-roothide
 Architecture: iphoneos-arm64e
 Version: 2.0.17K
