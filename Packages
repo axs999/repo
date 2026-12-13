@@ -1249,6 +1249,33 @@ Description: 内置离线版，在16系统隐根状态测试正常，其他系�
 Name: TrollOpen 无根（免授权）
 Author: 一刀
 
+Package: com.codex.ccplayer
+Architecture: iphoneos-arm64
+Version: 1.7.599
+Section: 实用工具
+Maintainer: 夜辰
+Installed-Size: 2048
+Depends: firmware (>= 14.0), ellekit | mobilesubstrate, preferenceloader
+Filename: debs/com.codex.ccplayer_1.7.599_iphoneos-arm64.deb
+Size: 4309704
+MD5sum: ae201843a235b5b4ba5ad93e0e6e6b11
+SHA1: 0ea46fb95c4cce2bd59184ab7fb9723605ef4b79
+SHA256: ca2c24ee0d96f07005fa135fa93e89ca744f85116f743c8cf389678a2e879069
+SHA512: b57a633d04db5c7b6237588dac62100a00d5abcddc099aca12186bc1f7d760a3f9f0cc1cb8f73d6b144f1008de9aa31df1e99d80bb869018386dbdb1fe9764f1
+Description: 加强控制中心 3x2 / 4x2 音乐播放器美化的插件，把系统控制中心的音乐模块换成自定义样式，支持封面遮罩、歌词与进度环。
+  【核心功能】
+  - 模块布局：自定义封面、标题、歌词、进度条的位置与尺寸，支持 3x2 与 4x2 两种规格
+  - 封面遮罩：内置 Canvas、CircleRadius、Default、DiscAlt2、Faded、HalfDisc、Radius、Rose 等多套遮罩，可导入自制素材
+  - 显示项开关：专辑图、歌词、进度条、专辑进度环、暂停/无后台时隐藏按钮、不放歌时显示按钮
+  - 触觉反馈、自动日志收集、外观自定义、背景与素材
+  - 配置管理：一键导出 / 导入配置，可回娘胎重造（重置为默认）
+  【使用说明】
+  - 设置路径：设置 → cc播放器设置
+  - 需配合 Apple Music / 正在播放的音乐使用，控制中心添加「音乐」模块后才会显示效果
+  - 本版为 1.7.599 无根版（arm64），支持 iOS 14.0 及以上
+Name: CC 播放器（免授权）
+Author: 夜辰
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.1.7
