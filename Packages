@@ -3512,6 +3512,75 @@ Description: WeChatOrbit
 Name: WeChatOrbit（免授权）
 Author: ylr
 
+Package: com.yourepo.axs.openmask
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: B-分屏插件
+Maintainer: charlie <qiaozhani000@163.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.yourepo.axs.openmask_0.0.1_iphoneos-arm64e.deb
+Size: 4956
+MD5sum: 4d8cf4ceb050349447fb4b15e2d69adb
+SHA1: 1caed920eab53a11f4065d2ae982eb8b51069fa5
+SHA256: a658e3d33e85b79c5add1dde7eecb92e7ac62218f0abbffbc2a46a29929cf70d
+SHA512: 9977ed85656cafd8755e50107127ad09c5a7f7436b9ff03c2d0589d50be44e77b5271718a33d6f02eae7dce4dcd464a9928f171702ac46ab17cabb11fd991411
+Description: 将启动 fv 浮窗的接口转发给 open 越狱版。以实现某些手势的联动。
+Name: OpenMask 适配鱿鱼手势
+Author: charlie <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.yourepo.axs.snapper
+Architecture: iphoneos-arm64e
+Version: 5.2.0-326
+Section: System (Axs-Tweaks)
+Maintainer: Axs <qiaozhini000@163.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.yourepo.axs.snapper_5.2.0-326_iphoneos-arm64e.deb
+Size: 175096
+MD5sum: 7d8114f65219c4a65e3546a512efcb41
+SHA1: 589e14ce1e27b3b8deb65ea965e28780a470b942
+SHA256: d854e0636d22bae9b2a155512db7cc6222741457e501c6e036e3634ab961cd91
+SHA512: ec95f2c74e0a9de9986d1a5758e943dd1b30b688f309efa3a55bafe65f26e210ee13e0f5174caf122366fa43fb7b328aba880c251a348695522f267d6dfc094e
+Description: Snapper3 功能扩展，目前包含：截图标记 + 长截图 + OCR识别 + 翻译 + AI互译 + AI问答 + Sileo长按翻译，修复了原snapper3主体插件第7个图标遮挡一半的bug；将菜单工具栏最后一个“关闭”图标进行固定，增加滑动视觉效果。
+Name: Snapper3 Expand
+Author: Axs <qiaozhini000@163.com>
+Icon: https://axs66.github.io/pro/icon/snapper.png
+
+Package: com.yourepo.ok95.4
+Architecture: iphoneos-arm64e
+Version: 7.0.5
+Section: Tweaks
+Maintainer: fuck vip <kk99588077@gmail.com>
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/com.yourepo.ok95.4_7.0.5_iphoneos-arm64e.deb
+Size: 352888
+MD5sum: 7569c16a030dc4eda8620c137fbcb712
+SHA1: eda1acc80e3bd233cf57655a6ac394da956cb987
+SHA256: 0f1934cbc9b57043c7d79ab7d6f214a38a21291c6f21d32139b446e73f7ad677
+SHA512: 02ab9895c95909858763b38c994a8f395fe0960dc6e2b4a74e475cdd802ea73e0aaef9db3315241423e4a0d960db92c5febf13f46600223acdd906c92521f98c
+Description: 破解软件会员合集，无需依赖，不会影响系统进程，部分失效！自己打包的合集，请勿反馈，谢谢理解。红字报错请根据日志移除相关的破解插件即可，此插件只破解软件，不会破解其它插件。
+Name: 去他妈的充值会员
+Author: fuck vip <kk99588077@gmail.com>
+
+Package: com.yzdmm.kkgameautologin
+Architecture: iphoneos-arm64e
+Version: 1.0.18
+Section: Tweaks
+Maintainer: yzdmm
+Filename: debs/com.yzdmm.kkgameautologin_1.0.18_iphoneos-arm64e.deb
+Size: 9760
+MD5sum: 3699d8f81469a57fa3c618ed44b9d805
+SHA1: c7eb888aa1144a992d9cbad184e42491d7546e8f
+SHA256: 3faba4bf2039cb3c7e4b6dfd85baabff4456a111c58da3572d7c3a641663ba60
+SHA512: 955c332bef4ace85e6fc1b1359eb2ed73691f5ab60de15192eac0a83170217c4eb89e08b11df3aba4d82046fcdfc833b7aab4dae0e59c4071453777b4a5db2df
+Description: 本插件仅适配Relaxin越狱， iOS系统版本16.6。多巴胺用户谨慎安装，不生效请卸载。感谢配合。
+ 游戏授权页免输账密自动登录（支持 netlify 代理中继站）
+Name: KKGameAutoLogin
+Author: yzdmm
+
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64e
 Version: 0.1.93b
