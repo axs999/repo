@@ -3902,6 +3902,41 @@ Author: Amy While <me@anamy.gay>
 Icon: https://getsileo.app/img/icon.png
 SileoDepiction: https://featuredpage.getsileo.app/depiction.json
 
+Package: plutil
+Architecture: iphoneos-arm64e
+Version: 0.2.2+2
+Section: System
+Maintainer: roothide <roothideDev@twitter>
+Installed-Size: 124
+Provides: com.bingner.plutil (= 0.2.2+2)
+Depends: roothide (>= 0.0.9), libiosexec1 (>= 1.3.1-2)
+Conflicts: com.ericasadun.utilities, com.bingner.plutil
+Filename: debs/plutil_0.2.2_2_iphoneos-arm64e.deb
+Size: 36034
+MD5sum: 29b14c28f831a7bb7437f8073e859d6e
+SHA1: 97a785b450605265a5071bd395da27a2aeeb27db
+SHA256: 8d3ef8261e260dfa4f55ca4a426dfe4d84d30af9b8d3714dae43ad3e6f7db2af
+SHA512: 5ed0701891b2ae357658b7750e068ff4c90abdaa842e0f0f7b39e58d3bcd240eda7fadba07a73ff3f4e787045b8761adf02e588817972de2fb3914a0b2346784
+Description: Utility for creating and editing Apple property list files.
+Author: Samuel Bingner
+
+Package: preferenceloader
+Architecture: iphoneos-arm64e
+Version: 2.2.8
+Section: System
+Maintainer: ProcursusTeam <support@procurs.us>
+Installed-Size: 340
+Depends: mobilesubstrate
+Filename: debs/preferenceloader_2.2.8_iphoneos-arm64e.deb
+Size: 39088
+MD5sum: 5cf84a7d1af03a7323389699d667245e
+SHA1: cc23eaa0656c8b6d22e888bccee5921ebbcc76ab
+SHA256: 6b8976fdfcd0401b0bab1a35a7257f6eb9aee37585169f631c3fe6877d033dd3
+SHA512: 550c42cea419eaa0e57d897c41ccfe2ebffca49ec8782e0dbcfe2058e8256c2dc6d762522f77b60a696306dfd0383f42b089ef1f32e6493e859ce1c84f59f9bf
+Description: load preferences in style
+Author: Dhinak G <dhinak@dhinak.net>
+Name: PreferenceLoader
+
 Package: xyz.cypwn.remotecompanion
 Architecture: iphoneos-arm64e
 Version: 8.0.11
