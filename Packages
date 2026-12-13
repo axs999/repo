@@ -2135,6 +2135,25 @@ Description: Stheno分屏正式版（关闭诊断文件日志） 下拉分屏点
 Name: Stheno奥利奥分屏
 Author: Crassna
 
+Package: com.opa334.altlist
+Architecture: iphoneos-arm64e
+Version: 1.0.11
+Section: System
+Maintainer: opa334
+Installed-Size: 340
+Depends: firmware (>= 7.0)
+Filename: debs/com.opa334.altlist_1.0.11_iphoneos-arm64e.deb
+Size: 59306
+MD5sum: 52ea5b5e3edb6c30397dd486ec7c0511
+SHA1: 7344224b00c2a9fa446d9d8b71a146b064e06413
+SHA256: 826732cebdd2ed3ed5d20e901c20894754efb000a191a890c5444b8c8f733757
+SHA512: fd9bd623c9005bf469ac399706d162316b9742c19b52adf9b1d3e14c7e2b665bca8784e8829636a4b47a00826e663ec3ce88270cbbfb89462dbd9aacbadf03fa
+Description: A modern AppList alternative
+Tag: role::developer
+Name: AltList
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
+Author: opa334
+
 Package: com.qimiao.WCRefine
 Architecture: iphoneos-arm64
 Version: 2.1-5beta1
