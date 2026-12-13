@@ -2275,6 +2275,23 @@ Description: 解除温控，一切从简即可。
 Name: insulation
 Author: be-huge & doimty
 
+Package: com.rain.dock
+Architecture: iphoneos-arm64
+Version: 3.6.2-1
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 732
+Depends: preferenceloader
+Filename: debs/com.rain.dock_3.6.2-1_iphoneos-arm64.deb
+Size: 140182
+MD5sum: a210c48270c6a8852efb1c1a174a38d8
+SHA1: cb3430d6067bd3280142ea003ad184cc42ba7db4
+SHA256: 17b35d6136e02c957788eae1f0d3746aef9da360df536d3cbd29d10159786b3b
+SHA512: f971a6b2bfff2eb0d152a9c123aad5850538e85166112d9afe9bd75df0e5b094ccc3815abd32378bfd094d371557297eb9c52170b2052befa0fe75407d073be5
+Description: Rain的Dock栏更美观/毛玻璃/发光边框/壁纸联动/电池条/快捷启动/手势操作/霓虹文字/矩阵雨/彩虹边框/生态缸
+Name: Rain 的 Dock（免授权）
+Author: Rain
+
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
 Version: 1.0-1
