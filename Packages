@@ -1,3 +1,132 @@
+Package: com.shadow.h5ggapp.rootless
+Architecture: iphoneos-arm64
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GG-Rootless.deb
+Size: 2069296
+MD5sum: 2181ca832e6aef65f177b0b2765f8390
+SHA1: b2278c8acfdc096c52d95d7d02db1fdaadec4977
+SHA256: 0fce7f66cacd87ac0daa9941923ba833c855a15bfb2e3b54ee96f43296d63306
+SHA512: 3e96bf119dbed589c203de43d34edded4934782890c9affd16e42055b59360bc95033df52ca197c97bd6a84a6394efa8b289bd6da29c879801e983cb9a320bf6
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(iOS15)-Rootless
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.shadow.h5ggapp
+Architecture: iphoneos-arm
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: Shadow-
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GG79.deb
+Size: 1764636
+MD5sum: b06a04b2301a2ddd2865d1c7ded30f27
+SHA1: 702e1d5dde7db8f700c73cdba3acffe0dec8950a
+SHA256: f7d6500deb185f9adba2e2ed2df5c92b0bdfffe622ca40d1a6081a56cbcb9ab5
+SHA512: f6e40ceb766de674387d39314d0468a1481e09395c377a8f441bf2125aca66b25efef885e118b5cd6c390d9f866832c5f5f3c0c2e0c3ec3caaf7781aed753f82
+Description: H5GG跨进程悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版) Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版
+Author: tuancc
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.summit.h5ggapp
+Architecture: iphoneos-arm
+Version: 0
+Section: Utilities
+Maintainer: Summit
+Installed-Size: 784
+Depends: mobilesubstrate
+Filename: debs/H5GG79Random.deb
+Size: 1780400
+MD5sum: 36929771b1578642e5d7d5a7fede0117
+SHA1: 53a4bace6b0a280143b2ceaf8ba8bd8f768ca858
+SHA256: 9d427f5f1118e62e917149950ccd6a6548cc3272677febe801e717c4f1c7a477
+SHA512: 1098dd45071637893c43b1cf8fb402c5987d50faf42ecba2663622a7f2af1b1026affc2e6627a9fe20fd974a78dae768edccac95b7e5a79de818b519547f3f06
+Description: H5GG跨进程悬浮版(随机化) By DBTEC Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(随机化)
+Icon: https://mlgm66.github.io/icon/h5gg.png
+Author: Summit
+
+Package: com.summit.h5ggapp.roothide.compat
+Architecture: iphoneos-arm64e
+Version: 7.9.1
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Depends: firmware (>= 5.0), mobilesubstrate, rootless-compat
+Conflicts:
+Replaces:
+Filename: debs/H5GG79RootHide_compat.deb
+Size: 2104480
+MD5sum: 19bd2a5f67482cbb12f04ec55f765b09
+SHA1: d061585e15aa04873c22b555550df90053274c0e
+SHA256: df52b64aca183c08a576971d5b3ea7ab7f3c41c81c359638a347de117911b192
+SHA512: 09a6bdaf1ae68505aad19abeb88fe46eeac76a4db430e87c457bb937cdae20f785f5e6e725ece89a47ab8b8134b4806f1e9eb5b4050492d8ee3ee46cb5d6256c
+Description: H5GG跨进程iOS15+悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG悬浮版(RootHide全版本)
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.summit.h5ggapp.rootless
+Architecture: iphoneos-arm64
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Installed-Size: 800
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GGRandom-Rootless.deb
+Size: 2078168
+MD5sum: 6adbdcc56048891e3ee4948d2d1d3516
+SHA1: bd394d2fba142bc7c322f88ff3579aec11c41345
+SHA256: 4b632e11be8fe4e5a628cf6d91a457b3a3da1673f76efd77bbc9c2d8ae74fe33
+SHA512: 2a7845f11aacc323e431e8d29ac43bc2a5d45b92522a0c2850a5fa56121868958ff7635c7d54e107b727b1144df3aa5ccbeb757cc9c57ad2f6320dca1bb32960
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG随机化跨进程悬浮版(iOS15)-Rootless
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.summit.h5ggapp15
+Architecture: iphoneos-arm
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: Summit
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GGv7.9(iOS15).deb
+Size: 1784308
+MD5sum: 05995bfcf7fe77d37cc2eb9c7e8866b6
+SHA1: eb5f58b7330ebe27e63703f483535fda550f97ff
+SHA256: 437315f62cf6e85abe9b94a66a9f93af83eae2efa931321e59508564588afac0
+SHA512: 0a7361ef6811712a47f96b6ff034504d63db7d6ef6197067f466f64e12bce2e1714b804fbb4a7e2ff722fb509c9ed5c7e9eac8cee52d1e4b13b8edbc7a24b680
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版)如打开app闪退请使用Xina越狱工具修复dylib功能 Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(iOS15)
+Author: Summit
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
 Package: com.rain.120hzstable
 Architecture: iphoneos-arm64
 Version: 1.3.0
@@ -2455,6 +2584,60 @@ Name: Fila
 Icon: https://mlgm66.github.io/icon/fila.png
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
+Package: com.mlgm.filzapatch
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 178
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-4)
+Conflicts: roothide.patches.filza
+Filename: debs/com.mlgm.filzapatch_1.1.3_iphoneos-arm64e.deb
+Size: 10810
+MD5sum: dca08931ced03f5f38caecd28359bf58
+SHA1: 2620ea5b61d128a31d30b0b4b98e338d24ca5c83
+SHA256: 5300df2e4cc6865aed96996931c365ec118bb6348238ebbd9c824032dd02d7ab
+SHA512: 07a8a203b06b42ca343e80f0778f4d567a4f0fb27d2db65cb69dc36ca3023b19c290a8670555f855fe9740577f71bc1a5f91dfdc8b930498111bfbf7ddfaa186
+Description: 适用于 Filza 5.0.1-4，增加常用随机化路径收藏、调整 Documents 路径，并注册 filza:// 跳转。
+Name: Filza Patch
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+
+Package: com.mlgm.filzapatch
+Architecture: iphoneos-arm64e
+Version: 1.1.4
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 178
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (= 5.0.1-6)
+Conflicts: roothide.patches.filza
+Filename: debs/com.mlgm.filzapatch_1.1.4_iphoneos-arm64e.deb
+Size: 10820
+MD5sum: 02ee26bb1df6e903dbcb6c3030576633
+SHA1: b1f97dd231b8bd54dbd32a38660bf1e3244b5c82
+SHA256: cfa1041d754497c956269f51152335efef5f8dca057860addbc8e1fe3043d651
+SHA512: 9c309214f5cebeddad28738d8d1838e722ab6d7dc69baed365ecf3c836b83ac2e97d57fef53f222ab89ece47f113be9f10f0faf46ad8dbfc24f0b56c4c8a2b8f
+Description: 适用于 Filza 5.0.1-6，增加常用随机化路径收藏、调整 Documents 路径，并注册 filza:// 跳转。
+Name: Filza Patch
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+
+Package: com.mlgm.filzapatch
+Architecture: iphoneos-arm64e
+Version: 1.1.5
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 143
+Depends: firmware (>= 15.0), mobilesubstrate, uikittools, com.tigisoftware.filza64bit (>> 5.0.1-5)
+Conflicts: roothide.patches.filza
+Filename: debs/com.mlgm.filzapatch_1.1.5_iphoneos-arm64e.deb
+Size: 10886
+MD5sum: 00b0280175955d4cd6b4c47f8e925675
+SHA1: 40e99e09da29464872f31e32932a5a6bf98beb7b
+SHA256: 14b7a854bb38d812e71ef80c0471ce4ef54be2519f70313dfed0697d1c01f7b6
+SHA512: b3d99bac8f32c00bcfae851ae7656dd9fd5d702111d36de202c0cde1263395fffe011131a9d8d651190ba56e8d8ecfaf1901fcf70527b54b2073e7938cc2bbc6
+Description: 为 RootHide 版 Filza 增加常用随机路径收藏，将原生 Applications 和 Documents 指向越狱根，并注册 filza:// 跳转。
+Name: Filza Patch
+Icon: https://mlgm66.github.io/icon/FilzaPatch.png
+
 Package: com.mlgm.idata
 Architecture: iphoneos-arm64
 Version: 1.3.7
@@ -2468,6 +2651,42 @@ MD5sum: cd37002bb364477612132a4b9d3344f6
 SHA1: dd546b4799ad21d416e24d7137be99f742cef065
 SHA256: 867b7eff00239cb52f4c99f6d9971107310fb99afbb17aaab295718c4363eb94
 SHA512: f3f07b1fb51d504cafb872cfd74ce1bf6afe0cc61a435a8065d8fb0a762c3f07df4515bac5932200df9625d5e6eb8249dc9c4be71f5a5693310ca1a0c0467991
+Description: 应用、插件数据管理工具，一键备份/恢复
+Name: iData
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/idata.png
+
+Package: com.mlgm.idata
+Architecture: iphoneos-arm64
+Version: 1.3.8
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 8096
+Depends: firmware (>= 15.0), apt, dpkg
+Filename: debs/com.mlgm.idata_1.3.8_iphoneos-arm64.deb
+Size: 2487010
+MD5sum: b4f7cfb94c88f01f5353b5945205162e
+SHA1: c8766b1746f3f309b9dffa7ec13c886368ad10e8
+SHA256: f7476ff592358fde0404e0dbc5c120b180ade7663ea8ae145367afb30fc99e65
+SHA512: c8113cc3bf10b07a674dfa6c5e22b2a58dec77812c80b2c03a378a231f8fffee69f2b1d48ffabfc9c4a282a1319153dff5fbd38b74d2233e454235ac131d7d91
+Description: 应用、插件数据管理工具，一键备份/恢复
+Name: iData
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/idata.png
+
+Package: com.mlgm.idata
+Architecture: iphoneos-arm64e
+Version: 1.3.8
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 8096
+Depends: firmware (>= 15.0), apt, dpkg, roothide
+Filename: debs/com.mlgm.idata_1.3.8_iphoneos-arm64e.deb
+Size: 2486740
+MD5sum: 67f559df3d44a97321c0ab062ee4e574
+SHA1: a759266e049b3ee8c329ff4d0d7b9982d74f2b10
+SHA256: 7a83a13de253f9c6671b3c36379242b7f1a1db93428ff6d40976917ba3764500
+SHA512: 3657be0647ed99fb7048de99fe936a746f85a070cc98d7992b6228bcb5b9bea228e0d6eada4c568ba089cc799c99ed4003620b1270c98e88fa9c6ecaab8c7736
 Description: 应用、插件数据管理工具，一键备份/恢复
 Name: iData
 Author: mlgm
@@ -2491,6 +2710,42 @@ Name: iLog
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/ilog.png
 
+Package: com.mlgm.ilog
+Architecture: iphoneos-arm64
+Version: 1.3.2
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Filename: debs/com.mlgm.ilog_1.3.2_iphoneos-arm64.deb
+Size: 1540330
+MD5sum: 08f6c674968925f165b168b654a8c83c
+SHA1: d56905f97fd0f3d4cd5aa4bc8b00f2ebbf5c2b2d
+SHA256: 6841e507b129692dbcf1f4b18c37ad879c2cdf9763da018050c72c42157a6205
+SHA512: aec9b1d1426a363bb57eeb9f3e0a2b49c6a57314b2d15935093dd9fdebe042069a542e29b2b9b835d26b60c37aa435ae871b223c833bbfc5bce331b392d54075
+Description: 查看、预览、分享和清理 iOS 日志
+Name: iLog
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+
+Package: com.mlgm.ilog
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Section: Applications
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Filename: debs/com.mlgm.ilog_1.3.2_iphoneos-arm64e.deb
+Size: 1540304
+MD5sum: 0abc672415b0d7c0e882684ac26ddcec
+SHA1: b8497f4fbd0266829d271b2f5c550cef6d96331d
+SHA256: b90a7b5570720dd03a7aeb10fbfb2528b83836298022b5e5ede25d3de3fc08b7
+SHA512: cb6b1dfbbd4de688c224e1499bf7eb529a449f1eea9512ec59d9751621e276bc9ff2cd1759cefea2991ad9c7409f3387b9c9bff28a625d130897c4cd719d9cc5
+Description: 查看、预览、分享和清理 iOS 日志
+Name: iLog
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+
 Package: com.mlgm.isgkb
 Architecture: iphoneos-arm64
 Version: 1.1.1
@@ -2508,6 +2763,42 @@ Description: 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板�
 Name: iSgkb
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/isgkb.png
+
+Package: com.mlgm.isgkb
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 448
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.mlgm.isgkb_1.1.1_iphoneos-arm64e.deb
+Size: 39458
+MD5sum: f18f786de572348b4924cf4ab38e268a
+SHA1: e181b3f49f4d93116cc3f8ec9110ba38f1e3486d
+SHA256: 797fa218f7c113466c2853bbb81c75d04c2eea00ade85b1bb6b09710128677ef
+SHA512: d3ebc901dd30d21a35b3756a2cb10936f611cd6630ae7d1eb4ab351c4a8cd7733f3e688971a56bcd605ff53d84536f0a5e5a9d80c296e906fb34ce1cbe73502f
+Description: 更换搜狗输入法 Logo，自定义动作快捷呼出剪贴板。
+Name: iSgkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/isgkb.png
+
+Package: com.mlgm.iwxkb
+Architecture: iphoneos-arm64
+Version: 1.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 424
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.mlgm.iwxkb_1.1.1_iphoneos-arm64.deb
+Size: 44608
+MD5sum: b080fc0557a3f4c211d9a73c86600db7
+SHA1: 847b43a741f99be62147dc53e08d3ca1ad7042a7
+SHA256: cb979301991f8ce3bc18425be72bc35d13d5f0196e2886931d28e2c3b8d0480a
+SHA512: fbf64ee6015775ea4dd7b777fafae95289cbdac67002b1d742bd52dcf04a335699d396c36236b6e25f9650ac0de95f0acd6a8cefdbe8d7f44072f7f5e7d83405
+Description: 更换微信输入法 Logo，自定义动作快捷呼出剪贴板。
+Name: iWxkb
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/iwxkb.png
 
 Package: com.mlgm.iwxkb
 Architecture: iphoneos-arm64e
@@ -2527,6 +2818,105 @@ Name: iWxkb
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/iwxkb.png
 
+Package: com.mlgm.kayoko
+Architecture: iphoneos-arm
+Version: 5.1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 3896
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/com.mlgm.kayoko_5.1.2_iphoneos-arm.deb
+Size: 824944
+MD5sum: 92700f371e75e1ea93b62a860493be7d
+SHA1: 188f2e4e16dc5171c33c5a041feba314cb785217
+SHA256: d85b725af14fcb5cb10c4e0d5e54c0edbc69ddd275289601037a076db5cc2d13
+SHA512: 606226f4305f57269f735381c881940fa98909988e7460cdd669676a609630446126930d812ab57683bee1fd36be3ae1912eecfd43abdcdf27f61dfdb22325fc
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Name: Kayoko
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
+
+Package: com.mlgm.kayoko
+Architecture: iphoneos-arm64
+Version: 5.1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 3896
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/com.mlgm.kayoko_5.1.2_iphoneos-arm64.deb
+Size: 825832
+MD5sum: cf315d4ed0db39d6806671a1b34dc6bb
+SHA1: 6208f22b280eaded3be3ed4bee35973daf783131
+SHA256: ff3fc976201f1a066bae6e9d7bacdcf3ffb0c41a09194dae755adf3a76c07141
+SHA512: 01a147dd0cc25b8335aacdeda3b52d060eca382d6eb60492c084bad9f79aa944d5c937222de7f5499a115f84f1999b666d1e76bd8637a63bc74f696151742778
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Name: Kayoko
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
+
+Package: com.mlgm.kayoko
+Architecture: iphoneos-arm64e
+Version: 5.1.2
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 3864
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/com.mlgm.kayoko_5.1.2_iphoneos-arm64e.deb
+Size: 814484
+MD5sum: 98f9e8edbb12d1762fd0c7bc668c3dfa
+SHA1: cec09ed1b850c14a9ee98d66b044f2fde697ef37
+SHA256: 187999be953b45d25fc610e3df8114f51f6d8abb2caa2cb8d2d5fe582f396051
+SHA512: 1563b4456d700d40ba00ee8d58968e19fa6e4dda1159c6f7f6d69ca4c8f8401f00cbeef222e673d3f8b3a185d8c13fb5a542f61a8b7d03f0b717765e4fac9b86
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Name: Kayoko
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
+
+Package: com.mlgm.mobileuse
+Architecture: iphoneos-arm64
+Version: 1.0.8
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4552
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: debs/com.mlgm.mobileuse_1.0.8_iphoneos-arm64.deb
+Size: 1394342
+MD5sum: 76361721f468a1eecfc2079a467c2a12
+SHA1: 25a560fda68d7c345176520d538628765acc83a7
+SHA256: 91e1753a9aa20675bfd1abf9459b1f70a9f002729c57632b4a8e245196a5127d
+SHA512: 3e328998c6db82e2704ced970c96edc14cb046643d9a3c3dda677ab47d8960442f64ec871cec4498c9b5a94574d8ffa4ba35594475583caa0e7bf6ffc136873f
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Name: Mobile Use
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+
+Package: com.mlgm.mobileuse
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 4536
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: debs/com.mlgm.mobileuse_1.0.8_iphoneos-arm64e.deb
+Size: 1392376
+MD5sum: 87af477825003ae7f723e78721e37c12
+SHA1: 9e15bfcfd9d534ccbbf0fe5f11c0b7929e7d4407
+SHA256: 3240b1c725b48ae8db4dc7b04c3e789e92ea6a3587d39129d1b4cecb2b2ebff7
+SHA512: c86a58a64897ef065afed612aeed89fdf897c2209f22f4d6fe0b6236caeb7d32f4db5aee16abcd122dd1a1b7ab38d48dda7148922aa9deff0a28426012d6b2d8
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Name: Mobile Use
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+
 Package: com.mlgm.prefnest
 Architecture: iphoneos-arm64
 Version: 1.2.3
@@ -2540,6 +2930,24 @@ MD5sum: 5422aa416b3300203e00a22b8cf78bfc
 SHA1: 5b8b24e67d38aaff361812c61f686287cb5bacaa
 SHA256: f0f768d3957d5db9ce9a7efbe15d7c5dde88e922124f3223eea7025e902ec91c
 SHA512: f0d98a1db20974d49ee5a079498810a8b9f79bcedabbe15f43f35ba503684e53e28ebb3818bc28671423af13be0d5907e778187182c892944fa02dc60ab5cd69
+Description: 整理设置首页，集中收纳越狱插件。
+Name: PrefNest
+Icon: https://mlgm66.github.io/icon/prefnest.png
+Author: mlgm
+
+Package: com.mlgm.prefnest
+Architecture: iphoneos-arm64e
+Version: 1.2.3
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 888
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
+Filename: debs/com.mlgm.prefnest_1.2.3_iphoneos-arm64e.deb
+Size: 171396
+MD5sum: d711334ad1f194e13145aaf715be91fa
+SHA1: 429ec9df7d731dc2902b6908ba1a7b33f37e1eec
+SHA256: 64777b016faab23e5876ff06b8489a00e684c233a0234d9c88108f1687c043bc
+SHA512: c77ea2d170580dfda942a72cfe118c1f861007c0e5da6ae571b35a78aba9cbee2a0fb161f534da328bd85186378225ae745fe06374e808d32ccc827a02e41f45
 Description: 整理设置首页，集中收纳越狱插件。
 Name: PrefNest
 Icon: https://mlgm66.github.io/icon/prefnest.png
@@ -2567,6 +2975,52 @@ dev: mlgm
 Icon: https://mlgm66.github.io/icon/pullover.png
 SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
 
+Package: com.mlgm.pulloverx
+Architecture: iphoneos-arm64
+Version: 2.0
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1924
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: debs/com.mlgm.pulloverx_2.0_iphoneos-arm64.deb
+Size: 583644
+MD5sum: f0ed0624ea8a2f570da9a3694bec99d4
+SHA1: 90de4c75eae1389984028984ad73356a229e5ef0
+SHA256: 0bf939522e4ab47a05cc876f1e2e2b0d8df5a2ba4fd0b5ea402be6ec98f02e9e
+SHA512: f7eb295257892c3d819f375c5c6637ea16f6a7d3e5c55ab23e010d69750015227744b85c2e786b0ae159379a246637edee00076760aaf4cb80801ec4fdb78403
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: mlgm
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.0
+Priority: optional
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1904
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: debs/com.mlgm.pulloverx_2.0_iphoneos-arm64e.deb
+Size: 579980
+MD5sum: 2306f30ef66e851ff03c001efcbdb72e
+SHA1: 47ca34433cbf680982e9fef8400693761585cb51
+SHA256: 5f99192c6380edd0d5eccfb6bf57a754f57bb8f4599f6b4cd905e773dac07054
+SHA512: 2d6ae6dadeef50215db9222bafa116a5c036d34b48e581e969b13b350d6b5014f04978946a62b7d3511cf21ac8ec548c69b86739f2335dd67d5c308c7f8681c3
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: mlgm
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
 Package: com.mlgm.taploom
 Architecture: iphoneos-arm64
 Version: 1.1.8
@@ -2584,6 +3038,42 @@ Description: 触摸轨迹可视化
 Name: Taploom
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
+Architecture: iphoneos-arm64e
+Version: 1.1.8
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1124
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.mlgm.taploom_1.1.8_iphoneos-arm64e.deb
+Size: 184652
+MD5sum: 13a0b873c634a9e63ff68a2b80935782
+SHA1: 5241fdd83f0f8088f6cca8adfcb22daf549a35ed
+SHA256: 90e630e4bca47c908f62af68738fbaa8e0d1a08d881e188e98fe423cd64b2df6
+SHA512: 98489140da7255ce9bf051334780955848ae5661ba340d64fc953ed23d594a8e8f4f90184e138d40909442251678fc928f5442641f8a7b814cadeb28120e92d1
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.watchfix
+Architecture: iphoneos-arm64
+Version: 2.1.1
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 5432
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.mlgm.watchfix_2.1.1_iphoneos-arm64.deb
+Size: 840122
+MD5sum: 9e59606bc66be8c1a1f932f4cc73371e
+SHA1: 3825af1479a526d73959ff2f7fd148fa870de92b
+SHA256: 32e2257729cf2cbf9a14582886eb6c02db92bb6bf0d1a9e8feb36dbb0b51dfa6
+SHA512: ed1ce309a7c63791bcd97ed4305dc08e2a16ab6f6317bd7aff2144650e84491717000160f07459793a3a51cc5aac69df0ed945b088193558546f16b92d0f52f4
+Description: 解决 Apple Watch 连接问题
+Name: WatchFix
+Author: 577FKJ
+Icon: https://mlgm66.github.io/icon/watchfix.png
 
 Package: com.mlgm.watchfix
 Architecture: iphoneos-arm64e
@@ -3832,6 +4322,25 @@ Name: LinearityCurve Crack
 
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
+Version: 5.0.1-4
+Section: Utilities
+Maintainer: TIGI Software
+Installed-Size: 32452
+Depends: firmware (>= 15.0)
+Recommends: zip, tar
+Conflicts: com.tigisoftware.filza, com.tigisoftware.filza39
+Filename: debs/com.tigisoftware.filza64bit_5.0.1-4_iphoneos-arm64e.deb
+Size: 12403684
+MD5sum: 04ffba4f80fc367442c3a3ab842fa848
+SHA1: 44aeb5244f2c4cb99e8f1fbb3d4ad230371c288d
+SHA256: fce1bdcef31a121594158ceb169614a0b37a8b98747b32f238f68460ef2d3e60
+SHA512: 2e0759e82f3cb61efbe050d6613fd0a0da1f4bd093ab02f11982d3a7460dd6d3ed1ac7d92dd1ecce61db62ed370a3c012ad0bce54aaf6435982b75192be76c91
+Description: File Manager for iPhone, iPad, iPod Touch. Supports iOS 15+. This version only supports 64-bit devices
+Name: Filza File Manager 64-bit
+Author: TIGI Software
+
+Package: com.tigisoftware.filza64bit
+Architecture: iphoneos-arm64e
 Version: 5.0.1-6
 Section: Utilities
 Maintainer: TIGI Software
@@ -4973,6 +5482,38 @@ Description: GNU awk, a pattern scanning and processing language
  Weinberger, with the additional features defined in the System V Release
  4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
  extensions, and some GNU-specific extensions.
+
+Package: com.shadow.h5gg.plugin.hideview
+Architecture: iphoneos-arm64
+Version: 1
+Section: Tweaks
+Maintainer: Shadow-
+Depends: mobilesubstrate
+Filename: debs/hideview-rootless.deb
+Size: 6492
+MD5sum: fb3924fa120d79284074f82fdeb2c492
+SHA1: 8a01ad39d36595714ef52d93dbf5cfd8842e6968
+SHA256: 90067a31a600d3788aed16ade613fc9dd79a62f97989b4743b62a6db098f7dda
+SHA512: 1cac21345ff235267c82b85494458a64af36ccd08296ce7014bf13b71a0ec1f6163539667dd8076de46aa41f30d5955a2319fec957fbbea612270986d892afbd
+Description: H5GG过直播
+Name: H5GG过直播插件
+Author: Shadow-
+
+Package: com.shadow.h5gg.plugin.hideview
+Architecture: iphoneos-arm
+Version: 1
+Section: Tweaks
+Maintainer: Shadow-
+Depends: mobilesubstrate
+Filename: debs/hideview.deb
+Size: 6520
+MD5sum: 97a33ac6702e2ed9b31d80877ffdc396
+SHA1: bc4cba7dd0761051cf6d0321f22d786abde6e14d
+SHA256: e59ae626c5577ba4abfde80f7d93efc5215ab5a1a6b3c922e318431f6c787f5c
+SHA512: 3bf2323dd078fb8d7334a0b7136c3d6e62db0eb96906c0bec700d01cac44cc6bd4238d3126136de2e7cfdf5ced6c876f5a62073a9bc082ec3271ddfce81ec8f2
+Description: H5GG过直播
+Name: H5GG过直播插件
+Author: Shadow-
 
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
