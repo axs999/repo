@@ -3070,6 +3070,25 @@ Description: 58微信液态玻璃（免授权）。微信界面液态玻璃风�
 Name: 58微信液态玻璃（免授权）
 Author: TLzypjy
 
+Package: com.wkk.aemulo
+Architecture: iphoneos-arm64e
+Version: 1.2.5
+Section: 应用程序
+Maintainer: Amy While <support@anamy.gay>
+Installed-Size: 2224
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Filename: debs/com.wkk.aemulo_1.2.5_iphoneos-arm64e.deb
+Size: 630160
+MD5sum: 2840c014e2a328ce45eecd44a059100e
+SHA1: abdae64381450ec5bd5c2891ed64e4521b3e829c
+SHA256: e69aa97b053a21e0e37dc91694b5ece476f5ad0af0c05a1414d63991d46b475e
+SHA512: e168cd3e085b8352b5d9aebf89b292902cd45f35cc361fea343782beab032596a3ebe11ca5cff4527453c778fe91d4872230753e96c99f97bace541264dce028
+Description: NFC付费App纯净砸壳。
+Name: Aemulo NFC模拟
+Author: Amy While <support@anamy.gay>
+Icon: https://s1.imagehub.cc/images/2026/01/04/7c96709445ff5c46b3eec04f7863b889.png
+
 Package: com.wkk.copylogx
 Architecture: iphoneos-arm64
 Version: 1.1-9
@@ -3216,6 +3235,33 @@ Name: KeyboardX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.keyboardx
+Architecture: iphoneos-arm64e
+Version: 1.2-2end
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 568
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.wkk.keyboardx_1.2-2end_iphoneos-arm64e.deb
+Size: 75354
+MD5sum: 4c5ee5467665d6a9d13d76856748cf06
+SHA1: 90892cd8c0b6b74574245295040a58d90d21d691
+SHA256: 2205d0b35aa6255aa49dbb3b4d301022fb553ec910eeab4fd63893e1c67426b7
+SHA512: f9527e748a3c0a5a08275d5e4fc646c880c78d40d51a16d57753585696518f3c5555195ad217055b9b517d9ddeb85f718efe46b9da49a684923a17643e38c371
+Description: 键盘外观与手感自定义插件，覆盖系统输入法与微信、搜狗、百度、讯飞、豆包等第三方输入法。
+  【原生输入法】键帽放大数值、系统键盘圆角、下滑关闭键盘、敲击震动反馈、隐藏敲击阴影与候选词高亮、隐藏竖线/倒三角、隐藏九宫格分割线、修复 SwipeExtenderX 闪退
+  【候选词渐变】可分别设置起始与末尾颜色，原生输入法、微信、搜狗/百度/讯飞/豆包输入法各自独立
+  【微信输入法】微信键盘圆角、隐藏候选词高亮、隐藏微信输入法 logo
+  【全输入法通用】丝滑光标、隐藏地球与听写键、全输入法外部圆角、降低键盘底部高度（0～100）、自定义键盘背景颜色（浅色/深色分别设置）
+  数值填 0 表示关闭该项；已弹出的键盘可能需要收起后重新呼出才生效
+  【使用说明】
+  - 设置路径：设置 → KeyboardX
+  - 本版 1.2-2end 为隐根版（arm64e）
+Name: KeyboardX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.keyboardx.json
+
 Package: com.wkk.onestepx
 Architecture: iphoneos-arm64e
 Version: 1.1-0
@@ -3231,6 +3277,24 @@ SHA256: eebc660432e9af8a7e62ee520569387eefd1edd4ac248102449ea0ce14e3a338
 SHA512: f4f46b7baf83d4446922ace5ad8e848a0cdb485a74a334fa2f05a11710754859193f008166909945e52cb43ca1043ba9d26a9f4918df7f3f8dc97d87cb000883
 Description: 为 iPhone 操作按钮、锁屏按钮、桌面、底部与状态栏提供独立动作。
 Name: OneStepX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+
+Package: com.wkk.sileosourcesearch
+Architecture: iphoneos-arm64e
+Version: 1.0-2
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 108
+Depends: org.coolstar.sileo
+Filename: debs/com.wkk.sileosourcesearch_1.0-2_iphoneos-arm64e.deb
+Size: 17600
+MD5sum: ab16385e174ac8582d8ec35ee20f300c
+SHA1: c654c4ee5ae11a26ea5e8c4602645e1ddf4ceedb
+SHA256: c7f553d10e98a7a52f23c2cf8d307ba0c322708d31fd2c41ef437e28102c9c2d
+SHA512: 5f362ff73bfeac215099ddfe6f31221525b21b908b18bb55f4189f9b4ef243e2a4aaf77df77902d4c4833cc40edd69df897797d9bd233ecb77e3d31b58f6a824
+Description: 为 Sileo 软件源页面增加源名称和网址模糊搜索，点击搜索结果可直接进入对应软件源；同时在软件源左滑菜单中增加置顶和取消置顶，按置顶先后顺序排列，最多可置顶 5 个软件源。
+Name: Sileo 源搜索
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
