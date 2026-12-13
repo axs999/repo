@@ -1799,6 +1799,32 @@ Name: CopylogX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.copylogx
+Architecture: iphoneos-arm64e
+Version: 1.2-3
+Section: Tweaks
+Maintainer: wkk
+Installed-Size: 1732
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Filename: debs/com.wkk.copylogx_1.2-3_iphoneos-arm64e.deb
+Size: 261416
+MD5sum: d3f2c1fde62593c26f809da4bc472678
+SHA1: b68f0dbd2446c5460753d3ac737f9c76be5a556d
+SHA256: ecbe2e9b470a7f7c4f2d064d283cf556666dc43a99757ddb12b13811fedc4c45
+SHA512: 31614e3952231a5f1a68ae5a8a181e86756c36632a72ba81b8100b7e7fc3620025663c2a2d625c1304032c8058434b3f0bab414303f81d0ed101b34bc85d54fe
+Description: 剪贴板与复制历史面板插件，从屏幕边缘上滑呼出记录面板，把复制过的文本、图片、文件集中存放并分类收藏。
+  【记录面板】记录条数上限、备注方式与显示、收藏夹与收藏/分类排序，默认页面与精细化页面可分别指定
+  【面板外观】竖屏/横屏高度、左右间距、圆角、阴影、毛玻璃强度、分类按钮间距，以及最小上滑距离/速度、最大横向偏移
+  【复制反馈】复制成功的提示音与震动，面板呼出震动
+  【内容保存】保存文本、图像、文件，支持文件重命名、文件发送时显示原名，显示小黄点提示
+  【使用说明】
+  - 设置路径：设置 → CopylogX
+  - 本版 1.2-3 为隐根版（arm64e），支持 iOS 15.0 至 17.x
+Name: CopylogX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.wkk.copylogx.json
+
 Package: com.wkk.installedpackages
 Architecture: iphoneos-arm64
 Version: 1.0-1
@@ -1893,6 +1919,24 @@ Name: SystemX（wkk）
 Author: wkk
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 
+Package: com.wkk.wechatx
+Architecture: iphoneos-arm64
+Version: 2.3-2
+Section: 微信插件
+Maintainer: wkk
+Installed-Size: 8376
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.wkk.wechatx_2.3-2_iphoneos-arm64.deb
+Size: 2974286
+MD5sum: 730d38bfc5beef26b708b5e7d4921b44
+SHA1: 08398883b4b85476e041c33d6209336cec7df53c
+SHA256: bad828aac1303d8a376657c3727f1c53831eb19f86ed1970cff38cc87d5dcdd4
+SHA512: 86dd5ed59fca99c752f85c98977f957d021e86aa9e4ac4e2ed788448340041a3a3b80d64c81270ee1657bb20fa98f8bc25a3ef2cb9a4eea8f8f2f7e7323e443a
+Description: 一个新生代的插件，主打自由定义与实用为主，更多功能由群友集思广益，如果你想实现自己想要的功能，有更好的想法，欢迎来我的付费群玩。wx号：chn137
+Name: WeChatX（wkk）
+Author: wkk
+Icon: https://s1.imagehub.cc/images/2025/01/01/95a2f7dd7e6f2a540e2f53f95ae214d4.png
+
 Package: com.xiaomo.secretfriend
 Architecture: iphoneos-arm64
 Version: 1.8
@@ -1909,6 +1953,23 @@ SHA512: 2513eed7a84f241c525c73dee4eb81f34f55ca008ad4c5c60af4fcfa9d740f3c63cade45
 Description: 小莫助手 - 微信消息隐藏与联系人管理插件
 Name: 微信独立密友（免授权）
 Author: xiaomo
+
+Package: com.ylr.wcfloatsplit
+Architecture: iphoneos-arm64
+Version: 3.0-5
+Section: 微信插件
+Maintainer: ylr
+Installed-Size: 6236
+Depends: firmware (>= 15.0)
+Filename: debs/com.ylr.wcfloatsplit_3.0-5_iphoneos-arm64.deb
+Size: 2346244
+MD5sum: a3fba771a5e939dd7b07e692fb9ca49e
+SHA1: 4f6037bdde48a5e6fce2b5bea9cc701642e933bc
+SHA256: 7a9967f0b94ba77bb67a94fc4ffe890da901560c99395b80bade24237b01f563
+SHA512: f6a690ae5adb4706c84df83b96a100c10f43cfb168f786ecf6c748376a6638e27c7ac678ad98302697603c7b786884437331976ea71193f6ef86335cf3a52e3e
+Description: WeChatOrbit
+Name: WeChatOrbit（免授权）
+Author: ylr
 
 Package: dylv.deepliquid
 Architecture: iphoneos-arm64e
