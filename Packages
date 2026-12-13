@@ -1930,6 +1930,26 @@ Name: AirDropX
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/airdropx.png
 
+Package: com.mlgm.appdata
+Architecture: iphoneos-arm64
+Version: 1.4.0
+Section: Tweaks
+Maintainer: mlgm
+Installed-Size: 1240
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Replaces: com.fouadraheb.appdata
+Filename: debs/com.mlgm.appdata_1.4.0_iphoneos-arm64.deb
+Size: 220552
+MD5sum: 99a466ea475a5fbdecdaef81fa880d50
+SHA1: c8457c63f95384302bcf33e16668b531aa6faba9
+SHA256: bd63913fb72967c1f829a7152f1da021ca471e605e31c71997c19bcde6154df8
+SHA512: ab0a7c1eca3368c5f9e249878cf1ba1acaceedb7ade03674b93e1917f583a832777900a132eb7c2cb4c0792d996c79f32db6b5e0d5d5f0d509c0e82cbe6c3802
+Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
+Name: AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://mlgm66.github.io/icon/appdata.png
+
 Package: com.nx.stheno
 Architecture: iphoneos-arm64
 Version: 0.1.23-1
