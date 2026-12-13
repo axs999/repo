@@ -1006,6 +1006,23 @@ Description: 抖音优化 破解版 28.17（免授权·精简版）。功能较�
 Name: 抖音优化（免授权）
 Author: siwenjiajia
 
+Package: com.siwenjiajia.tweak
+Architecture: iphoneos-arm64
+Version: 28.54
+Section: 抖音插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Conflicts: com.siwenjiajia.tweak.comm, com.siwenjiajia.tweak.free
+Filename: debs/com.siwenjiajia.tweak_28.54_iphoneos-arm64.deb
+Size: 3689024
+MD5sum: 8d7d13e9f0e88dec56c4afb67b09084e
+SHA1: f718e599d89977e937392a4285d3ccb895d44241
+SHA256: f07b073f8ad9b3418783a0143d5803803ac1dca01bf657cbf06ba1466483aaa5
+SHA512: 6ace48d3191a3dc2c5604a89935748adaf6c85946839e937aacd2cb6de7d2d7bbdb8b8425cf0527c256b32dd9e86de6dd83b9ed070d55073db57b6c9c275789c
+Description: 抖音优化 交流版 28.54（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
+Name: 抖音优化（免授权）
+Author: siwenjiajia
+
 Package: com.susu.sumusicplayercc
 Architecture: iphoneos-arm64
 Version: 1.0.1
