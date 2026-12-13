@@ -2212,6 +2212,69 @@ Author: 热心网友
 dev: 君临
 Icon: https://is4-ssl.mzstatic.com/image/thumb/Purple124/v4/eb/b5/a8/ebb5a892-c161-c79f-ba51-2089219fb833/source/512x512bb.jpg
 
+Package: com.qq391160.pulloverplus
+Architecture: iphoneos-arm64
+Version: 1.0.567
+Priority: optional
+Section: Tweaks
+Maintainer: qq391160
+Conflicts: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Replaces: com.dao.pulloverpro, com.c1d3r.pulloverpro, com.huayuarc.pulloverplus
+Filename: debs/com.qq391160.pulloverplus_1.0.567_iphoneos-arm64.deb
+Size: 599804
+MD5sum: 5c25f26fd41f9e70091892b28e50f3fc
+SHA1: 60bdaf99a95fb8b5a05a97bd711bb8618901660e
+SHA256: 8fea3bd519d04f5d8f33f3e2901a14a904463cdd72993ed2f13a7ee195a42154
+SHA512: e3b7787d6720e8c80fbf50003d0aac96fb39126b65adcdda934c9c9275167e262da075291244e8e2f47e82a705ca5ac45933ba97b87b665d55b3b46ea4402360
+Description: 此插件基于 PullOver X（原作者 mlgm）与 PullOver Pro 修改；本版为 qq391160 的增强版。
+Name: PullOver Plus
+Author: qq391160（基于 mlgm 的 PullOver X）
+dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+
+Package: com.qy.freememory
+Architecture: iphoneos-arm64e
+Version: 4.9.1.7
+Section: Tweaks
+Maintainer: 清野
+Installed-Size: 1036
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Replaces: com.crctdd.memtrim, com.crctdd.memtrim.auto
+Filename: debs/com.qy.freememory_4.9.1.7_iphoneos-arm64e.deb
+Size: 121972
+MD5sum: 40cc1c15d76d11ea1846a1c2823f28b6
+SHA1: 124c8a4cc6118b981ae8b3784caee2bcf10fd033
+SHA256: e680fdc3438b2d09f2272cbff7bdfec7286d01fc847fa47633c86925a1af2a48
+SHA512: a0b3f2703457bd183e29301101f0aa82c8ca524cb7bfc47451bc9c054a9941e5129b4ac2adcec4e40718b2828bb51344ee02bb265033af658e7f4adfb0642bde
+Description: 一键结束后台 App 释放物理内存，只在设置页点「立即回收」时执行。(iOS 15-17)
+Name: free memory
+Author: 清野
+
+Package: com.qy.insulation
+Architecture: iphoneos-arm64
+Version: 4.9.1.2
+Section: Tweaks
+Maintainer: doimty
+Installed-Size: 1042
+Depends: firmware (>= 15.0)
+Filename: debs/com.qy.insulation_4.9.1.2_iphoneos-arm64.deb
+Size: 80416
+MD5sum: 4f5e0098faaeaca40d98e1e34c4cdeea
+SHA1: 7862ee130b4d6edfa3916f1054169745b0bccd0b
+SHA256: f9280769ff90ef0e1e6ac8cd97fd79fdc2108f3197d9ea2218d607aa767de519
+SHA512: b9579b4daa940ac0086d39548b458d1a7f2c97f02f8d7a16c783e635a0ae7680281341f803b689a18ebd06df5ff0fa4aec92c3f680974dbac6ed6019649f2010
+Description: 解除温控，一切从简即可。
+ .
+ 功能说明：
+ - CPU 模式：苹果原生温控 / 模拟低电频率 / 防止温控降频，切换后立即生效
+ - 屏幕：高温时不再强行压低屏幕亮度
+ - 高级功能：屏蔽温度计弹窗、口袋高温误触，强光暴晒场景锁定性能
+ .
+ 二改美化
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.secretfriend.wechat
 Architecture: iphoneos-arm64
 Version: 1.0-1
