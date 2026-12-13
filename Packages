@@ -3087,6 +3087,22 @@ Description: 58微信液态玻璃（免授权）。微信界面液态玻璃风�
 Name: 58微信液态玻璃（免授权）
 Author: TLzypjy
 
+Package: com.wcneo.free
+Architecture: iphoneos-arm64
+Version: 1.0.8-3
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.wcneo.free_1.0.8-3_iphoneos-arm64.deb
+Size: 2906668
+MD5sum: d46c034f05628c003c9406741fef7a07
+SHA1: 7148f96d45e0ee70bd6a4cc657a93012bd78b25b
+SHA256: 0a3835b016ee58d275a1a732e23e5cdaa8f97a6dd493eeec335f59ff11306a63
+SHA512: 5d97ce205eab47a071e048e9224bf2551fec890152fdd712afa0963a98b5d123f24aa2853e92edf0b9f407808a463a002290c8f4e6326cb2148a5a074cf69e69
+Description: WeChatNeo 微信美化全家桶（免授权）。主面板/截图工具/手势截图/头像自定义/主题色等。内置授权服务器与更新通道，仅自用。
+Name: WeChatNeo（免授权）
+Author: personal
+
 Package: com.wkk.aemulo
 Architecture: iphoneos-arm64e
 Version: 1.2.5
