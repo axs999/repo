@@ -149,6 +149,25 @@ Name: 乌贼键盘无根（免授权）
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 
+Package: cn.octoforce.squidgesturepro.roothide
+Architecture: iphoneos-arm64e
+Version: 2.7.6-1
+Section: 手势键盘
+Maintainer: 刀哥
+Installed-Size: 6762
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidgesturepro, com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Filename: debs/cn.octoforce.squidgesturepro.roothide_2.7.6-1_iphoneos-arm64e.deb
+Size: 1795550
+MD5sum: 5d6527bd945e2f170e73db037852ea7e
+SHA1: 095879de267251b99d34cf3d5d6dac9753c5ff8b
+SHA256: 24c6797b59235393b85713338b1364595f95c49d14de713343a0c1bc5a26850a
+SHA512: 6fab6d176341b9e974ac5779bd58e80989450b5aaafdd72d55057e061c4fc0397353145549d00e41271ff45e547e3242fed990c429a701d550938607a9309464
+Description: Local device-bound license recovery for SquidGesturePro 2.7.6-1. No activation server required. Device validation pending.
+Name: 乌贼手势隐根（免授权）
+Author: 刀哥
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
+
 Package: cn.octoforce.squidgesturepro
 Architecture: iphoneos-arm64
 Version: 2.7.6-2
@@ -247,6 +266,45 @@ Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.hello.quick.panel.png
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.hello.quick.panel
 
+Package: cn.zqbb.inject.manager
+Architecture: iphoneos-arm64e
+Version: 3.3.0-1
+Section: System
+Maintainer: zqbb
+Installed-Size: 928
+Depends: firmware (>= 15.0)
+Filename: debs/cn.zqbb.inject.manager_3.3.0-1_iphoneos-arm64e.deb
+Size: 402392
+MD5sum: 36da0a7ee1d8752f7e9f59eda7e9d266
+SHA1: 289de8a97240a4fba5aad21765f4d96d540073e9
+SHA256: d38a239d2b2e1612f47ce57bee61f67cc284f92ccc7f66b72b8ce043b54ecedc
+SHA512: 6dc19069a60c38da20bff7b193564ea9092193191428e87f07c0b5ac1e4009d655fc4b0c281461005c05f5fd0ea4d83a3d3017abcf992c7bc8f026bd421d5626
+Description: Configuare RootHide's Features
+Name: RootHide Inject Manager
+Author: zqbb, roothide
+Icon: https://apt.002599.xyz/web/icon/cn.zqbb.inject.manager
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.inject.manager
+
+Package: cn.zqbb.stopautolaunchapps
+Architecture: iphoneos-arm64e
+Version: 2.5
+Section: zqbb Tweaks
+Maintainer: zqbb
+Installed-Size: 1120
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: zp.stopautolaunchapps
+Filename: debs/cn.zqbb.stopautolaunchapps_2.5_iphoneos-arm64e.deb
+Size: 254732
+MD5sum: bb9060d9152825c832ffc058e67d1b52
+SHA1: 44d0fb5fff6c020537209649e4352cf8457841c3
+SHA256: f674af6740233f5c15462f144b2b5710de5b25490235b97bc14b13e1d1377ec8
+SHA512: 6963b5f517897fbc428f8a64d3d442deb2a387aef1ced4866cd21c38385963ac06a160606981c840cb607bdd47dbc0a64f445097ff8412252da102bd5b2a4d5d
+Description: 别在后台热加载app咯! 
+ - 优点:节约内存,少杀后台.
+Author: zqbb
+Name: Hello 3Q
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
+
 Package: com.000.themelab.old
 Architecture: iphoneos-arm64e
 Version: 1.7.4
@@ -311,6 +369,58 @@ Description: 广告加速跳过插件 汉化版
 Name: SpeedAds2k26（汉化版）
 Author: 0xkuj
 
+Package: com.25mao.leftpan
+Architecture: iphoneos-arm64e
+Version: 2.0-1
+Section: Tweaks
+Maintainer: Mao
+Installed-Size: 376
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist (>= 1.0.4)
+Filename: debs/com.25mao.leftpan_2.0-1_iphoneos-arm64e.deb
+Size: 33012
+MD5sum: 93ce06955bcae10ec71ccfc26f4c88dd
+SHA1: 2bdb8470179b66c47cb392e24444e4c0e0983935
+SHA256: 47e110320eb5d32b049d4adea6e6ffea2d0a19f18422763501593043bed6f4d7
+SHA512: 69f4eb7328465701d4402d89efe759d195cbde5335e95f8ce9ca2f8bb47c6433c0d7971dbd8d2d6f9c1555b2897099fea670e25edbe6234a68ab0432132f950a
+Description: 左滑返回上一页面
+Name: 左滑返回
+Author: Mao
+
+Package: com.82flex.libsandyxpc
+Architecture: iphoneos-arm64
+Version: 1.1.2
+Section: System
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 200
+Depends: com.opa334.libsandy
+Filename: debs/com.82flex.libsandyxpc_1.1.2_iphoneos-arm64.deb
+Size: 18804
+MD5sum: 62ff3fc80d8ef4bc7a1e5bf519789367
+SHA1: 8163bab3f47989e48a1db6664c72ad6c51c73bd5
+SHA256: d26624704006bfa5b16a73dddd5fb92d2ac0625359d60ec2861dd65aad28e220
+SHA512: 86f90770d1532f3b573f704ac5f27f96209983c30ca6cb2e8c2cab457fd9534b31ab96548d965a8214b3d299ae657c0af197598dc73ce6ccd4db96415a23a14a
+Description: Yet another XPC library for iOS
+Tag: role::developer
+Name: libSandyXpc
+Author: 82Flex <82flex@gmail.com>
+
+Package: com.82flex.touchvis
+Architecture: iphoneos-arm64e
+Version: 4.2
+Section: Tweaks
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 3864
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.82flex.touchvis_4.2_iphoneos-arm64e.deb
+Size: 884236
+MD5sum: 0f173879290aada5a23d4a74505a4b03
+SHA1: 89f2ce67f112f3c20b14c5272ff1d8464a080afd
+SHA256: 6f5a5927eac6e110e983ea765bb57b96a4994acee451c38641dbfa4fbe1f8e29
+SHA512: 4e79fb28f4259d264124cc5035022a7ddf17780f2feb6a5ab460632d7c611801faf6b41402ad31b398923293d42f7bbab8d8e6aa482c653b2636fa7561e94ea5
+Description: Display your touch interactions!
+Name: Touch-Viz
+Author: Lessica <82flex@gmail.com>
+
 Package: com.Axs.floating-view
 Architecture: iphoneos-arm64
 Version: 1.6.0-6
@@ -372,6 +482,26 @@ Name: 全局水印Pro（免授权）
 Author: 冰蓝
 Icon: https://axs66.github.io/pro/icon/screenshellpro.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
+
+Package: com.Axs.xmzs
+Architecture: iphoneos-arm64
+Version: 1.1-4C
+Priority: optional
+Section: 微信插件
+Maintainer: xmmm
+Installed-Size: 3728
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.Axs.xmzs_1.1-4C_iphoneos-arm64.deb
+Size: 1091608
+MD5sum: 8349817d3f3e4a0d935c64405f66b67c
+SHA1: bcc6b9659cde00cbe4eaa8b058ddbecebab51f81
+SHA256: ec9fda06272a8af6478dfdc3db90ee05e4a34fc664b5ae89b013e5867fcc6a19
+SHA512: 0f0a50bdd03b954a61806b72a5691e4b2e840ef34a4abe9056c07240cff181a6318e4cafeaffab2d4cc980edc0e6d07707a57ce9c780df69d2f8e7e89a3c45fd
+Description: 微信功能扩展
+Name: 熊猫助手（免授权）
+Author: xmmm
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/xmzs/js.json
 
 Package: com.axs.debpush
 Architecture: iphoneos-arm64
@@ -1340,6 +1470,31 @@ SHA512: 2513eed7a84f241c525c73dee4eb81f34f55ca008ad4c5c60af4fcfa9d740f3c63cade45
 Description: 小莫助手 - 微信消息隐藏与联系人管理插件
 Name: 微信独立密友（免授权）
 Author: xiaomo
+
+Package: dylv.sbliquidglass
+Architecture: iphoneos-arm64e
+Version: 1.8
+Section: Tweaks
+Maintainer: MoWang
+Installed-Size: 4100
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 14.0), firmware (<< 26.0), preferenceloader
+Filename: debs/dylv.sbliquidglass_1.8_iphoneos-arm64e.deb
+Size: 1489214
+MD5sum: 5b58f5bd75533bfe67f4f9aab8ed67a2
+SHA1: 9055cfd4c4047525aaa1f24b7e93e9f28d2e8781
+SHA256: 8e3f10e15a299f5fd1a2b5faf960820341f6858bc28b9119b5ebf9a60ff69c3c
+SHA512: 105127f3da496b8296fb91cf174381366506fea4854e0ad97557b0df6c0099d858412366258060ca12e7c66d4eb6319ddb9b7db7e72eccd541db4bbff84ee155
+Description: iOS 26 风格「液态玻璃」系统 UI 美化插件：分阶段渲染的液态玻璃材质，安全表层架构，全局生效。
+ 【核心功能】
+  - 系统液态玻璃：为通知中心、控制中心、Dock、状态栏等系统界面套用 iOS 26 风格透明折射玻璃材质
+  - 安全表层架构：分层渲染，降低白屏/重启风险，稳定运行
+  - 多进程注入：覆盖 Backboardd、Dock 等多个系统进程，效果全局统一
+ 【使用说明】
+  - 安装后请 Respring 一次（建议注销后观察是否稳定）
+  - 设置路径：设置 → SBLiquidGlass
+  - 本包为 RootHide（arm64e）版
+Name: 系统液态玻璃
+Author: MoWang
 
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
