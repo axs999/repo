@@ -1,20 +1,16 @@
-Origin: Axs Repo
-Label: 小牛源
+Origin: 
+Label: 
 Suite: stable
 Version: 1.0
-Codename: axs
-Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 自用插件分享，有问题请卸载！！！
-Date: Sun, 13 Dec 2026 14:09:49 +0800
-NotAutomatic: No
-
+Description: 
+Support: https://axs999.github.io/repo/
+Icon: https://axs999.github.io/repo/CydiaIcon.png
 MD5Sum:
- da1ba3d5d9a2803170e38e5846fefa2c 15457 Packages
- ba67724625c1163bbc1d7442c81df317 6400 Packages.gz
-SHA1:
- f0a1f7d6a00822ffcd202e7c12273a4ef5f38611 15457 Packages
- a857529cb9dbd836ef946c1be7c9c8e9676502e2 6400 Packages.gz
+ 720292e171e4f8f798b7b2d8ceba9063  153158 Packages
+ 9bb9c1a93322dca68203e330c161c3ee  60622 Packages.gz
 SHA256:
- 4e298fd868479dc43f5181dac5854559ef2a22f052ba18516782599c33598a3c 15457 Packages
- 23d04aa3d0bc51c9d63de5f529e81eb668a43d5131cd5cd32668f6e49c8166ca 6400 Packages.gz
+ dafee3dbb4835834835d5dcf46f8b0e27ab9edfa2748cf975db0cd7155ae2b35  153158 Packages
+ f8ba730725d0b701dc1bac70309266852db2dd7c6be927bc8d0c6ca27960e549  60622 Packages.gz
