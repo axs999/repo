@@ -1012,6 +1012,24 @@ Description: 控制中心免挂载纯净无授权版
 Name: CCPrimeX
 Author: binglan
 
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Section: Tweaks
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64.deb
+Size: 434616
+MD5sum: d76d8ea29f4923111654debc1e73acf2
+SHA1: bb697bdf7b9b8b4185496b28184d46c8ce2ba044
+SHA256: b14e8cd46c4d1c7eb341a0d2980db91b841d096a80fe3b68f105bfccac1b2745
+SHA512: 1000d43cffb19108d5f306156ec66bb1183c15678121b02016cc07d061a8e2aff742b2a1496bce4eb528d22583cb147ba68d1248b4736f1ddc4b83422b848a9e
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+
 Package: com.binglanqjsy.deb
 Architecture: iphoneos-arm64
 Version: 3.0.0
