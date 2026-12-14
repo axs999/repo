@@ -1,150 +1,3 @@
-Package: com.shadow.h5ggapp.rootless
-Architecture: iphoneos-arm64
-Version: 7.9
-Priority: optional
-Section: Utilities
-Maintainer: H5GG
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts:
-Replaces:
-Filename: debs/H5GG-Rootless.deb
-Size: 2069296
-MD5sum: 2181ca832e6aef65f177b0b2765f8390
-SHA1: b2278c8acfdc096c52d95d7d02db1fdaadec4977
-SHA256: 0fce7f66cacd87ac0daa9941923ba833c855a15bfb2e3b54ee96f43296d63306
-SHA512: 3e96bf119dbed589c203de43d34edded4934782890c9affd16e42055b59360bc95033df52ca197c97bd6a84a6394efa8b289bd6da29c879801e983cb9a320bf6
-Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
-Name: H5GG跨进程悬浮版(iOS15)-Rootless
-Author: H5GG
-dev:
-Depiction:
-Icon: https://mlgm66.github.io/icon/h5gg.png
-
-Package: com.shadow.h5ggapp
-Architecture: iphoneos-arm
-Version: 7.9
-Priority: optional
-Section: Utilities
-Maintainer: Shadow-
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts:
-Replaces:
-Filename: debs/H5GG79.deb
-Size: 1764636
-MD5sum: b06a04b2301a2ddd2865d1c7ded30f27
-SHA1: 702e1d5dde7db8f700c73cdba3acffe0dec8950a
-SHA256: f7d6500deb185f9adba2e2ed2df5c92b0bdfffe622ca40d1a6081a56cbcb9ab5
-SHA512: f6e40ceb766de674387d39314d0468a1481e09395c377a8f441bf2125aca66b25efef885e118b5cd6c390d9f866832c5f5f3c0c2e0c3ec3caaf7781aed753f82
-Description: H5GG跨进程悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版) Discord https://discord.gg/h5gg
-Name: H5GG跨进程悬浮版
-Author: tuancc
-dev:
-Depiction:
-Icon: https://mlgm66.github.io/icon/h5gg.png
-
-Package: com.summit.h5ggapp
-Architecture: iphoneos-arm
-Version: 0
-Section: Utilities
-Maintainer: Summit
-Installed-Size: 784
-Depends: mobilesubstrate
-Filename: debs/H5GG79Random.deb
-Size: 1780400
-MD5sum: 36929771b1578642e5d7d5a7fede0117
-SHA1: 53a4bace6b0a280143b2ceaf8ba8bd8f768ca858
-SHA256: 9d427f5f1118e62e917149950ccd6a6548cc3272677febe801e717c4f1c7a477
-SHA512: 1098dd45071637893c43b1cf8fb402c5987d50faf42ecba2663622a7f2af1b1026affc2e6627a9fe20fd974a78dae768edccac95b7e5a79de818b519547f3f06
-Description: H5GG跨进程悬浮版(随机化) By DBTEC Discord https://discord.gg/h5gg
-Name: H5GG跨进程悬浮版(随机化)
-Icon: https://mlgm66.github.io/icon/h5gg.png
-Author: Summit
-
-Package: com.summit.h5ggapp.roothide.compat
-Architecture: iphoneos-arm64e
-Version: 7.9.1
-Priority: optional
-Section: Utilities
-Maintainer: H5GG
-Depends: firmware (>= 5.0), mobilesubstrate, rootless-compat
-Conflicts:
-Replaces:
-Filename: debs/H5GG79RootHide_compat.deb
-Size: 2104480
-MD5sum: 19bd2a5f67482cbb12f04ec55f765b09
-SHA1: d061585e15aa04873c22b555550df90053274c0e
-SHA256: df52b64aca183c08a576971d5b3ea7ab7f3c41c81c359638a347de117911b192
-SHA512: 09a6bdaf1ae68505aad19abeb88fe46eeac76a4db430e87c457bb937cdae20f785f5e6e725ece89a47ab8b8134b4806f1e9eb5b4050492d8ee3ee46cb5d6256c
-Description: H5GG跨进程iOS15+悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
-Name: H5GG悬浮版(RootHide全版本)
-Author: H5GG
-dev:
-Depiction:
-Icon: https://mlgm66.github.io/icon/h5gg.png
-
-Package: com.summit.h5ggapp.rootless
-Architecture: iphoneos-arm64
-Version: 7.9
-Priority: optional
-Section: Utilities
-Maintainer: H5GG
-Installed-Size: 800
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts:
-Replaces:
-Filename: debs/H5GGRandom-Rootless.deb
-Size: 2078168
-MD5sum: 6adbdcc56048891e3ee4948d2d1d3516
-SHA1: bd394d2fba142bc7c322f88ff3579aec11c41345
-SHA256: 4b632e11be8fe4e5a628cf6d91a457b3a3da1673f76efd77bbc9c2d8ae74fe33
-SHA512: 2a7845f11aacc323e431e8d29ac43bc2a5d45b92522a0c2850a5fa56121868958ff7635c7d54e107b727b1144df3aa5ccbeb757cc9c57ad2f6320dca1bb32960
-Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
-Name: H5GG随机化跨进程悬浮版(iOS15)-Rootless
-Author: H5GG
-dev:
-Depiction:
-Icon: https://mlgm66.github.io/icon/h5gg.png
-
-Package: com.summit.h5ggapp15
-Architecture: iphoneos-arm
-Version: 7.9
-Priority: optional
-Section: Utilities
-Maintainer: Summit
-Depends: firmware (>= 5.0), mobilesubstrate
-Conflicts:
-Replaces:
-Filename: debs/H5GGv7.9(iOS15).deb
-Size: 1784308
-MD5sum: 05995bfcf7fe77d37cc2eb9c7e8866b6
-SHA1: eb5f58b7330ebe27e63703f483535fda550f97ff
-SHA256: 437315f62cf6e85abe9b94a66a9f93af83eae2efa931321e59508564588afac0
-SHA512: 0a7361ef6811712a47f96b6ff034504d63db7d6ef6197067f466f64e12bce2e1714b804fbb4a7e2ff722fb509c9ed5c7e9eac8cee52d1e4b13b8edbc7a24b680
-Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版)如打开app闪退请使用Xina越狱工具修复dylib功能 Discord https://discord.gg/h5gg
-Name: H5GG跨进程悬浮版(iOS15)
-Author: Summit
-dev:
-Depiction:
-Icon: https://mlgm66.github.io/icon/h5gg.png
-
-Package: com.rain.120hzstable
-Architecture: iphoneos-arm64
-Version: 1.3.0
-Section: Tweaks
-Maintainer: Rain
-Installed-Size: 484
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
-Conflicts: com.rain.120hzpro
-Filename: debs/RainFlow_120Hz_1.3.0_unlocked_iphoneos-arm64.deb
-Size: 69954
-MD5sum: 910949d1355f856f05ede306965f4f61
-SHA1: a9a765a8c0773fb009afed7fed8acee2c62881fe
-SHA256: fc09a802eebdd6974b75bee14bdba9ab3adcefdbe7daa6848264ba7d9eb8b2ba
-SHA512: f1c09e6dddb21ecaa1da82af8eae9b66ad74582989abc879e011d7806339e9b98363e80545e7d53a1b02540b6971ddf13f72960578115a102d4d6611b5d2c8b8
-Description: 专注核心 80Hz/120Hz 调度的精简方案；适合不需要 Pro 扩展功能、注重流畅稳定与低负担的用户。支持 iOS 15.0 及以上。
-Name: RainFlow 120Hz
-Author: Rain
-
 Package: axssb666
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -259,25 +112,6 @@ Name: CopyVault(激活码版)
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.copyvault/depiction.json
 
-Package: cn.octoforce.squidextender.roothide
-Architecture: iphoneos-arm64e
-Version: 3.7.4+offline.1
-Section: 手势键盘
-Maintainer: SquidForce, Backup
-Installed-Size: 10254
-Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
-Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
-Filename: debs/cn.octoforce.squidextender.roothide_3.7.4+offline.1_iphoneos-arm64e.deb
-Size: 2306812
-MD5sum: c0538acf10927677f2cc2d48ca02ac97
-SHA1: 9e35a4fc272e42d2ba6ff17772e2143e9fc02a8b
-SHA256: 6eb6ce1c198d556894a19cea02977269a4bdeb6bc35b9167c11640e828134599
-SHA512: 60dc5fe8c39740b1b6127a9736d4888f1cbb64d5bef4523ab17b84f07afc5c77c4fc87dd75896daa3e17cab7f07bc65f73f3c69b25c636f753a78cd15b5290bc
-Description: Local device-bound license recovery for SquidExtender 3.7.4. No activation server required. Device validation pending.
-Name: 乌贼键盘隐根（免授权）
-Author: SquidForce, Backup
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
-
 Package: cn.octoforce.squidextender
 Architecture: iphoneos-arm64
 Version: 3.7.4-2
@@ -296,24 +130,24 @@ Name: 乌贼键盘无根（免授权）
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 
-Package: cn.octoforce.squidgesturepro.roothide
+Package: cn.octoforce.squidextender.roothide
 Architecture: iphoneos-arm64e
-Version: 2.7.6-1
+Version: 3.7.4+offline.1
 Section: 手势键盘
-Maintainer: 刀哥
-Installed-Size: 6762
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: cn.octoforce.squidgesturepro, com.lclrc.squidgesture, com.lclrc.squidgesturepro
-Filename: debs/cn.octoforce.squidgesturepro.roothide_2.7.6-1_iphoneos-arm64e.deb
-Size: 1795550
-MD5sum: 5d6527bd945e2f170e73db037852ea7e
-SHA1: 095879de267251b99d34cf3d5d6dac9753c5ff8b
-SHA256: 24c6797b59235393b85713338b1364595f95c49d14de713343a0c1bc5a26850a
-SHA512: 6fab6d176341b9e974ac5779bd58e80989450b5aaafdd72d55057e061c4fc0397353145549d00e41271ff45e547e3242fed990c429a701d550938607a9309464
-Description: Local device-bound license recovery for SquidGesturePro 2.7.6-1. No activation server required. Device validation pending.
-Name: 乌贼手势隐根（免授权）
-Author: 刀哥
-SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
+Maintainer: SquidForce, Backup
+Installed-Size: 10254
+Depends: mobilesubstrate, preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidextender, com.squidforce.squidextender
+Filename: debs/cn.octoforce.squidextender.roothide_3.7.4+offline.1_iphoneos-arm64e.deb
+Size: 2306812
+MD5sum: c0538acf10927677f2cc2d48ca02ac97
+SHA1: 9e35a4fc272e42d2ba6ff17772e2143e9fc02a8b
+SHA256: 6eb6ce1c198d556894a19cea02977269a4bdeb6bc35b9167c11640e828134599
+SHA512: 60dc5fe8c39740b1b6127a9736d4888f1cbb64d5bef4523ab17b84f07afc5c77c4fc87dd75896daa3e17cab7f07bc65f73f3c69b25c636f753a78cd15b5290bc
+Description: Local device-bound license recovery for SquidExtender 3.7.4. No activation server required. Device validation pending.
+Name: 乌贼键盘隐根（免授权）
+Author: SquidForce, Backup
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidextender/depiction.json
 
 Package: cn.octoforce.squidgesturepro
 Architecture: iphoneos-arm64
@@ -334,6 +168,25 @@ Name: 乌贼手势无根（免授权）
 Author: SquidForce, Backup
 SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
 
+Package: cn.octoforce.squidgesturepro.roothide
+Architecture: iphoneos-arm64e
+Version: 2.7.6-1
+Section: 手势键盘
+Maintainer: 刀哥
+Installed-Size: 6762
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: cn.octoforce.squidgesturepro, com.lclrc.squidgesture, com.lclrc.squidgesturepro
+Filename: debs/cn.octoforce.squidgesturepro.roothide_2.7.6-1_iphoneos-arm64e.deb
+Size: 1795550
+MD5sum: 5d6527bd945e2f170e73db037852ea7e
+SHA1: 095879de267251b99d34cf3d5d6dac9753c5ff8b
+SHA256: 24c6797b59235393b85713338b1364595f95c49d14de713343a0c1bc5a26850a
+SHA512: 6fab6d176341b9e974ac5779bd58e80989450b5aaafdd72d55057e061c4fc0397353145549d00e41271ff45e547e3242fed990c429a701d550938607a9309464
+Description: Local device-bound license recovery for SquidGesturePro 2.7.6-1. No activation server required. Device validation pending.
+Name: 乌贼手势隐根（免授权）
+Author: 刀哥
+SileoDepiction: https://lclrc.github.io/repo/depictions/native/cn.octoforce.squidgesturepro/depiction.json
+
 Package: cn.zqbb.cocoatop64.inject.roothide
 Architecture: iphoneos-arm64e
 Version: 3.2.0
@@ -351,29 +204,6 @@ Description: (RootHide) 白名单注入辅助器
 Name: CocoaTop64 inject (RootHide)
 Author: Domo, SXX , zp
 SileoDepiction: https://rootless.zqbb.cf/web/cn.zqbb.cocoatop64.inject.roothide
-
-Package: cn.zqbb.fix120hz.obf
-Architecture: iphoneos-arm64e
-Version: 3.3.3-3
-Section: Hello系列
-Maintainer: zqbb
-Installed-Size: 1216
-Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
-Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
-Filename: debs/cn.zqbb.fix120hz.obf_3.3.3-3_iphoneos-arm64e.deb
-Size: 413006
-MD5sum: 07c4b1dcb8857c8ecb4e3eb375c40b2a
-SHA1: 8e82bf5f92d983762673e3ebc7a7bc21f7ed5d71
-SHA256: a2e1d1ec3a2e65388f49de171d6286410c5746a706d87ee0e4083b228e05223b
-SHA512: 177f8a5aedc830c5d08e0a79ecb901e46be63ba8dce75791820849d841398209883e4213c3d1bc87841e1e4ab2d6d669cf3be41610a823cd18c4560bb5027d1d
-Description:
- - Unlock dynamic refresh rate from 80hz to 120hz
- - .
- - 解锁动态刷新率80hz到120hz.
-Name: Hello 120Hz（免授权）
-Author: zqbb
-Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
-SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
 
 Package: cn.zqbb.fix120hz
 Architecture: iphoneos-arm64e
@@ -412,6 +242,29 @@ Description:
  - .
  - 解锁动态刷新率80hz到120hz.
 Name: Hello 120Hz
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: cn.zqbb.fix120hz.obf
+Architecture: iphoneos-arm64e
+Version: 3.3.3-3
+Section: Hello系列
+Maintainer: zqbb
+Installed-Size: 1216
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/cn.zqbb.fix120hz.obf_3.3.3-3_iphoneos-arm64e.deb
+Size: 413006
+MD5sum: 07c4b1dcb8857c8ecb4e3eb375c40b2a
+SHA1: 8e82bf5f92d983762673e3ebc7a7bc21f7ed5d71
+SHA256: a2e1d1ec3a2e65388f49de171d6286410c5746a706d87ee0e4083b228e05223b
+SHA512: 177f8a5aedc830c5d08e0a79ecb901e46be63ba8dce75791820849d841398209883e4213c3d1bc87841e1e4ab2d6d669cf3be41610a823cd18c4560bb5027d1d
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Name: Hello 120Hz（免授权）
 Author: zqbb
 Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
@@ -570,22 +423,6 @@ Author: zqbb
 Name: Hello 3Q
 SileoDepiction: https://rootless.002599.xyz/web/cn.zqbb.stopautolaunchapps
 
-Package: com.000.themelab.old
-Architecture: iphoneos-arm64e
-Version: 1.7.4
-Section: 微信插件
-Maintainer: personal
-Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
-Filename: debs/com.000.themelab.old_1.7.4_iphoneos-arm64e.deb
-Size: 1933204
-MD5sum: 1539cd17166ba1378bc5a62f068a58a7
-SHA1: 2c01978ed0785e1afdfa94578b496371118d6c2e
-SHA256: dbc7f97ed30aa6b269a461cef39886ec3897b02768582d4e94ff96590da8de4f
-SHA512: 44af0d87f73f6629d172e3451a919d6defc6a1ab13e4f00e7424a8541f72e37bd3fcf8f5194d3646277ebf65ec41d452f3b19b2a3619238c14249af042583419
-Description: 000ThemeLab 主题实验室插件
-Name: 000ThemeLab（免授权）
-Author: personal
-
 Package: com.000.themelab
 Architecture: iphoneos-arm64e
 Version: 1.7.4
@@ -614,6 +451,22 @@ MD5sum: 5d2aa3533117b5b47531290429c2c31a
 SHA1: 7f7ef60cfc0898b1b1f3e53fb584e11270b66d58
 SHA256: 18ed579882a96a896d14c055866f2e4e48e23fdcd317431e617081dd6bd81d8f
 SHA512: 9270124435175666336a3e2a641a826760ddf0e5b2b9b48312060d55ec8fc63c552cbed933683c4221162539309e04161cdb85e3a0d605277795e920f3a215a9
+Description: 000ThemeLab 主题实验室插件
+Name: 000ThemeLab（免授权）
+Author: personal
+
+Package: com.000.themelab.old
+Architecture: iphoneos-arm64e
+Version: 1.7.4
+Section: 微信插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Filename: debs/com.000.themelab.old_1.7.4_iphoneos-arm64e.deb
+Size: 1933204
+MD5sum: 1539cd17166ba1378bc5a62f068a58a7
+SHA1: 2c01978ed0785e1afdfa94578b496371118d6c2e
+SHA256: dbc7f97ed30aa6b269a461cef39886ec3897b02768582d4e94ff96590da8de4f
+SHA512: 44af0d87f73f6629d172e3451a919d6defc6a1ab13e4f00e7424a8541f72e37bd3fcf8f5194d3646277ebf65ec41d452f3b19b2a3619238c14249af042583419
 Description: 000ThemeLab 主题实验室插件
 Name: 000ThemeLab（免授权）
 Author: personal
@@ -685,172 +538,6 @@ SHA512: 4e79fb28f4259d264124cc5035022a7ddf17780f2feb6a5ab460632d7c611801faf6b414
 Description: Display your touch interactions!
 Name: Touch-Viz
 Author: Lessica <82flex@gmail.com>
-
-Package: com.Axs.floating-view
-Architecture: iphoneos-arm64
-Version: 1.6.0-6
-Section: 分屏插件
-Maintainer: Axs
-Installed-Size: 2700
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
-Filename: debs/com.Axs.floating-view_1.6.0-6_iphoneos-arm64.deb
-Size: 652840
-MD5sum: 0d2d5aac852ff4378c2166ba65a1f5ab
-SHA1: 8cee066216cf72b1fdf8062d8c995570271c0782
-SHA256: b1607a1dc635f30616b1a138a0975299bf779758029331b35765fdd9ef6fd8a0
-SHA512: cf87c049b04685ad6d59664719081b8da2e9709b76e380e700da946eaddc6954a4050590e203b703930091a5bfd70a4017afc9b2033182684dd7e5fd0ed07c3e
-Description: 温馨提示:
-  * 1、仅供个人备份与学习研究使用。
-  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
-  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
-  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
-  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
-Name: FV分屏（免授权）
-Author: be-huge
-Icon: https://axs66.github.io/pro/icon/svp.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
-
-Package: com.Axs.glasssuitex
-Architecture: iphoneos-arm64
-Version: 1.5
-Section: 系统美化
-Maintainer: Axs
-Installed-Size: 7740
-Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
-Size: 2645774
-MD5sum: 8e240fe54c3fc66b6491e1a8f94aeb61
-SHA1: 790dfac99c46862d3657448ffd3740c0c7e74211
-SHA256: eb32038ebf7fa515e24b106f5f18d8ad43a11a7942e04a433ba47423b2ace9fb
-SHA512: 3c0dd8f03a8e48136d5e202f234e48ede61eeb2410e0f8f00b0305eebeba1a6f5d52af9a64df9ede58503eaf14be0a430b085600380692c15127bc65b4e9282b
-Description: 全局液态玻璃套装：控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件全面玻璃化，折射参数可细调，支持 iOS 15～17。
-  【核心功能】
-  - 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标
-  - 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式
-  - 灵动岛：背景、边框、渐变参数可调
-  - 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效
-  - 组件与通知：小组件、通知卡片玻璃化
-  - 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率
-  【说明】
-  - 支持 iOS 15.0 ~ 17.x（arm64 无根环境）
-  - 安装后自动注销相关进程，设置生效路径：设置 → GlasscapeX
-Name: GlassSuiteX（免授权）
-Author: Axs
-Icon: https://tlzypjy.github.io/jb-repo/screenshots/glasssuitex_icon.png
-SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.Axs.glasssuitex.json
-
-Package: com.Axs.kongzhidiy
-Architecture: iphoneos-arm64
-Version: 2.3.3-end
-Section: 控制中心
-Maintainer: binglan
-Installed-Size: 3028
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.Axs.kongzhidiy_2.3.3-end_iphoneos-arm64.deb
-Size: 674340
-MD5sum: 666e7676fdc00eb84385165fde65a776
-SHA1: f9aa43f3a24de302530bd4c9884e117f4216fa25
-SHA256: 6586461cacda4d16afbe9a5fbbcd4ff3ad95bc92bf1aec96d633cf5fd3c5489b
-SHA512: 430ab544d1c31eeeab66ede8db6c127fec690da696cabf04f0f2f24d40ec3eef75013abede72f3f5bfa584d0b3f92681e680d151b51476395b757d459c5b55d4
-Description: 这是一个简单的控制中心美化插件。
-Name: 冰蓝控制中心2.3.3-end（免授权）
-Author: binglan
-Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
-
-Package: com.Axs.lddgifbg
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: 灵动岛
-Maintainer: liuf
-Installed-Size: 356
-Filename: debs/com.Axs.lddgifbg_1.0.0_iphoneos-arm64.deb
-Size: 15872
-MD5sum: b55b7dc7d98c1c4f417b144bc46dd69b
-SHA1: b1aaf16d5b1f18d405b5a040197bac338162d4c1
-SHA256: 2e293ed6d60710885557972ef9d96943cac71cb7bf6506a92c4a5a271d433761
-SHA512: 0c5569823a21e7f00049d50f0405977160bbda3fbdd9c59c9cea7028e627a8767d27d17bd609fabda920c2b8c0872985a4b9ff900345a11a8b12c6674c030aab
-Description: 灵动岛GIF背景 i!
-Name: 灵动岛 GIF 背景
-Author: liuf
-Icon: https://axs66.github.io/repo/icon/lddgifbg.png
-Sileodepiction: https://axs66.github.io/repo/sileodepiction/lddgifbg/js.json
-
-Package: com.Axs.qjsy
-Architecture: iphoneos-arm64
-Version: 4.1.6
-Section: 系统美化
-Maintainer: 冰蓝
-Installed-Size: 2496
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/com.Axs.qjsy_4.1.6_iphoneos-arm64.deb
-Size: 336980
-MD5sum: 165846e289de27614390df65340d308f
-SHA1: 016ab93d30fbc01d80acfbbe2df8f182d82f44c4
-SHA256: 7e2323b3a4a5f5ee8b3b7ffa98370a5de3d091ab9f667475ebdbfcddc758b0a5
-SHA512: 94c4b148db704f0cae962b27769b55a5e7bf48451855467f8e181952a01966ba347cebd91ec1ba1d620ec0c036363d06d0615347c9a55c0a95db0ec1afcc8392
-Description: 让简单截图，拥有更多可能。
-Name: 全局水印Pro（免授权）
-Author: 冰蓝
-Icon: https://axs66.github.io/pro/icon/screenshellpro.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
-
-Package: com.Axs.snapper3
-Architecture: iphoneos-arm64e
-Version: 1.2.1
-Section: Tweaks
-Maintainer: Jonathan Winger-lang
-Installed-Size: 4148
-Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
-Filename: debs/com.Axs.snapper3_1.2.1_iphoneos-arm64e.deb
-Size: 1273734
-MD5sum: 89a03ecc73f5f60700b7c9fdd7fe37d4
-SHA1: 8894d787688d29e65fc07f0bdf0144796c64fa9e
-SHA256: 1fa090a837b2c4d059e4e8136275bbfeaafd66d58c981e320ed7893e4ddd2d5d
-SHA512: 9ab8d1958cbb9f941be37602309dfbddc75ca584a2143d174f1a691904ee55757b2763fba73e8504a0b48ee41a5c16b5116645226a885e6ad5787910a0b60303
-Description: 将截图钉在屏幕上，此为破解版，内置透光图标。
-Name: snapper3（免授权）
-Author: Jonathan Winger-lang
-Icon: https://axs66.github.io/pro/icon/snapper.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
-
-Package: com.Axs.xmzs
-Architecture: iphoneos-arm64
-Version: 1.1-4C
-Priority: optional
-Section: 微信插件
-Maintainer: xmmm
-Installed-Size: 3728
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/com.Axs.xmzs_1.1-4C_iphoneos-arm64.deb
-Size: 1091608
-MD5sum: 8349817d3f3e4a0d935c64405f66b67c
-SHA1: bcc6b9659cde00cbe4eaa8b058ddbecebab51f81
-SHA256: ec9fda06272a8af6478dfdc3db90ee05e4a34fc664b5ae89b013e5867fcc6a19
-SHA512: 0f0a50bdd03b954a61806b72a5691e4b2e840ef34a4abe9056c07240cff181a6318e4cafeaffab2d4cc980edc0e6d07707a57ce9c780df69d2f8e7e89a3c45fd
-Description: 微信功能扩展
-Name: 熊猫助手（免授权）
-Author: xmmm
-Icon: https://axs66.github.io/pro/icon/wechat.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/xmzs/js.json
-
-Package: com.Axs.yuanjiao
-Architecture: iphoneos-arm64e
-Version: 1.8.6
-Section: 微信插件
-Maintainer: Axs
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.Axs.yuanjiao_1.8.6_iphoneos-arm64e.deb
-Size: 634908
-MD5sum: bf9bed1ad5d4b4e6be4a36259084b00c
-SHA1: af49e9e108361c8f1d7eb2c8d4772b2058b20f61
-SHA256: 08363d1172528f11b9050d61492715b0878d1f3c6578abc542101b5587345330
-SHA512: 0df1377d94ea459c80a413e7c0b69a3a903431d4d33fac43133f777ddcc52ff279d513a288c5c5f1878cb171a93edea20f71913e2ec70aae8fd8fd0c3e7a8935
-Description: A狗的微信全局圆角插件原版 1.8.6-END 下载源里全局圆角（免授权）插件即可解锁授权
-Name: 微信全局圆角
-Author: A
-Icon: https://axs66.github.io/repo/icon/wechat.png
-Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
 
 Package: com.anthopak.appaze3
 Architecture: iphoneos-arm64e
@@ -930,18 +617,7 @@ Author: AssitDev
 icon: https://huayuarc.github.io/icon/qujiankuaima.png
 
 Package: com.axs.clipboard
-Architecture: iphoneos-arm64
-Version: 5.2.0-182
-Section: Axs-Tweaks
-Maintainer: Axs <qiaozhani000@163.com>
-Installed-Size: 1156
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: debs/com.axs.clipboard_5.2.0-182_iphoneos-arm64.deb
-Size: 153822
-MD5sum: 49d60508c5db52a08a42157ef95defdf
-SHA1: c4b9fa18632a17da86fd3e86db442eac3af146eb
-SHA256: 52e3b0b1a98ac74fa1841057f0dab2ab4e638c8dff06ac2bb5cc2df2f1b2e9c8
-SHA512: 0a083fd8ef757ee3263e5220d65267586454636064ed4f3d785e46c9b458cd6ef5c8298eaa34a355c63799ef9fe9d18eefd19cfff47850c09b975763937b0078
+Name: Clipboard
 Description: 剪贴板管理器，支持自动保存文本和图片记录。
  1. 支持自动粘贴与自动提升模式，面板内一键复制/粘贴；
  2. 支持长按文字条目分词选取，独立复制选中词块；
@@ -952,10 +628,20 @@ Description: 剪贴板管理器，支持自动保存文本和图片记录。
  7. 支持显示保存时间和来源 App 图标，图片条目展示缩略图；
  8. 支持深色/浅色模式自适应、全屏/抽屉切换、横屏全屏适配；
  9. 支持屏蔽 iOS 16+ 粘贴横幅提示。
-Name: Clipboard
+Maintainer: Axs <qiaozhani000@163.com>
 Author: Axs <qiaozhani000@163.com>
+Section: Axs-Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Icon: https://axs66.github.io/pro/icon/clipboard.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/clipboard/js.json
+Architecture: iphoneos-arm64
+Version: 5.2.0-182
+Installed-Size: 1156
+Filename: debs/com.axs.clipboard_5.2.0-182_iphoneos-arm64.deb
+Size: 153822
+MD5sum: 49d60508c5db52a08a42157ef95defdf
+SHA1: c4b9fa18632a17da86fd3e86db442eac3af146eb
+SHA256: 52e3b0b1a98ac74fa1841057f0dab2ab4e638c8dff06ac2bb5cc2df2f1b2e9c8
 
 Package: com.axs.debpush
 Architecture: iphoneos-arm64
@@ -995,26 +681,58 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/debpush.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/debpush/js.json
 
-Package: com.axs.ios16dao.keygen
+Package: com.Axs.floating-view
 Architecture: iphoneos-arm64
-Version: 1.0.0
-Section: 工具
-Maintainer: personal
-Filename: debs/com.axs.ios16dao.keygen_1.0.0_iphoneos-arm64.deb
-Size: 5516
-MD5sum: 5311513c947c1e5934ea204ab4b6d3ae
-SHA1: 1fc704a23cddaeefd251c3afad6bd589dbeb9960
-SHA256: 6ebaabd7312c250b02543d0703d891d75ae281c7a51a6b42765a723eaf7e7912
-SHA512: 92c68a2c87d67e34a0eb498c9599ec16f20b04f0a3717906d067b67ab6382e91c5bfc59240fe1de1f7d3373aa6dd1417dfe9c2ec09f625eba3a17cf50b0df0a6
-Description: A狗动态岛（ios16dao）激活码生成器。生成 18 位激活码，纯本地计算、不联网。
- 使用说明：
- 1. 打开 A狗动态岛 的授权弹窗，记下 12 位十六进制设备码（如 B67E31825990）；
- 2. 用 Filza 进入 /var/jb/Library/，打开「A狗动态岛激活码生成器.html」；
- 3. 输入设备码，自动生成 18 位激活码，点「复制激活码」；
- 4. 把激活码粘贴回插件弹窗，完成激活；
- 5. 也可在电脑浏览器打开 https://tlzypjy.github.io/jb-repo/A狗动态岛激活码生成器.html 生成，效果一样。
-Name: A狗动态岛激活码生成器
-Author: personal
+Version: 1.6.0-6
+Section: 分屏插件
+Maintainer: Axs
+Installed-Size: 2700
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Filename: debs/com.Axs.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 652840
+MD5sum: 0d2d5aac852ff4378c2166ba65a1f5ab
+SHA1: 8cee066216cf72b1fdf8062d8c995570271c0782
+SHA256: b1607a1dc635f30616b1a138a0975299bf779758029331b35765fdd9ef6fd8a0
+SHA512: cf87c049b04685ad6d59664719081b8da2e9709b76e380e700da946eaddc6954a4050590e203b703930091a5bfd70a4017afc9b2033182684dd7e5fd0ed07c3e
+Description: 温馨提示:
+  * 1、仅供个人备份与学习研究使用。
+  * 2、本插件未经过大量设备测试，仅在 iPhone 14 Pro iOS 16.2、iPhone 14 Pro Max iOS 16.5 无根越狱环境下测试正常可用。
+  * 3、本版本仅处理授权验证逻辑，插件其他原有逻辑未作修改。若安装后无效、冲突或导致设备/应用异常，请自行卸载。
+  * 4、免责声明：安装和使用本插件所产生的一切风险由使用者自行承担。如因插件本身兼容性、原始代码逻辑或其他未知问题导致设备、系统、应用出现异常，请联系原插件作者处理。本人不承担因此产生的任何责任。
+  * 5、安全预警：鉴于越狱圈内部分特定人员（如Fv作者、苏苏、Wkk等）存在发布恶意格机代码、恶意抹黑及录制栽赃嫁祸视频的前科，需要用户自行甄别，从正确渠道下载插件。
+Name: FV分屏（免授权）
+Author: be-huge
+Icon: https://axs66.github.io/pro/icon/svp.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/floating-view/js.json
+
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64
+Version: 1.5
+Section: 系统美化
+Maintainer: Axs
+Installed-Size: 7740
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.Axs.glasssuitex_1.5_iphoneos-arm64.deb
+Size: 2645774
+MD5sum: 8e240fe54c3fc66b6491e1a8f94aeb61
+SHA1: 790dfac99c46862d3657448ffd3740c0c7e74211
+SHA256: eb32038ebf7fa515e24b106f5f18d8ad43a11a7942e04a433ba47423b2ace9fb
+SHA512: 3c0dd8f03a8e48136d5e202f234e48ede61eeb2410e0f8f00b0305eebeba1a6f5d52af9a64df9ede58503eaf14be0a430b085600380692c15127bc65b4e9282b
+Description: 全局液态玻璃套装：控制中心、锁屏、灵动岛、弹窗、悬浮底栏、文件夹、资源库、桌面动效、通知与组件全面玻璃化，折射参数可细调，支持 iOS 15～17。
+  【核心功能】
+  - 控制中心：2×2 模块与媒体模块圆角、音量亮度滑块圆角、AirPlay 与顶部按钮位置微调、彩色滑块图标
+  - 锁屏：快捷按钮、锁屏面板、密码键盘、锁屏时间样式
+  - 灵动岛：背景、边框、渐变参数可调
+  - 系统界面：弹窗、3D Touch 菜单、悬浮底栏、文件夹、资源库、桌面动效
+  - 组件与通知：小组件、通知卡片玻璃化
+  - 液态玻璃参数：折射强度、玻璃模糊程度、折射区域宽度、外沿增强范围、网格分辨率
+  【说明】
+  - 支持 iOS 15.0 ~ 17.x（arm64 无根环境）
+  - 安装后自动注销相关进程，设置生效路径：设置 → GlasscapeX
+Name: GlassSuiteX（免授权）
+Author: Axs
+Icon: https://tlzypjy.github.io/jb-repo/screenshots/glasssuitex_icon.png
+SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.Axs.glasssuitex.json
 
 Package: com.axs.ios16dao
 Architecture: iphoneos-arm64
@@ -1040,6 +758,27 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
+Package: com.axs.ios16dao.keygen
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 工具
+Maintainer: personal
+Filename: debs/com.axs.ios16dao.keygen_1.0.0_iphoneos-arm64.deb
+Size: 5516
+MD5sum: 5311513c947c1e5934ea204ab4b6d3ae
+SHA1: 1fc704a23cddaeefd251c3afad6bd589dbeb9960
+SHA256: 6ebaabd7312c250b02543d0703d891d75ae281c7a51a6b42765a723eaf7e7912
+SHA512: 92c68a2c87d67e34a0eb498c9599ec16f20b04f0a3717906d067b67ab6382e91c5bfc59240fe1de1f7d3373aa6dd1417dfe9c2ec09f625eba3a17cf50b0df0a6
+Description: A狗动态岛（ios16dao）激活码生成器。生成 18 位激活码，纯本地计算、不联网。
+ 使用说明：
+ 1. 打开 A狗动态岛 的授权弹窗，记下 12 位十六进制设备码（如 B67E31825990）；
+ 2. 用 Filza 进入 /var/jb/Library/，打开「A狗动态岛激活码生成器.html」；
+ 3. 输入设备码，自动生成 18 位激活码，点「复制激活码」；
+ 4. 把激活码粘贴回插件弹窗，完成激活；
+ 5. 也可在电脑浏览器打开 https://tlzypjy.github.io/jb-repo/A狗动态岛激活码生成器.html 生成，效果一样。
+Name: A狗动态岛激活码生成器
+Author: personal
+
 Package: com.axs.ipslog
 Architecture: iphoneos-arm64e
 Version: 5.2.0-31
@@ -1062,6 +801,43 @@ Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/ips.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/ipslog/js.json
 
+Package: com.Axs.kongzhidiy
+Architecture: iphoneos-arm64
+Version: 2.3.3-end
+Section: 控制中心
+Maintainer: binglan
+Installed-Size: 3028
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.Axs.kongzhidiy_2.3.3-end_iphoneos-arm64.deb
+Size: 674340
+MD5sum: 666e7676fdc00eb84385165fde65a776
+SHA1: f9aa43f3a24de302530bd4c9884e117f4216fa25
+SHA256: 6586461cacda4d16afbe9a5fbbcd4ff3ad95bc92bf1aec96d633cf5fd3c5489b
+SHA512: 430ab544d1c31eeeab66ede8db6c127fec690da696cabf04f0f2f24d40ec3eef75013abede72f3f5bfa584d0b3f92681e680d151b51476395b757d459c5b55d4
+Description: 这是一个简单的控制中心美化插件。
+Name: 冰蓝控制中心2.3.3-end（免授权）
+Author: binglan
+Icon: https://axs66.github.io/pro/icon/kongzhidiy.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/kongzhidiy/js.json
+
+Package: com.Axs.lddgifbg
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: 灵动岛
+Maintainer: liuf
+Installed-Size: 356
+Filename: debs/com.Axs.lddgifbg_1.0.0_iphoneos-arm64.deb
+Size: 15872
+MD5sum: b55b7dc7d98c1c4f417b144bc46dd69b
+SHA1: b1aaf16d5b1f18d405b5a040197bac338162d4c1
+SHA256: 2e293ed6d60710885557972ef9d96943cac71cb7bf6506a92c4a5a271d433761
+SHA512: 0c5569823a21e7f00049d50f0405977160bbda3fbdd9c59c9cea7028e627a8767d27d17bd609fabda920c2b8c0872985a4b9ff900345a11a8b12c6674c030aab
+Description: 灵动岛GIF背景 i!
+Name: 灵动岛 GIF 背景
+Author: liuf
+Icon: https://axs66.github.io/repo/icon/lddgifbg.png
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/lddgifbg/js.json
+
 Package: com.Axs.lddgifbg
 Architecture: iphoneos-arm64
 Version: 1.0.0
@@ -1079,6 +855,25 @@ Name: 灵动岛 GIF 背景
 Author: liuf
 Icon: https://axs66.github.io/repo/icon/lddgifbg.png
 Sileodepiction: https://axs66.github.io/repo/sileodepiction/lddgifbg/js.json
+
+Package: com.Axs.qjsy
+Architecture: iphoneos-arm64
+Version: 4.1.6
+Section: 系统美化
+Maintainer: 冰蓝
+Installed-Size: 2496
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.Axs.qjsy_4.1.6_iphoneos-arm64.deb
+Size: 336980
+MD5sum: 165846e289de27614390df65340d308f
+SHA1: 016ab93d30fbc01d80acfbbe2df8f182d82f44c4
+SHA256: 7e2323b3a4a5f5ee8b3b7ffa98370a5de3d091ab9f667475ebdbfcddc758b0a5
+SHA512: 94c4b148db704f0cae962b27769b55a5e7bf48451855467f8e181952a01966ba347cebd91ec1ba1d620ec0c036363d06d0615347c9a55c0a95db0ec1afcc8392
+Description: 让简单截图，拥有更多可能。
+Name: 全局水印Pro（免授权）
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/screenshellpro.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/js.json
 
 Package: com.axs.screenrecording
 Architecture: iphoneos-arm64
@@ -1098,6 +893,25 @@ Name: A狗截图套壳（免授权）
 Author: Axs
 Icon: https://axs66.github.io/pro/icon/screenrecording.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/screenrecording/js.json
+
+Package: com.Axs.snapper3
+Architecture: iphoneos-arm64e
+Version: 1.2.1
+Section: Tweaks
+Maintainer: Jonathan Winger-lang
+Installed-Size: 4148
+Depends: mobilesubstrate, firmware(>=14.0), preferenceloader
+Filename: debs/com.Axs.snapper3_1.2.1_iphoneos-arm64e.deb
+Size: 1273734
+MD5sum: 89a03ecc73f5f60700b7c9fdd7fe37d4
+SHA1: 8894d787688d29e65fc07f0bdf0144796c64fa9e
+SHA256: 1fa090a837b2c4d059e4e8136275bbfeaafd66d58c981e320ed7893e4ddd2d5d
+SHA512: 9ab8d1958cbb9f941be37602309dfbddc75ca584a2143d174f1a691904ee55757b2763fba73e8504a0b48ee41a5c16b5116645226a885e6ad5787910a0b60303
+Description: 将截图钉在屏幕上，此为破解版，内置透光图标。
+Name: snapper3（免授权）
+Author: Jonathan Winger-lang
+Icon: https://axs66.github.io/pro/icon/snapper.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/snapper/js.json
 
 Package: com.Axs.snapper3
 Architecture: iphoneos-arm64e
@@ -1208,6 +1022,44 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/switchicon.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchicon/js.json
 
+Package: com.Axs.xmzs
+Architecture: iphoneos-arm64
+Version: 1.1-4C
+Priority: optional
+Section: 微信插件
+Maintainer: xmmm
+Installed-Size: 3728
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/com.Axs.xmzs_1.1-4C_iphoneos-arm64.deb
+Size: 1091608
+MD5sum: 8349817d3f3e4a0d935c64405f66b67c
+SHA1: bcc6b9659cde00cbe4eaa8b058ddbecebab51f81
+SHA256: ec9fda06272a8af6478dfdc3db90ee05e4a34fc664b5ae89b013e5867fcc6a19
+SHA512: 0f0a50bdd03b954a61806b72a5691e4b2e840ef34a4abe9056c07240cff181a6318e4cafeaffab2d4cc980edc0e6d07707a57ce9c780df69d2f8e7e89a3c45fd
+Description: 微信功能扩展
+Name: 熊猫助手（免授权）
+Author: xmmm
+Icon: https://axs66.github.io/pro/icon/wechat.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/xmzs/js.json
+
+Package: com.Axs.yuanjiao
+Architecture: iphoneos-arm64e
+Version: 1.8.6
+Section: 微信插件
+Maintainer: Axs
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.Axs.yuanjiao_1.8.6_iphoneos-arm64e.deb
+Size: 634908
+MD5sum: bf9bed1ad5d4b4e6be4a36259084b00c
+SHA1: af49e9e108361c8f1d7eb2c8d4772b2058b20f61
+SHA256: 08363d1172528f11b9050d61492715b0878d1f3c6578abc542101b5587345330
+SHA512: 0df1377d94ea459c80a413e7c0b69a3a903431d4d33fac43133f777ddcc52ff279d513a288c5c5f1878cb171a93edea20f71913e2ec70aae8fd8fd0c3e7a8935
+Description: A狗的微信全局圆角插件原版 1.8.6-END 下载源里全局圆角（免授权）插件即可解锁授权
+Name: 微信全局圆角
+Author: A
+Icon: https://axs66.github.io/repo/icon/wechat.png
+Sileodepiction: https://axs66.github.io/repo/sileodepiction/yuanjiao/js.json
+
 Package: com.Axs.yuanjiao
 Architecture: iphoneos-arm64e
 Version: 1.8.6
@@ -1306,22 +1158,6 @@ SileoDepiction: https://tlzypjy.github.io/jb-repo/depictions/com.binglan.ccprime
 
 Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64
-Version: 1.0.7-1
-Section: 工具
-Maintainer: 冰蓝
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.binglan.dynamicfx_1.0.7-1_iphoneos-arm64.deb
-Size: 115730
-MD5sum: 20bd50233fcc6eedfe3861762c83f75e
-SHA1: 406b1e6ed8688c88b261f6e53384ccdc4ec600e9
-SHA256: 8dc215e594a51648111b6387793451e8fb3583c93222b5b266d793e936e2658c
-SHA512: 41eae266a9ca213f2fc08efc281d72736c7177ab4ac36d579fa5d95b301bbbca817a86ef68ef3138e1aab1f47afc90d4443bc8ee225ad7e74bd5348fd32f016f
-Description: 灵动岛背景美化插件
-Name: 灵动岛背景（免授权）
-Author: 冰蓝
-
-Package: com.binglan.dynamicfx
-Architecture: iphoneos-arm64
 Version: 1.0.7
 Section: 系统美化
 Maintainer: 冰蓝
@@ -1336,6 +1172,22 @@ SHA512: 8badedbdce50d358d8ad73dcd08122fbb2749d41d6858fe8041c2ad4784b7f31f9dacc3c
 Description: 灵动岛背景？
 Name: 冰蓝灵动岛背景（免授权）
 author: 冰蓝
+
+Package: com.binglan.dynamicfx
+Architecture: iphoneos-arm64
+Version: 1.0.7-1
+Section: 工具
+Maintainer: 冰蓝
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.binglan.dynamicfx_1.0.7-1_iphoneos-arm64.deb
+Size: 115730
+MD5sum: 20bd50233fcc6eedfe3861762c83f75e
+SHA1: 406b1e6ed8688c88b261f6e53384ccdc4ec600e9
+SHA256: 8dc215e594a51648111b6387793451e8fb3583c93222b5b266d793e936e2658c
+SHA512: 41eae266a9ca213f2fc08efc281d72736c7177ab4ac36d579fa5d95b301bbbca817a86ef68ef3138e1aab1f47afc90d4443bc8ee225ad7e74bd5348fd32f016f
+Description: 灵动岛背景美化插件
+Name: 灵动岛背景（免授权）
+Author: 冰蓝
 
 Package: com.binglan.dynamicfx
 Architecture: iphoneos-arm64e
@@ -1536,42 +1388,6 @@ Name: SquidForce VIP
 Author: BVN
 icon: https://huayuarc.github.io/icon/squidforcecrack.jpg
 
-Package: com.charlieleung.liquidify.roothide
-Architecture: iphoneos-arm64e
-Version: 1.3.7-4
-Section: 系统美化
-Maintainer: 一刀
-Installed-Size: 40967
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.charlieleung.liquidify.roothide_1.3.7-4_iphoneos-arm64e.deb
-Size: 15421002
-MD5sum: 6a873a609434b5b3773bcaa8171c9c81
-SHA1: 806fe4d35c837a4b7f6cf3b77522942ac9502188
-SHA256: 0d1170f8ae5bdc982aa6c3b9b504ae21fa951df8351517b226bd9fba069566dc
-SHA512: 03da9d8c5e5304be144239b7f53f395a56f9520524ce51619a27d4c637403880125be1c98afa091d2b9aa38b6aa21acd33495c9f1654b2f3d4e8bf5b71955af7
-Description: 88液态玻璃隐根版（免授权）。修复键盘模糊。液态玻璃美化，RootHide 隐根兼容。内置本地票据验证，无联网，仅自用。
-Name: 88液态玻璃隐根版（免授权）
-Author: 一刀
-
-Package: com.charlieleung.liquidify.rootless
-Architecture: iphoneos-arm64e
-Version: 1.3.8
-Section: Tweaks
-Maintainer: 一刀
-Installed-Size: 41014
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.charlieleung.liquidify.rootless_1.3.8_iphoneos-arm64e.deb
-Size: 16954652
-MD5sum: 5cc2709cdf6a3d03e8c57a08d519fc28
-SHA1: 26c457efdfc8f6f861cfae1b519af596b849da23
-SHA256: 9ef0e15e4cccdcc7e8a1231ea510b42f0224ea365afbfbd3904194d389c7632d
-SHA512: 5719c560565fee28299acd2cab91da13b85aa6d4872fae62ba01539395549b71b336aaa89abaf6a67a4b23085cc84a06639354ed7ae78e3e3b47d1d8b34d14f6
-Description: 需验证刀铺会员 无会员请勿下载
- 液态玻璃
-Name: 88液态玻璃无根版（免授权）
-Author: 一刀
-
 Package: com.charlieleung.liquidify
 Architecture: iphoneos-arm64
 Version: 1.3.7-4+dao88.1
@@ -1606,6 +1422,42 @@ SHA512: 672045b90ff3a94191eb4513a868547303953a9629bef1d37b96cd9461587dc34480aac2
 Description: 需验证刀铺会员 无会员请勿下载
  液态玻璃
 Name: 88液态玻璃隐根版（免授权）
+Author: 一刀
+
+Package: com.charlieleung.liquidify.roothide
+Architecture: iphoneos-arm64e
+Version: 1.3.7-4
+Section: 系统美化
+Maintainer: 一刀
+Installed-Size: 40967
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.charlieleung.liquidify.roothide_1.3.7-4_iphoneos-arm64e.deb
+Size: 15421002
+MD5sum: 6a873a609434b5b3773bcaa8171c9c81
+SHA1: 806fe4d35c837a4b7f6cf3b77522942ac9502188
+SHA256: 0d1170f8ae5bdc982aa6c3b9b504ae21fa951df8351517b226bd9fba069566dc
+SHA512: 03da9d8c5e5304be144239b7f53f395a56f9520524ce51619a27d4c637403880125be1c98afa091d2b9aa38b6aa21acd33495c9f1654b2f3d4e8bf5b71955af7
+Description: 88液态玻璃隐根版（免授权）。修复键盘模糊。液态玻璃美化，RootHide 隐根兼容。内置本地票据验证，无联网，仅自用。
+Name: 88液态玻璃隐根版（免授权）
+Author: 一刀
+
+Package: com.charlieleung.liquidify.rootless
+Architecture: iphoneos-arm64e
+Version: 1.3.8
+Section: Tweaks
+Maintainer: 一刀
+Installed-Size: 41014
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.charlieleung.liquidify.rootless_1.3.8_iphoneos-arm64e.deb
+Size: 16954652
+MD5sum: 5cc2709cdf6a3d03e8c57a08d519fc28
+SHA1: 26c457efdfc8f6f861cfae1b519af596b849da23
+SHA256: 9ef0e15e4cccdcc7e8a1231ea510b42f0224ea365afbfbd3904194d389c7632d
+SHA512: 5719c560565fee28299acd2cab91da13b85aa6d4872fae62ba01539395549b71b336aaa89abaf6a67a4b23085cc84a06639354ed7ae78e3e3b47d1d8b34d14f6
+Description: 需验证刀铺会员 无会员请勿下载
+ 液态玻璃
+Name: 88液态玻璃无根版（免授权）
 Author: 一刀
 
 Package: com.charlieleung.trollopenjb
@@ -2479,20 +2331,24 @@ Name: Auto VarClean
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/AutoVarClean.png
 
-Package: com.mlgm.clippa.shells
+Package: com.mlgm.clippa
 Architecture: iphoneos-arm64e
-Version: 1.0
-Section: Addons
+Version: 1.2
+Priority: optional
+Section: Tweaks
 Maintainer: mlgm
-Installed-Size: 31208
-Filename: debs/com.mlgm.clippa.shells_1.0_iphoneos-arm64e.deb
-Size: 30415212
-MD5sum: 5f5173d106fdbbe57920fcb7f410d6fb
-SHA1: 14115c5c9241775f44b8677188f0bb179187439b
-SHA256: 8b565bb1b9eccea197f2014960bb2f658ec2fcda0d8e9d4abf82f9c5877bb929
-SHA512: fdea95c487070b6faf3ed590ecc7b83ae17f602ebdd0febf31341149669d964e86b0dc33e7c4d89568d3f57dac285a0e553090b79fa4a3ddab6b63cc919a35a2
-Description: Clippa 带壳截图所使用的机壳图片
-Name: Clippa 图片资源包
+Installed-Size: 5404
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/com.mlgm.clippa_1.2_iphoneos-arm64e.deb
+Size: 814472
+MD5sum: 6431bbe271b64f05ebf3894a6cee2ec9
+SHA1: 5c0af18778101fbbeca07ebb8537992eccc6ca1f
+SHA256: b853a27429703dc183b6a5f2d0208a43c121ca33ff7f7e249363a2bdcf2bdf19
+SHA512: cac6563ebb9ef4a794d999987bfbf449c738f8c0fef3afb91fe8780dd7dc839c73f0dca88a7f107a421b76c9336e7f934e2392bf8c6fa811644de566fd8b3e56
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.clippa
 Architecture: iphoneos-arm64
@@ -2532,24 +2388,20 @@ Name: Clippa
 Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 
-Package: com.mlgm.clippa
+Package: com.mlgm.clippa.shells
 Architecture: iphoneos-arm64e
-Version: 1.2
-Priority: optional
-Section: Tweaks
+Version: 1.0
+Section: Addons
 Maintainer: mlgm
-Installed-Size: 5404
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
-Filename: debs/com.mlgm.clippa_1.2_iphoneos-arm64e.deb
-Size: 814472
-MD5sum: 6431bbe271b64f05ebf3894a6cee2ec9
-SHA1: 5c0af18778101fbbeca07ebb8537992eccc6ca1f
-SHA256: b853a27429703dc183b6a5f2d0208a43c121ca33ff7f7e249363a2bdcf2bdf19
-SHA512: cac6563ebb9ef4a794d999987bfbf449c738f8c0fef3afb91fe8780dd7dc839c73f0dca88a7f107a421b76c9336e7f934e2392bf8c6fa811644de566fd8b3e56
-Description: 截图与悬浮贴图工具。
-Name: Clippa
-Author: mlgm
-Icon: https://mlgm66.github.io/icon/clippa.png
+Installed-Size: 31208
+Filename: debs/com.mlgm.clippa.shells_1.0_iphoneos-arm64e.deb
+Size: 30415212
+MD5sum: 5f5173d106fdbbe57920fcb7f410d6fb
+SHA1: 14115c5c9241775f44b8677188f0bb179187439b
+SHA256: 8b565bb1b9eccea197f2014960bb2f658ec2fcda0d8e9d4abf82f9c5877bb929
+SHA512: fdea95c487070b6faf3ed590ecc7b83ae17f602ebdd0febf31341149669d964e86b0dc33e7c4d89568d3f57dac285a0e553090b79fa4a3ddab6b63cc919a35a2
+Description: Clippa 带壳截图所使用的机壳图片
+Name: Clippa 图片资源包
 
 Package: com.mlgm.clone
 Architecture: iphoneos-arm64
@@ -3500,6 +3352,24 @@ Maintainer: Rain
 Installed-Size: 484
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
 Conflicts: com.rain.120hzpro
+Filename: debs/RainFlow_120Hz_1.3.0_unlocked_iphoneos-arm64.deb
+Size: 69954
+MD5sum: 910949d1355f856f05ede306965f4f61
+SHA1: a9a765a8c0773fb009afed7fed8acee2c62881fe
+SHA256: fc09a802eebdd6974b75bee14bdba9ab3adcefdbe7daa6848264ba7d9eb8b2ba
+SHA512: f1c09e6dddb21ecaa1da82af8eae9b66ad74582989abc879e011d7806339e9b98363e80545e7d53a1b02540b6971ddf13f72960578115a102d4d6611b5d2c8b8
+Description: 专注核心 80Hz/120Hz 调度的精简方案；适合不需要 Pro 扩展功能、注重流畅稳定与低负担的用户。支持 iOS 15.0 及以上。
+Name: RainFlow 120Hz
+Author: Rain
+
+Package: com.rain.120hzstable
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: Tweaks
+Maintainer: Rain
+Installed-Size: 484
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), preferenceloader
+Conflicts: com.rain.120hzpro
 Filename: debs/com.rain.120hzstable_1.3.0_iphoneos-arm64.deb
 Size: 69954
 MD5sum: 910949d1355f856f05ede306965f4f61
@@ -3674,6 +3544,82 @@ Description: 微信密友插件
 Name: 微信密友
 Author: personal
 
+Package: com.shadow.h5gg.plugin.hideview
+Architecture: iphoneos-arm
+Version: 1
+Section: Tweaks
+Maintainer: Shadow-
+Depends: mobilesubstrate
+Filename: debs/hideview.deb
+Size: 6520
+MD5sum: 97a33ac6702e2ed9b31d80877ffdc396
+SHA1: bc4cba7dd0761051cf6d0321f22d786abde6e14d
+SHA256: e59ae626c5577ba4abfde80f7d93efc5215ab5a1a6b3c922e318431f6c787f5c
+SHA512: 3bf2323dd078fb8d7334a0b7136c3d6e62db0eb96906c0bec700d01cac44cc6bd4238d3126136de2e7cfdf5ced6c876f5a62073a9bc082ec3271ddfce81ec8f2
+Description: H5GG过直播
+Name: H5GG过直播插件
+Author: Shadow-
+
+Package: com.shadow.h5gg.plugin.hideview
+Architecture: iphoneos-arm64
+Version: 1
+Section: Tweaks
+Maintainer: Shadow-
+Depends: mobilesubstrate
+Filename: debs/hideview-rootless.deb
+Size: 6492
+MD5sum: fb3924fa120d79284074f82fdeb2c492
+SHA1: 8a01ad39d36595714ef52d93dbf5cfd8842e6968
+SHA256: 90067a31a600d3788aed16ade613fc9dd79a62f97989b4743b62a6db098f7dda
+SHA512: 1cac21345ff235267c82b85494458a64af36ccd08296ce7014bf13b71a0ec1f6163539667dd8076de46aa41f30d5955a2319fec957fbbea612270986d892afbd
+Description: H5GG过直播
+Name: H5GG过直播插件
+Author: Shadow-
+
+Package: com.shadow.h5ggapp
+Architecture: iphoneos-arm
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: Shadow-
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GG79.deb
+Size: 1764636
+MD5sum: b06a04b2301a2ddd2865d1c7ded30f27
+SHA1: 702e1d5dde7db8f700c73cdba3acffe0dec8950a
+SHA256: f7d6500deb185f9adba2e2ed2df5c92b0bdfffe622ca40d1a6081a56cbcb9ab5
+SHA512: f6e40ceb766de674387d39314d0468a1481e09395c377a8f441bf2125aca66b25efef885e118b5cd6c390d9f866832c5f5f3c0c2e0c3ec3caaf7781aed753f82
+Description: H5GG跨进程悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版) Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版
+Author: tuancc
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.shadow.h5ggapp.rootless
+Architecture: iphoneos-arm64
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GG-Rootless.deb
+Size: 2069296
+MD5sum: 2181ca832e6aef65f177b0b2765f8390
+SHA1: b2278c8acfdc096c52d95d7d02db1fdaadec4977
+SHA256: 0fce7f66cacd87ac0daa9941923ba833c855a15bfb2e3b54ee96f43296d63306
+SHA512: 3e96bf119dbed589c203de43d34edded4934782890c9affd16e42055b59360bc95033df52ca197c97bd6a84a6394efa8b289bd6da29c879801e983cb9a320bf6
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(iOS15)-Rootless
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
 Package: com.shadow.h5ggapp.rootless
 Architecture: iphoneos-arm64
 Version: 7.9
@@ -3752,6 +3698,23 @@ Author: NoisyFlake & SINI
 Icon: https://sini921.github.io/repo/sileodepiction/icon/cozybadges.png
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/cozybadges/js.json
 
+Package: com.siwenjiajia.tweak
+Architecture: iphoneos-arm64
+Version: 28.54
+Section: 抖音插件
+Maintainer: personal
+Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
+Conflicts: com.siwenjiajia.tweak.comm, com.siwenjiajia.tweak.free
+Filename: debs/com.siwenjiajia.tweak_28.54_iphoneos-arm64.deb
+Size: 3689024
+MD5sum: 8d7d13e9f0e88dec56c4afb67b09084e
+SHA1: f718e599d89977e937392a4285d3ccb895d44241
+SHA256: f07b073f8ad9b3418783a0143d5803803ac1dca01bf657cbf06ba1466483aaa5
+SHA512: 6ace48d3191a3dc2c5604a89935748adaf6c85946839e937aacd2cb6de7d2d7bbdb8b8425cf0527c256b32dd9e86de6dd83b9ed070d55073db57b6c9c275789c
+Description: 抖音优化 交流版 28.54（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
+Name: 抖音优化（免授权）
+Author: siwenjiajia
+
 Package: com.siwenjiajia.tweak.comm
 Architecture: iphoneos-arm64
 Version: 28.35
@@ -3800,23 +3763,6 @@ SHA1: 850cda4f2c6fadd0aea42e7f80d51991d53f5d69
 SHA256: 429871b1f4d7eed42b38c5e5ea3efc2089dca7d29a1829bdff097702ae4fd598
 SHA512: 755e7eacd4869e579250fec9422eda72d3d001218df7ba8969c5d0d8faeb87ae5c026bdd4d0d36bed8548ddba390f0d5b4b199a242a27bfde92d29da296661d5
 Description: 抖音优化 破解版 28.17（免授权·精简版）。功能较少、联网轻，仅自用。
-Name: 抖音优化（免授权）
-Author: siwenjiajia
-
-Package: com.siwenjiajia.tweak
-Architecture: iphoneos-arm64
-Version: 28.54
-Section: 抖音插件
-Maintainer: personal
-Depends: firmware (>= 14.0), mobilesubstrate | org.coolstar.libhooker | ellekit
-Conflicts: com.siwenjiajia.tweak.comm, com.siwenjiajia.tweak.free
-Filename: debs/com.siwenjiajia.tweak_28.54_iphoneos-arm64.deb
-Size: 3689024
-MD5sum: 8d7d13e9f0e88dec56c4afb67b09084e
-SHA1: f718e599d89977e937392a4285d3ccb895d44241
-SHA256: f07b073f8ad9b3418783a0143d5803803ac1dca01bf657cbf06ba1466483aaa5
-SHA512: 6ace48d3191a3dc2c5604a89935748adaf6c85946839e937aacd2cb6de7d2d7bbdb8b8425cf0527c256b32dd9e86de6dd83b9ed070d55073db57b6c9c275789c
-Description: 抖音优化 交流版 28.54（免授权·完整版）。玻璃拟态、语音朗读、视频统计等，联网功能较多，仅自用。
 Name: 抖音优化（免授权）
 Author: siwenjiajia
 
@@ -3909,6 +3855,46 @@ dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/icon/snapbackup.png
 SileoDepiction: https://jimkanuo.github.io/apt-repo/depiction/com.snapbackup.json
 
+Package: com.summit.h5ggapp
+Architecture: iphoneos-arm
+Version: 0
+Section: Utilities
+Maintainer: Summit
+Installed-Size: 784
+Depends: mobilesubstrate
+Filename: debs/H5GG79Random.deb
+Size: 1780400
+MD5sum: 36929771b1578642e5d7d5a7fede0117
+SHA1: 53a4bace6b0a280143b2ceaf8ba8bd8f768ca858
+SHA256: 9d427f5f1118e62e917149950ccd6a6548cc3272677febe801e717c4f1c7a477
+SHA512: 1098dd45071637893c43b1cf8fb402c5987d50faf42ecba2663622a7f2af1b1026affc2e6627a9fe20fd974a78dae768edccac95b7e5a79de818b519547f3f06
+Description: H5GG跨进程悬浮版(随机化) By DBTEC Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(随机化)
+Icon: https://mlgm66.github.io/icon/h5gg.png
+Author: Summit
+
+Package: com.summit.h5ggapp.roothide.compat
+Architecture: iphoneos-arm64e
+Version: 7.9.1
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Depends: firmware (>= 5.0), mobilesubstrate, rootless-compat
+Conflicts:
+Replaces:
+Filename: debs/H5GG79RootHide_compat.deb
+Size: 2104480
+MD5sum: 19bd2a5f67482cbb12f04ec55f765b09
+SHA1: d061585e15aa04873c22b555550df90053274c0e
+SHA256: df52b64aca183c08a576971d5b3ea7ab7f3c41c81c359638a347de117911b192
+SHA512: 09a6bdaf1ae68505aad19abeb88fe46eeac76a4db430e87c457bb937cdae20f785f5e6e725ece89a47ab8b8134b4806f1e9eb5b4050492d8ee3ee46cb5d6256c
+Description: H5GG跨进程iOS15+悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG悬浮版(RootHide全版本)
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
 Package: com.summit.h5ggapp.roothide.compat
 Architecture: iphoneos-arm64e
 Version: 7.9.1
@@ -3941,6 +3927,29 @@ Installed-Size: 800
 Depends: firmware (>= 5.0), mobilesubstrate
 Conflicts:
 Replaces:
+Filename: debs/H5GGRandom-Rootless.deb
+Size: 2078168
+MD5sum: 6adbdcc56048891e3ee4948d2d1d3516
+SHA1: bd394d2fba142bc7c322f88ff3579aec11c41345
+SHA256: 4b632e11be8fe4e5a628cf6d91a457b3a3da1673f76efd77bbc9c2d8ae74fe33
+SHA512: 2a7845f11aacc323e431e8d29ac43bc2a5d45b92522a0c2850a5fa56121868958ff7635c7d54e107b727b1144df3aa5ccbeb757cc9c57ad2f6320dca1bb32960
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
+Name: H5GG随机化跨进程悬浮版(iOS15)-Rootless
+Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.summit.h5ggapp.rootless
+Architecture: iphoneos-arm64
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: H5GG
+Installed-Size: 800
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
 Filename: debs/com.summit.h5ggapp.rootless_7.9_iphoneos-arm64.deb
 Size: 2078168
 MD5sum: 6adbdcc56048891e3ee4948d2d1d3516
@@ -3950,6 +3959,28 @@ SHA512: 2a7845f11aacc323e431e8d29ac43bc2a5d45b92522a0c2850a5fa56121868958ff7635c
 Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版), Credits: BawAppie and Akusio, Discord https://discord.gg/h5gg
 Name: H5GG随机化跨进程悬浮版(iOS15)-Rootless
 Author: H5GG
+dev:
+Depiction:
+Icon: https://mlgm66.github.io/icon/h5gg.png
+
+Package: com.summit.h5ggapp15
+Architecture: iphoneos-arm
+Version: 7.9
+Priority: optional
+Section: Utilities
+Maintainer: Summit
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts:
+Replaces:
+Filename: debs/H5GGv7.9(iOS15).deb
+Size: 1784308
+MD5sum: 05995bfcf7fe77d37cc2eb9c7e8866b6
+SHA1: eb5f58b7330ebe27e63703f483535fda550f97ff
+SHA256: 437315f62cf6e85abe9b94a66a9f93af83eae2efa931321e59508564588afac0
+SHA512: 0a7361ef6811712a47f96b6ff034504d63db7d6ef6197067f466f64e12bce2e1714b804fbb4a7e2ff722fb509c9ed5c7e9eac8cee52d1e4b13b8edbc7a24b680
+Description: H5GG跨进程iOS15专用悬浮版(该版本不支持iPad的原生分屏浮动, 如有需要可使用H5GG跨进程普通版)如打开app闪退请使用Xina越狱工具修复dylib功能 Discord https://discord.gg/h5gg
+Name: H5GG跨进程悬浮版(iOS15)
+Author: Summit
 dev:
 Depiction:
 Icon: https://mlgm66.github.io/icon/h5gg.png
@@ -3971,24 +4002,6 @@ Description: 控制中心播放器视频背景美化
 Name: SuMusicPlayerCC
 Icon: https://www.susubaby.top/images/sumusicplayercc.png
 Author: 苏苏
-
-Package: com.susudear.screencore2
-Architecture: iphoneos-arm64
-Version: 2.0.1-1
-Section: 分屏插件
-Maintainer: SuSu
-Installed-Size: 2960
-Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
-Filename: debs/com.susudear.screencore2_2.0.1-1_iphoneos-arm64.deb
-Size: 463472
-MD5sum: 3a60ab93acff5351cf4b5d501b605525
-SHA1: 008cb85b94ff6cc5e9cac7f21dfb089a638e4928
-SHA256: a01ee645b2aa59761d71e874f13e6f6318ca8b2903f1145b8667733294362ef6
-SHA512: 4f58889ffa96854bb9eb6b91a7a8d0551f989f0edf16a14a62c655863a0ba6afc3dab44665520005d2286d213679dbe7f265454eec73b89eb701fdc3d2c06345
-Description: ScreenCore 2.0.1 分屏插件
-Name: ScreenCore分屏2.0（wkk）
-Author: SuSu
-Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 
 Package: com.susudear.screencore
 Architecture: iphoneos-arm64e
@@ -4309,6 +4322,24 @@ X-Drawer-69: remembered-edge.paired-slide.background-rgb.background-only-alpha.1
 X-Drawer-70: app-landscape.native-fullscreen.restore-display.drawer-return.deferred-cancel.1
 X-Drawer-71: mirrored-inner-corners.palette.gradient.background-alpha.icon-shadow.video-canvas.1
 X-Drawer-72: legacy-controls-retired.no-hidden-hit-targets.arc-drawer-preserved.1
+
+Package: com.susudear.screencore2
+Architecture: iphoneos-arm64
+Version: 2.0.1-1
+Section: 分屏插件
+Maintainer: SuSu
+Installed-Size: 2960
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.susudear.screencore2_2.0.1-1_iphoneos-arm64.deb
+Size: 463472
+MD5sum: 3a60ab93acff5351cf4b5d501b605525
+SHA1: 008cb85b94ff6cc5e9cac7f21dfb089a638e4928
+SHA256: a01ee645b2aa59761d71e874f13e6f6318ca8b2903f1145b8667733294362ef6
+SHA512: 4f58889ffa96854bb9eb6b91a7a8d0551f989f0edf16a14a62c655863a0ba6afc3dab44665520005d2286d213679dbe7f265454eec73b89eb701fdc3d2c06345
+Description: ScreenCore 2.0.1 分屏插件
+Name: ScreenCore分屏2.0（wkk）
+Author: SuSu
+Icon: https://repo.susubaby.cn/icons/ScreenCore.png
 
 Package: com.tencent.themebox
 Architecture: iphoneos-arm64
@@ -5530,38 +5561,6 @@ Description: GNU awk, a pattern scanning and processing language
  4 version of UNIX awk. Gawk also provides more recent Bell Labs awk
  extensions, and some GNU-specific extensions.
 
-Package: com.shadow.h5gg.plugin.hideview
-Architecture: iphoneos-arm64
-Version: 1
-Section: Tweaks
-Maintainer: Shadow-
-Depends: mobilesubstrate
-Filename: debs/hideview-rootless.deb
-Size: 6492
-MD5sum: fb3924fa120d79284074f82fdeb2c492
-SHA1: 8a01ad39d36595714ef52d93dbf5cfd8842e6968
-SHA256: 90067a31a600d3788aed16ade613fc9dd79a62f97989b4743b62a6db098f7dda
-SHA512: 1cac21345ff235267c82b85494458a64af36ccd08296ce7014bf13b71a0ec1f6163539667dd8076de46aa41f30d5955a2319fec957fbbea612270986d892afbd
-Description: H5GG过直播
-Name: H5GG过直播插件
-Author: Shadow-
-
-Package: com.shadow.h5gg.plugin.hideview
-Architecture: iphoneos-arm
-Version: 1
-Section: Tweaks
-Maintainer: Shadow-
-Depends: mobilesubstrate
-Filename: debs/hideview.deb
-Size: 6520
-MD5sum: 97a33ac6702e2ed9b31d80877ffdc396
-SHA1: bc4cba7dd0761051cf6d0321f22d786abde6e14d
-SHA256: e59ae626c5577ba4abfde80f7d93efc5215ab5a1a6b3c922e318431f6c787f5c
-SHA512: 3bf2323dd078fb8d7334a0b7136c3d6e62db0eb96906c0bec700d01cac44cc6bd4238d3126136de2e7cfdf5ced6c876f5a62073a9bc082ec3271ddfce81ec8f2
-Description: H5GG过直播
-Name: H5GG过直播插件
-Author: Shadow-
-
 Package: io.github.shencang-ui.orange
 Architecture: iphoneos-arm64e
 Version: 1.0.0
@@ -5701,25 +5700,6 @@ Name: 微信净化 2026.04
 icon: https://TrollStoreX.Github.io/sileodepiction/WechatPure/icon.png
 SileoDepiction: https://TrollStoreX.Github.io/sileodepiction/WechatPure/js.json
 
-Package: org.coolstar.libhooker-configurator
-Architecture: iphoneos-arm64e
-Version: 1.6.0
-Priority: optional
-Section: Tweaks
-Maintainer: Doimty
-Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
-Filename: debs/org.coolstar.libhooker-configurator_1.6.0_iphoneos-arm64e.deb
-Size: 547760
-MD5sum: 6b381894cfeed9f130791664bc528874
-SHA1: 90058d6d6ae8192e73f0650e191b4a39ada4545b
-SHA256: a9ff24def378033236db6d6f920523ef7d44a5617998ecb30cb9eba7d609b0c5
-SHA512: 61a485479085186343fa1b04b92f96ba1201385b2103f3c56a0883975af4260b751896a10ab56e1302b3949c36ac429721acd219e95d39487fae9852d342a61c
-Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
- This product includes software developed by CoolStar.
- Licensed for the Procursus bootstrap only.
-Name: libhooker Configurator
-Author: CoolStar (libhooker Configurator), Doimty (roothide port)
-
 Package: org.coolstar.libhooker
 Architecture: iphoneos-arm64e
 Version: 1.6.9-36
@@ -5742,6 +5722,25 @@ Name: libhooker
 Author: CoolStar (libhooker), Doimty (roothide port)
 Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
 Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Priority: optional
+Section: Tweaks
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Filename: debs/org.coolstar.libhooker-configurator_1.6.0_iphoneos-arm64e.deb
+Size: 547760
+MD5sum: 6b381894cfeed9f130791664bc528874
+SHA1: 90058d6d6ae8192e73f0650e191b4a39ada4545b
+SHA256: a9ff24def378033236db6d6f920523ef7d44a5617998ecb30cb9eba7d609b0c5
+SHA512: 61a485479085186343fa1b04b92f96ba1201385b2103f3c56a0883975af4260b751896a10ab56e1302b3949c36ac429721acd219e95d39487fae9852d342a61c
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
 Package: org.coolstar.sileo
 Architecture: iphoneos-arm64
